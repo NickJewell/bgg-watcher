@@ -8,16 +8,16 @@
  "pool_refreshed": "2026-11-24",
  "pools": {
   "Ladder Climbing": {
-   "refreshed": "2026-11-23",
-   "size": 477
+   "refreshed": "2026-11-30",
+   "size": 480
   },
   "Push Your Luck": {
    "refreshed": "2026-11-26",
    "size": 6116
   },
   "Set Collection": {
-   "next_page": 281,
-   "size": 19097
+   "next_page": 321,
+   "size": 19103
   }
  }
 }
