@@ -5,7 +5,7 @@
   "Set Collection": 2004,
   "Trick-taking": 2009
  },
- "pool_refreshed": "2026-11-24",
+ "pool_refreshed": "2026-12-02",
  "pools": {
   "Ladder Climbing": {
    "refreshed": "2026-11-30",
@@ -16,8 +16,8 @@
    "size": 6116
   },
   "Set Collection": {
-   "next_page": 321,
-   "size": 19103
+   "next_page": 361,
+   "size": 19112
   }
  }
 }
