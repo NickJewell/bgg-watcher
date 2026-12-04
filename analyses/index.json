@@ -3647,6 +3647,933 @@
      "total": 39.8
     }
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "sources": [
+    {
+     "id": 324711,
+     "name": "Schadenfreude",
+     "family": "Trick-taking"
+    },
+    {
+     "id": 470482,
+     "name": "Apocalypse",
+     "family": "Trick-taking"
+    },
+    {
+     "id": 458770,
+     "name": "Minikin City",
+     "family": "Trick-taking"
+    },
+    {
+     "id": 468836,
+     "name": "Oshaka Trick",
+     "family": "Trick-taking"
+    },
+    {
+     "id": 429293,
+     "name": "The Lord of the Rings: The Fellowship of the Ring – Trick-Taking Game",
+     "family": "Trick-taking"
+    },
+    {
+     "id": 456965,
+     "name": "Trick to the Future",
+     "family": "Trick-taking"
+    },
+    {
+     "id": 448179,
+     "name": "Pipoca",
+     "family": "Ladder Climbing"
+    },
+    {
+     "id": 475385,
+     "name": "LOOP",
+     "family": "Ladder Climbing"
+    },
+    {
+     "id": 443195,
+     "name": "Haunted Mouse",
+     "family": "Ladder Climbing"
+    },
+    {
+     "id": 347218,
+     "name": "Dickory",
+     "family": "Ladder Climbing"
+    },
+    {
+     "id": 422368,
+     "name": "Lepidoptery",
+     "family": "Ladder Climbing"
+    },
+    {
+     "id": 420385,
+     "name": "The Yellow House",
+     "family": "Ladder Climbing"
+    },
+    {
+     "id": 402207,
+     "name": "YRO",
+     "family": "Push Your Luck"
+    },
+    {
+     "id": 352454,
+     "name": "Trailblazers",
+     "family": "Push Your Luck"
+    },
+    {
+     "id": 458391,
+     "name": "Honeypot",
+     "family": "Push Your Luck"
+    },
+    {
+     "id": 439803,
+     "name": "L'oaf",
+     "family": "Push Your Luck"
+    },
+    {
+     "id": 438119,
+     "name": "Please Don't Burn My Village!",
+     "family": "Push Your Luck"
+    },
+    {
+     "id": 192312,
+     "name": "Mr. Cabbagehead's Garden",
+     "family": "Push Your Luck"
+    },
+    {
+     "id": 416851,
+     "name": "Castle Combo",
+     "family": "Set Collection"
+    },
+    {
+     "id": 379629,
+     "name": "Knarr",
+     "family": "Set Collection"
+    },
+    {
+     "id": 385761,
+     "name": "Faraway",
+     "family": "Set Collection"
+    },
+    {
+     "id": 368017,
+     "name": "Point City",
+     "family": "Set Collection"
+    },
+    {
+     "id": 223040,
+     "name": "Fantasy Realms",
+     "family": "Set Collection"
+    },
+    {
+     "id": 156336,
+     "name": "Onirim (Second Edition)",
+     "family": "Set Collection"
+    }
+   ],
+   "variants": [
+    {
+     "rank": 1,
+     "title": "Lay the Table",
+     "family": "Push Your Luck",
+     "hook": "Your neighbour arranges nine face-down cards for you. Six are treats. What you leave, they keep.",
+     "core_twist": "The player on your right takes six treat cards and three traps and lays them face-down in a three-by-three grid in front of you. You turn over cards one at a time and stop when you choose. A second trap loses everything. Any treats you leave unturned go to the player who laid the table.",
+     "total": 75.5
+    },
+    {
+     "rank": 2,
+     "title": "Rollover",
+     "family": "Trick-taking",
+     "hook": "Every trick won without a trump adds to the jackpot. The next trump takes it.",
+     "core_twist": "A trick won by a plain card scores a point and also puts a chip in the jackpot. A trick won by a trump scores no point but takes every chip in the jackpot. Trumps are worth nothing early and a great deal after a run of quiet tricks, and everyone can see the pot.",
+     "total": 74.7
+    },
+    {
+     "rank": 3,
+     "title": "Renege",
+     "family": "Trick-taking",
+     "hook": "You're allowed to say you can't follow suit when you can. Just don't get caught.",
+     "core_twist": "Any card that does not follow suit is played face-down with the words 'can't follow' and cannot win. Before the next card is played, any one opponent may challenge. A liar who is caught loses two points and must play a legal card; a wrong challenge costs the challenger one. Face-down cards go unseen to the trick's winner.",
+     "total": 70.5
+    },
+    {
+     "rank": 4,
+     "title": "Three-Way Ladder",
+     "family": "Ladder Climbing",
+     "hook": "Singles beat runs, runs beat sets, sets beat singles.",
+     "core_twist": "A play can be beaten in two ways: by a higher play of the same kind, or by any play of the kind that beats it, whatever its rank. A single beats any run, a run beats any set, and a set beats any single. No card is ever unbeatable, and the shape you lead decides which of your opponents can answer.",
+     "total": 69.7
+    },
+    {
+     "rank": 5,
+     "title": "Cookie Jar",
+     "family": "Push Your Luck",
+     "hook": "Everyone secretly takes one, two or three. Empty the jar and the greediest get nothing.",
+     "core_twist": "A jar card shows how many cookies are available this round. All players secretly choose a card for one, two or three and reveal together. If the total is within the jar, everyone gets what they asked for. If it is over, whoever asked for the most gets nothing and the rest are served.",
+     "total": 69.7
+    },
+    {
+     "rank": 6,
+     "title": "Bucket Chain",
+     "family": "Ladder Climbing",
+     "hook": "Everyone plays once, each higher than the last, and nobody may pass. Do it five times.",
+     "core_twist": "Cooperative. A round succeeds only if every player in turn plays exactly once, each play beating the one before, with no passes. The team needs five successful rounds before the hands run out, and may not discuss cards. The leader must start low enough for everyone to follow and high enough not to waste the small cards.",
+     "total": 69.6
+    },
+    {
+     "rank": 7,
+     "title": "Four Out of Five",
+     "family": "Set Collection",
+     "hook": "Collect as many colours as you can. All five and you score nothing.",
+     "core_twist": "You must take one card from the market every turn. At the end you score the number of cards you hold multiplied by the number of different colours among them, unless you hold all five colours, in which case you score zero. Late in the game the market becomes a minefield and players choose what to leave each other.",
+     "total": 69.2
+    },
+    {
+     "rank": 8,
+     "title": "Bribe the Judge",
+     "family": "Ladder Climbing",
+     "hook": "Your play isn't high enough? Hand over a card for every rank you're short.",
+     "core_twist": "You may beat a play with one of the same shape that is lower, by giving the player you are beating one card from your hand for each rank you fall short. Those cards go into their hand. You shed a weak play and some rubbish at once; they are beaten and end up holding more.",
+     "total": 68.7
+    },
+    {
+     "rank": 9,
+     "title": "Five a Day",
+     "family": "Set Collection",
+     "hook": "Take two cards that sit side by side. Keep one, and give the other to someone else.",
+     "core_twist": "On your turn take two adjacent cards from a market row: one for yourself and one for any opponent of your choice. At the end you score five times your smallest colour pile plus one per card. You need a balanced plate, and half of what everyone receives is chosen by a rival.",
+     "total": 68.5
+    },
+    {
+     "rank": 10,
+     "title": "Help Yourself",
+     "family": "Hybrid",
+     "hook": "The first card is free. For each one after, flip the deck and hope it isn't a colour you've just taken.",
+     "core_twist": "A market draft with a gamble for seconds. Take one card from the market at no risk. For every extra card you take, flip the top of the deck first: if it matches the colour of any card you have taken this turn, you lose all of this turn's cards. Sets score at the end.",
+     "total": 68.4
+    },
+    {
+     "rank": 11,
+     "title": "Pass the Trouble",
+     "family": "Push Your Luck",
+     "hook": "The hazards you turned over and survived are waiting for the next player.",
+     "core_twist": "Flip cards and bank when you like; a third hazard is a bust. When you bank, the hazards you revealed stay on the table and count against the next player from their first flip. A bust clears them. Stopping with two hazards showing leaves your neighbour one flip from disaster.",
+     "total": 67.0
+    },
+    {
+     "rank": 12,
+     "title": "Sell-By",
+     "family": "Set Collection",
+     "hook": "Your shelf holds five. Every new card pushes the oldest one off the end.",
+     "core_twist": "Each card you take from the market goes on the left of your shelf and everything shifts right; a sixth card falls off and is lost. Whenever three cards of a kind are on your shelf together, you may sell them for points and remove them. Sets must be assembled inside a moving window of five.",
+     "total": 66.9
+    },
+    {
+     "rank": 13,
+     "title": "Sold Out",
+     "family": "Set Collection",
+     "hook": "Four stacks, one per colour. When a stack runs out, that colour is scored there and then.",
+     "core_twist": "The deck is dealt into four face-up stacks by colour. On your turn take the top card of any stack. The moment a stack is emptied its colour is scored: most cards of it earns five, second most two. Everyone can count the stacks, so who takes the last card of a colour, and when, is the contest.",
+     "total": 66.8
+    },
+    {
+     "rank": 14,
+     "title": "Smash and Grab",
+     "family": "Hybrid",
+     "hook": "Take as many jewels as you like from the case. Every one after the first rings the alarm deck.",
+     "core_twist": "Set collection with a push-your-luck price. On your turn take one gem from the display for free. Each further gem requires flipping an alarm card; the third bell among them means you drop everything taken this turn. Gems score as sets of three of a kind and as one of each.",
+     "total": 66.4
+    },
+    {
+     "rank": 15,
+     "title": "Bubble",
+     "family": "Push Your Luck",
+     "hook": "Prices keep rising until the card that pops them. Sell before it turns up.",
+     "core_twist": "Four goods have price markers and every player holds a few of each. On your turn either sell all your cards of one good at its current price, or flip a market card, which raises one good's price by one or two. Each good has two pop cards in the deck: the second sends its price to zero for everyone still holding.",
+     "total": 66.2
+    },
+    {
+     "rank": 16,
+     "title": "Out on a Limb",
+     "family": "Push Your Luck",
+     "hook": "Everyone is climbing the same tree. The higher the fruit, the further you fall when the branch goes.",
+     "core_twist": "Each player has a climber on a shared tree with six heights. On your turn either climb one level and flip a branch card, or pick the fruit at your height and return to the ground. Crack cards accumulate for everyone; at the fifth crack, every climber above the third level falls and scores nothing for this climb.",
+     "total": 66.2
+    },
+    {
+     "rank": 17,
+     "title": "One for the Road",
+     "family": "Push Your Luck",
+     "hook": "You've banked. Now your neighbour dares you to flip once more, double or nothing.",
+     "core_twist": "After you bank, the player on your left may challenge you to one more flip. You may decline and keep what you banked. If you accept and the card is safe, your bank for the turn is doubled; if it is a hazard, the whole bank goes to the challenger.",
+     "total": 66.2
+    },
+    {
+     "rank": 18,
+     "title": "Lazy Susan",
+     "family": "Set Collection",
+     "hook": "Take the dish in front of the arrow. Its number turns the table for the next player.",
+     "core_twist": "Eight cards sit in a ring with a pointer. On your turn take the card at the pointer, or pay a token to take the one before or after it. The pointer then moves on by the number printed on the card you took, and the gap is refilled. Your choice of dish decides what the next player is offered.",
+     "total": 66.2
+    },
+    {
+     "rank": 19,
+     "title": "Silver Medal",
+     "family": "Ladder Climbing",
+     "hook": "First to empty their hand scores one. Second scores three.",
+     "core_twist": "The hand continues after the first player goes out. The second player to empty their hand scores three points, the first scores one, and everyone else nothing. Racing out is a mistake; what you want is to be ready to finish the moment somebody else does.",
+     "total": 65.8
+    },
+    {
+     "rank": 20,
+     "title": "Stakes on the Table",
+     "family": "Trick-taking",
+     "hook": "Six stake tokens, from plus three to minus three. The leader picks which one this trick is for.",
+     "core_twist": "A shared set of stake tokens lies in view: +3, +2, +1, -1, -2, -3, plus blanks to fill out the round. Before leading, the leader chooses any remaining token and that is what the trick is worth to its winner. Each token is used once, so a good hand must also decide when the good and bad tricks happen.",
+     "total": 65.6
+    },
+    {
+     "rank": 21,
+     "title": "Unbeatable",
+     "family": "Hybrid",
+     "hook": "Lead a play and bet that nobody can top it.",
+     "core_twist": "Climbing with a wager on every lead. When you lead, you may declare the play unbeatable. If everyone passes, you discard two extra cards. If anyone beats it, you draw two. The declaration is optional, so staying silent on a strong lead is information too.",
+     "total": 65.6
+    },
+    {
+     "rank": 22,
+     "title": "Inspection Day",
+     "family": "Set Collection",
+     "hook": "Your collection is one stack, and only the top three cards count when the inspector calls.",
+     "core_twist": "Each card you take goes on top of your single stack. Five inspection cards are shuffled through the deck. When one appears, every player scores their top three cards: three of a colour, a run of three, or three of a rank. A card buried deeper is worth nothing, and nobody knows exactly when the next inspection comes.",
+     "total": 64.6
+    },
+    {
+     "rank": 23,
+     "title": "Held Back",
+     "family": "Hybrid",
+     "hook": "You play seven of your ten cards. The three you keep are scored as a set.",
+     "core_twist": "Trick-taking with a set left in the hand. Ten cards are dealt and seven tricks played, a point each. The three cards you never play are then scored: three of a rank is worth six, a run of three in one suit five, three of a suit two. The cards that would win tricks are often the ones that make the set.",
+     "total": 64.3
+    },
+    {
+     "rank": 24,
+     "title": "Moth-Eaten",
+     "family": "Set Collection",
+     "hook": "The bigger the set, the more it's worth, and the more the moths like it.",
+     "core_twist": "Sets of a colour score the square of their size. At any time on your turn you may store a set, banking it at its current size. Moth cards are mixed into the deck: when one appears, the largest unstored set on the table loses a card. Growing a set and keeping it are separate problems.",
+     "total": 63.7
+    },
+    {
+     "rank": 25,
+     "title": "Nine Squares",
+     "family": "Hybrid",
+     "hook": "Nine tricks, nine squares. Every card you play, win or lose, goes into your grid.",
+     "core_twist": "Trick-taking that builds a tableau. After each trick, every player places the card they played into an empty space of their own three-by-three grid. Rows and columns score for three of a suit or a run of three; tricks score a point each. The card that wins the trick is often not the card your grid wants.",
+     "total": 63.5
+    },
+    {
+     "rank": 26,
+     "title": "Last Brick",
+     "family": "Set Collection",
+     "hook": "Everyone builds the same sets in the middle of the table. Whoever lays the fourth card takes the lot.",
+     "core_twist": "Sets are built in the centre, one per colour. On your turn add a card from your hand to the set of its colour and draw. The player who lays the fourth card of a set takes all four and scores their total. Laying the third card sets up whoever plays next, so every contribution is a calculation about your neighbour's hand.",
+     "total": 63.3
+    },
+    {
+     "rank": 27,
+     "title": "Uphill All the Way",
+     "family": "Trick-taking",
+     "hook": "Every card you play goes in a row. You score your longest climb.",
+     "core_twist": "Each player lays the cards they play in a row in front of them, in order. Tricks are a point each. At the end of the round you also score the length of the longest stretch of your row in which every card is higher than the one before, whatever the suits. Winning tricks and climbing rarely want the same card.",
+     "total": 63.0
+    },
+    {
+     "rank": 28,
+     "title": "Skunk",
+     "family": "Ladder Climbing",
+     "hook": "One card stinks. You can only get rid of it inside a run, or by winning a round and handing it on.",
+     "core_twist": "The skunk card is worth minus five to whoever holds it when the hand ends. It may be shed only as part of a run of three or more, where it counts as any rank. A player holding it who wins a round may instead give it to any player who passed in that round.",
+     "total": 63.0
+    },
+    {
+     "rank": 29,
+     "title": "Bottom of the Barrel",
+     "family": "Push Your Luck",
+     "hook": "Draw one, two or three cards a turn. Somewhere in the last five is the rotten one.",
+     "core_twist": "A deck of twenty-one point cards has one rotten apple shuffled into its bottom five. On your turn you must draw one, two or three cards and keep them. Whoever draws the rotten apple loses everything they have drawn. As the deck runs down, the number you take decides who is left facing it.",
+     "total": 62.2
+    },
+    {
+     "rank": 30,
+     "title": "Tens",
+     "family": "Set Collection",
+     "hook": "A set is any group of one colour that adds up to exactly ten.",
+     "core_twist": "Cards are numbered one to nine in four colours. Take one card a turn from the market. Whenever cards of one colour in front of you total exactly ten, bundle them: a bundle scores a point per card in it. Loose cards at the end cost a point each. Small cards make bigger bundles and leave more to chance.",
+     "total": 61.7
+    },
+    {
+     "rank": 31,
+     "title": "What's In",
+     "family": "Set Collection",
+     "hook": "Whatever most people chose this round is out of fashion.",
+     "core_twist": "Each round all players secretly play one card from their hand to their wardrobe and reveal together. The colour played by the most players is out: those cards score nothing. The colour played by the fewest is in and scores double. Everything else scores its face value. Then hands pass left.",
+     "total": 61.0
+    },
+    {
+     "rank": 32,
+     "title": "Best of Three",
+     "family": "Trick-taking",
+     "hook": "Win as many tricks as you like. Only your three best count.",
+     "core_twist": "Tricks are kept apart and each is worth the pips of the cards in it. At the end of the round each player scores only their three most valuable tricks. A fourth trick is wasted effort unless it is better than one you hold, so strong hands hunt for rich tricks and leave the thin ones.",
+     "total": 60.8
+    },
+    {
+     "rank": 33,
+     "title": "House Numbers",
+     "family": "Ladder Climbing",
+     "hook": "Everyone has a lucky number, and their cards of that rank beat anything.",
+     "core_twist": "Before the hand each player takes a house-number tile in turn, lowest score first; no two players share a number. Your cards of that rank are your top rank, above everything, as singles or sets. Everyone knows whose 4s to fear, and how many 4s you might hold.",
+     "total": 60.8
+    },
+    {
+     "rank": 34,
+     "title": "Tall Poppy",
+     "family": "Push Your Luck",
+     "hook": "Bank as much as you can. Just not the most.",
+     "core_twist": "Everyone takes one push-your-luck turn per round, flipping and banking as usual. When all have finished, the player who banked the most this round loses half of it, rounded up, to the bank. You are steering toward second place with only partial knowledge of what the players after you will do.",
+     "total": 60.8
+    },
+    {
+     "rank": 35,
+     "title": "Thoughtful Gifts",
+     "family": "Set Collection",
+     "hook": "You never choose your own cards. The player on your right chooses them for you.",
+     "core_twist": "On your turn, look at the three cards in the market and give one to the player on your left; it is refilled. Everyone's collection is built entirely from what their right-hand neighbour chose to give them. With only three to pick from, you are often forced to hand over exactly what they wanted.",
+     "total": 60.6
+    },
+    {
+     "rank": 36,
+     "title": "Clear Your Plate",
+     "family": "Ladder Climbing",
+     "hook": "Whenever you lead, the lead has to include the lowest card in your hand.",
+     "core_twist": "A lead may be any single, set or run, but it must contain the lowest-ranked card the leader holds. Leads can no longer be used to cash a strong combination while the rubbish waits. To lead your run of 7-8-9 you first have to get rid of the 2.",
+     "total": 60.5
+    },
+    {
+     "rank": 37,
+     "title": "Three Left",
+     "family": "Ladder Climbing",
+     "hook": "Get down to three cards and you have to play them face-up.",
+     "core_twist": "A player with three cards or fewer lays their hand face-up on the table and plays from it openly. Everyone can see exactly what the leader needs to finish and can lead the shapes that leave them stranded. Getting close is easy; closing out in full view is the game.",
+     "total": 60.3
+    },
+    {
+     "rank": 38,
+     "title": "Forgery",
+     "family": "Set Collection",
+     "hook": "One painting in each of your collections may be hung face-down. Is it what you say it is?",
+     "core_twist": "Players add cards to colour sets in front of them. Once per set you may add a card face-down, claiming it belongs. At the end each player may challenge one face-down card anywhere: a forgery is removed and the challenger scores three; a genuine painting scores its owner three more. Unchallenged cards count as claimed.",
+     "total": 60.0
+    },
+    {
+     "rank": 39,
+     "title": "Jack of All Trades",
+     "family": "Trick-taking",
+     "hook": "You may win one trick with each suit. Win a second with the same suit and it goes to someone else.",
+     "core_twist": "Each player has four markers, one per suit. Winning a trick with a suit turns its marker over. If you would win a second trick with a suit you have already used, the trick passes to the next-highest card played by a player who has not used that suit. Four tricks is the most anyone can take.",
+     "total": 59.8
+    },
+    {
+     "rank": 40,
+     "title": "No More Excuses",
+     "family": "Ladder Climbing",
+     "hook": "You get three passes a hand. After that you play or you draw two.",
+     "core_twist": "Each player has three pass tokens for the hand. Passing costs one. A player with none left who cannot or will not beat the table must draw two cards from the deck. The early rounds, when passing feels free, are where the hand is won or lost.",
+     "total": 59.4
+    },
+    {
+     "rank": 41,
+     "title": "Evens and Odds",
+     "family": "Trick-taking",
+     "hook": "The first and third players to a trick are partners against the second and fourth.",
+     "core_twist": "In every trick, the players who play first and third are a team against those who play second and fourth, and both members of the side that takes the trick score a point. Because the winner leads, the teams are redrawn each trick. With three players the second seat plays alone and scores double.",
+     "total": 59.3
+    },
+    {
+     "rank": 42,
+     "title": "Loser's Choice",
+     "family": "Trick-taking",
+     "hook": "The winner takes the trick. Whoever played the lowest card says who leads next.",
+     "core_twist": "The trick goes to the highest card as usual, but the right to lead is not automatic. The player of the lowest card of the led suit names the next leader, who may be anyone, themselves included. The weakest hand at the table decides who has control.",
+     "total": 59.1
+    },
+    {
+     "rank": 43,
+     "title": "Tall Stories",
+     "family": "Push Your Luck",
+     "hook": "Three stacks. Every card you flip must go on one of them, and be higher than what's on top.",
+     "core_twist": "You have three stacks in front of you. Each card you flip must be placed on a stack whose top card it outranks, or on an empty stack. If it fits nowhere, you lose every card placed this turn. Stop when you like and score a point per card; the stacks stay for your next turn.",
+     "total": 59.1
+    },
+    {
+     "rank": 44,
+     "title": "Pick a Card",
+     "family": "Trick-taking",
+     "hook": "You won the lead, but the player on your right chooses what you lead with, without looking.",
+     "core_twist": "The leader fans their hand face-down toward the player on their right, who draws one card unseen. That card must be led. The leader may arrange the fan however they like first. Winning a trick gives you the lead and takes away your choice of card, so control is never complete.",
+     "total": 58.8
+    },
+    {
+     "rank": 45,
+     "title": "Dinner Guests",
+     "family": "Set Collection",
+     "hook": "Seven guests round your table. Each has someone they want to sit beside and someone they can't stand.",
+     "core_twist": "Your hand of seven is kept in a fixed circle. Every guest card names one type it likes and one it dislikes: plus two for each liked neighbour, minus two for each disliked one. On your turn draw from the deck or the face-up discards, insert the card anywhere in your circle, and discard another. The game ends when ten cards have been discarded.",
+     "total": 58.8
+    },
+    {
+     "rank": 46,
+     "title": "Carry-On",
+     "family": "Set Collection",
+     "hook": "Pack sets into a bag that holds twenty. Go over and the heaviest thing comes out.",
+     "core_twist": "Every card has a weight and belongs to a set. You take one card a turn from the market into your bag, which may total twenty. If a card takes you over, you must discard your single heaviest card. Complete sets score well and the best pieces are the heaviest, so a set finished late can cost the keystone of another.",
+     "total": 58.4
+    },
+    {
+     "rank": 47,
+     "title": "Sleepwalkers",
+     "family": "Trick-taking",
+     "hook": "Three tricks in a row won by the same colour open a door. Open all four before the cards run out.",
+     "core_twist": "Cooperative. A door of a colour opens when three consecutive tricks are won by cards of that colour, by any players. Four doors must be opened across three hands, with no talk about cards. Nightmare cards in the deck win any trick they are played to and break the chain.",
+     "total": 58.2
+    },
+    {
+     "rank": 48,
+     "title": "One of a Kind",
+     "family": "Set Collection",
+     "hook": "Your set only scores if nobody else has one the same size.",
+     "core_twist": "At the end, each colour is checked across the table. A player scores twice the number of cards they hold in that colour only if no other player holds exactly the same number; tied counts cancel. All collections are public throughout, so every card you take changes what two other people need.",
+     "total": 58.1
+    },
+    {
+     "rank": 49,
+     "title": "By a Whisker",
+     "family": "Ladder Climbing",
+     "hook": "Beat the last play by exactly one rank and shed a bonus card.",
+     "core_twist": "When your play outranks the previous play by exactly one, you may immediately discard one extra single card from your hand. Precision is rewarded over power: answering a 6 with a 7 is better than answering it with a king.",
+     "total": 58.0
+    },
+    {
+     "rank": 50,
+     "title": "Rota",
+     "family": "Trick-taking",
+     "hook": "Your dial says which suit you need to win with next. Any other win counts for nothing.",
+     "core_twist": "Each player has a dial showing the four suits in a circle, starting on a different one. A trick scores only if you win it with a card of the suit your dial points to; the dial then moves to the next suit. Tricks won with the wrong suit still give you the lead.",
+     "total": 57.8
+    },
+    {
+     "rank": 51,
+     "title": "No Deal",
+     "family": "Push Your Luck",
+     "hook": "You hold a sealed prize. As the others are revealed, your neighbour keeps offering to buy it.",
+     "core_twist": "Each player has one face-down prize card they have not seen. On your turn, reveal one card from the unseen pool, which shows what your prize is not. The player on your left then offers you a number of their points for your card. Accept and swap, or refuse and play on. Prizes run from minus three to ten.",
+     "total": 57.7
+    },
+    {
+     "rank": 52,
+     "title": "Mine the Road",
+     "family": "Push Your Luck",
+     "hook": "When you bank, you bury one of your hazards back in the deck, and only you know how deep.",
+     "core_twist": "After banking, take one hazard you revealed this turn and slide it into the top five cards of the deck at a position of your choice, out of sight of the others. The next players know a hazard is close and not where. If you revealed no hazard, you bury nothing.",
+     "total": 57.2
+    },
+    {
+     "rank": 53,
+     "title": "Pigeonholes",
+     "family": "Set Collection",
+     "hook": "Nine slots, and every card's number says which row it has to go in.",
+     "core_twist": "Take one card a turn from a market of four and place it in your three-by-three grid. Cards numbered 1 to 3 must go in the top row, 4 to 6 in the middle, 7 to 9 in the bottom; you choose the column and may cover a card already there. Columns score for three of a colour, rows for three different colours.",
+     "total": 57.0
+    },
+    {
+     "rank": 54,
+     "title": "Buffet Queue",
+     "family": "Hybrid",
+     "hook": "Climb to be first in the queue. The buffet is the prize.",
+     "core_twist": "Climbing decides a set-collection draft. Each round is one lap of beat-or-pass. Players then choose from a row of dish cards in the order they stayed in: the last to play picks first, the first to pass picks last. Cards played are spent, and dishes score as sets at the end.",
+     "total": 57.0
+    },
+    {
+     "rank": 55,
+     "title": "Strength in Numbers",
+     "family": "Ladder Climbing",
+     "hook": "More cards beats fewer. Only when the count is equal does rank matter.",
+     "core_twist": "Any legal combination may be played on any other. A play with more cards beats any play with fewer, whatever their ranks; plays with the same number of cards are compared by their highest card. A run of four low cards beats a pair of tens, and is beaten by any five.",
+     "total": 56.8
+    },
+    {
+     "rank": 56,
+     "title": "Framed",
+     "family": "Set Collection",
+     "hook": "Paintings are worth nothing without a frame, and a frame is a liability without a painting.",
+     "core_twist": "The market holds paintings in four styles and a few frames for each style. Paintings score their value only if you own a frame of their style; one frame covers all of them. A frame with no painting to hold costs two. Frames are scarce, and taking one early tells everyone what you are collecting.",
+     "total": 56.7
+    },
+    {
+     "rank": 57,
+     "title": "The Dregs",
+     "family": "Trick-taking",
+     "hook": "The lowest card of each trick stays on the table and becomes the next lead.",
+     "core_twist": "After a trick is taken, its lowest card is left behind as the lead of the next trick. It belongs to nobody and cannot win. The previous winner plays first to it and everyone must follow its suit. Nobody ever chooses what is led; you choose only what you leave.",
+     "total": 56.5
+    },
+    {
+     "rank": 58,
+     "title": "Tea Service",
+     "family": "Hybrid",
+     "hook": "Work together to complete six tea sets, one trick at a time.",
+     "core_twist": "Cooperative trick-taking toward shared sets. Six sets each need a cup, a saucer and a spoon of one colour. The winner of each trick may place one card from that trick onto the shared board if its piece is still missing. Nobody may discuss their hand. Complete all six before the cards run out.",
+     "total": 56.2
+    },
+    {
+     "rank": 59,
+     "title": "Wooden Spoon",
+     "family": "Ladder Climbing",
+     "hook": "Before the hand, secretly bet on who will finish last. It can't be you.",
+     "core_twist": "After looking at their cards, each player secretly names an opponent they expect to be last to empty their hand. A correct bet scores three, on top of the usual points for going out early. You know your own hand, and you can spend the round making your prediction come true.",
+     "total": 55.8
+    },
+    {
+     "rank": 60,
+     "title": "Collector's Edge",
+     "family": "Hybrid",
+     "hook": "Your trump suit is whichever colour you've captured the most of.",
+     "core_twist": "Trick-taking steered by a collection. Captured cards are sorted by suit in front of each player. Your personal trump is the suit you currently hold most of in captures; a tie means you have none. Everyone can see everyone's trump, and it shifts as tricks are taken, so feeding a rival the wrong colour changes what their hand is worth.",
+     "total": 55.6
+    },
+    {
+     "rank": 61,
+     "title": "Trophy Cabinet",
+     "family": "Hybrid",
+     "hook": "Everything you shed goes on show, and your cabinet is scored at the end.",
+     "core_twist": "Climbing in which the cards you play are your collection. Each play you make stays face-up in front of you. When someone goes out, players score for sets in their cabinet: four points for each colour in which they have shed five or more. What you play to beat the table also has to be what you want on display.",
+     "total": 55.5
+    },
+    {
+     "rank": 62,
+     "title": "Crate Digging",
+     "family": "Hybrid",
+     "hook": "Flip through the crate one record at a time. Pass on one and you can't go back.",
+     "core_twist": "Set collection where the market is a gamble. On your turn turn cards from the deck one at a time, buying or passing each as it appears; a passed card is gone. You may buy at most three, and you may stop at any point. A closing-time card ends your turn at once. Records score as sets by artist.",
+     "total": 55.5
+    },
+    {
+     "rank": 63,
+     "title": "Swap Contracts",
+     "family": "Trick-taking",
+     "hook": "After three tricks, you may trade your bid with anyone who agrees.",
+     "core_twist": "Players bid an exact number of tricks on a card in front of them. After the third trick there is one round of offers: in turn, each player may propose swapping bid cards with another, and the swap happens if both agree. Two players whose rounds have gone wrong in opposite directions can rescue each other.",
+     "total": 55.3
+    },
+    {
+     "rank": 64,
+     "title": "Batting Order",
+     "family": "Trick-taking",
+     "hook": "Win a trick and you decide who plays second, third and last in the next one.",
+     "core_twist": "The winner of a trick leads the next and also hands out numbered order tokens to the other players, setting the sequence in which they must play. You choose who has to commit early and who gets to see everything, one trick at a time.",
+     "total": 55.1
+    },
+    {
+     "rank": 65,
+     "title": "Meld the Spoils",
+     "family": "Hybrid",
+     "hook": "Win tricks for the cards in them, then lay those cards down as sets.",
+     "core_twist": "Trick-taking that feeds a rummy. Captured cards are kept face-up. At any time after winning a trick you may lay down a meld from your captured cards, three of a rank or a run of three in a suit, for five points. Captured cards still unmelded at the end cost a point each.",
+     "total": 54.6
+    },
+    {
+     "rank": 66,
+     "title": "The House Leads",
+     "family": "Ladder Climbing",
+     "hook": "Nobody gets a free lead. Every round starts with a card off the deck.",
+     "core_twist": "Each round opens with a single card turned from the deck, and players in turn must beat it or pass. The last player to play wins the round and discards any one card from their hand as a reward. There is no way to lead your own rubbish, so low cards leave only as rewards.",
+     "total": 54.2
+    },
+    {
+     "rank": 67,
+     "title": "Got, Got, Need",
+     "family": "Set Collection",
+     "hook": "Open a pack, stick in what's new, and swap your doubles with the table.",
+     "core_twist": "Each player fills an album of sixteen numbered spaces. On your turn draw three cards: new ones go in the album, duplicates go face-up on your swaps pile. You may then make one swap with any player who also has a duplicate showing, one for one, and they cannot refuse. First full album wins; completed rows score on the way.",
+     "total": 54.0
+    },
+    {
+     "rank": 68,
+     "title": "Glass Lunchbox",
+     "family": "Set Collection",
+     "hook": "Pick one and pass the rest, with every hand face-up for all to see.",
+     "core_twist": "A pick-and-pass draft in which all hands lie open on the table. Everyone chooses at once, keeps one card and slides the rest to the left. You can see exactly what your neighbour needs from the hand you are about to pass them, and what is coming to you in two turns' time.",
+     "total": 53.7
+    },
+    {
+     "rank": 69,
+     "title": "Pick a Side",
+     "family": "Set Collection",
+     "hook": "Split three cards into two offers, one of them face-down. Your opponent chooses first.",
+     "core_twist": "Two players. The active player draws three cards and makes two offers: one card face-down, and two cards face-up. The opponent takes either offer and the active player keeps the other. Sets of a colour score by size, and a few cards are negative, so the hidden card may be a gift or a trap.",
+     "total": 53.6
+    },
+    {
+     "rank": 70,
+     "title": "Sight Unseen",
+     "family": "Hybrid",
+     "hook": "Bid before you've looked at your cards and it's worth triple.",
+     "core_twist": "A gamble before trick-taking. Hands are dealt as three face-down packets of three. You may bid your exact trick count before turning any packet for triple points, after one for double, or after two for the ordinary score. Once you bid, you pick up everything. The round is then played normally.",
+     "total": 53.4
+    },
+    {
+     "rank": 71,
+     "title": "A Step Above",
+     "family": "Ladder Climbing",
+     "hook": "You can only beat a card with one that is one, two or three higher. The ranks run in a circle.",
+     "core_twist": "Ranks one to ten form a loop. A play is beaten only by a play of the same shape that is between one and three ranks above it, counting round the loop, so a 9 can be beaten by a 10, a 1 or a 2 and by nothing else. There is no highest card, and every rank has exactly three that answer it.",
+     "total": 53.3
+    },
+    {
+     "rank": 72,
+     "title": "How Far?",
+     "family": "Push Your Luck",
+     "hook": "Everyone dials in how far they'll go before a single card is turned.",
+     "core_twist": "All players secretly set a dial from one to six. Then one shared row is flipped, card by card. The row ends at the second hazard. Players whose number is no greater than the count of safe cards before that point score their number; anyone who dialled further scores nothing.",
+     "total": 53.1
+    },
+    {
+     "rank": 73,
+     "title": "Keep the Chain",
+     "family": "Push Your Luck",
+     "hook": "Each card you flip must match the last in colour or in number.",
+     "core_twist": "Flip a card to start a chain. Every further flip must share a colour or a number with the card before it; if it shares neither, the chain is broken and scores nothing. Stop at any time to score its length. You hold two cards in hand that you may play into the chain in place of a flip.",
+     "total": 52.9
+    },
+    {
+     "rank": 74,
+     "title": "Parting Shot",
+     "family": "Ladder Climbing",
+     "hook": "When you go out, the player on your left has to beat your last play or draw two.",
+     "core_twist": "The play with which a player empties their hand is a parting shot. The next player in turn must beat it at once or draw two cards from the deck. The hand continues for second place. How you finish matters as well as when.",
+     "total": 52.7
+    },
+    {
+     "rank": 75,
+     "title": "Last Leaf",
+     "family": "Trick-taking",
+     "hook": "Whoever plays the final card of a suit gets a bonus, so count carefully.",
+     "core_twist": "Tricks are a point each. In addition, the player who plays the very last card of each suit to appear in the round, the one after which none of that suit remains anywhere, scores two. Every card is dealt, so the count can be known exactly, and holding back the right low card is worth as much as two tricks.",
+     "total": 52.6
+    },
+    {
+     "rank": 76,
+     "title": "Trade Up",
+     "family": "Set Collection",
+     "hook": "Your collection is always five cards. To take one from the market, you put one back.",
+     "core_twist": "Each player has exactly five cards face-up. On your turn take a card from the market and return one of yours of lower rank to the market in its place. Collections only ever improve, and what you give up becomes available to everyone else. When the deck runs out, score your best set and your best run.",
+     "total": 52.5
+    },
+    {
+     "rank": 77,
+     "title": "Two's Company",
+     "family": "Hybrid",
+     "hook": "Flip for pairs. A third of the same number is a crowd, and a crowd costs you everything.",
+     "core_twist": "Push-your-luck toward the smallest possible set. Flip cards into a row. Any two of a rank form a pair worth that rank. An unpaired card is harmless. A third card of a rank you have already paired this turn loses the whole row. Stop when you like and bank your pairs.",
+     "total": 52.5
+    },
+    {
+     "rank": 78,
+     "title": "Jigsaw Evening",
+     "family": "Set Collection",
+     "hook": "Four puzzles to finish together, and each of you may only place pieces of two colours.",
+     "core_twist": "Cooperative. Four colour sequences from one to six must be completed in order on the table. Each player is allowed to place cards of only two assigned colours; on your turn, place one card or pass one card to a neighbour, then draw. No talking about hands. The team wins if all four are finished before the deck is gone.",
+     "total": 52.2
+    },
+    {
+     "rank": 79,
+     "title": "One-Upmanship",
+     "family": "Hybrid",
+     "hook": "A rummy where every meld has to beat the last one laid.",
+     "core_twist": "Rummy melds played as a climb. On your turn draw a card, then lay a meld that beats the one on top, longer or the same length and higher, or pass. A meld scores a point per card when laid. When everyone passes the table clears and the last player to meld opens with anything.",
+     "total": 52.0
+    },
+    {
+     "rank": 80,
+     "title": "Baggage Fee",
+     "family": "Trick-taking",
+     "hook": "Can't follow suit? Then you must throw away the best card you have.",
+     "core_twist": "A player who cannot follow suit must discard their highest-ranked card of any plain suit. If they hold a trump they may play it instead. Running out of a suit, usually an advantage, now strips your hand of its best cards one by one.",
+     "total": 51.7
+    },
+    {
+     "rank": 81,
+     "title": "Glass Staircase",
+     "family": "Ladder Climbing",
+     "hook": "Both hands are face-up on the table, except for three cards each.",
+     "core_twist": "Two players. Each lays their hand face-up and keeps three cards hidden. Ordinary climbing with singles, sets and runs. Nearly everything can be calculated, so the three hidden cards on each side are the only surprises, and when to reveal one is the main decision.",
+     "total": 51.6
+    },
+    {
+     "rank": 82,
+     "title": "Starter Row",
+     "family": "Push Your Luck",
+     "hook": "Three cards are already on the table. Bid for the right to carry on from there.",
+     "core_twist": "Each round three cards are flipped as a starter row, hazards and all. Players bid points once round the table; the high bidder pays and takes over the row, flipping on or banking at once. A rich, safe start is worth paying for; a start with a hazard already showing may go for nothing.",
+     "total": 51.6
+    },
+    {
+     "rank": 83,
+     "title": "Beat It or Keep It",
+     "family": "Hybrid",
+     "hook": "In every trick you must beat the best card so far, or sit the trick out and keep your card.",
+     "core_twist": "Trick-taking played like a climb. After the lead, each player in turn must play a higher card of the led suit or a trump that beats the current best, or pass and keep their card. The last player to play takes the trick. The round ends when one hand is empty, and cards still held cost a point each.",
+     "total": 51.6
+    },
+    {
+     "rank": 84,
+     "title": "Marked Card",
+     "family": "Trick-taking",
+     "hook": "Secretly name one card you don't hold. Capture it and it's worth four tricks.",
+     "core_twist": "After the deal, each player secretly marks one card that is not in their hand by setting a suit dial and a rank dial. Tricks are a point each; capturing the trick that contains your marked card scores four more. You do not know who holds it, and its holder does not know it is wanted.",
+     "total": 51.2
+    },
+    {
+     "rank": 85,
+     "title": "Close Harmony",
+     "family": "Ladder Climbing",
+     "hook": "If your play fits together with the one before it, you both get to drop a card.",
+     "core_twist": "When the play you make joins with the previous player's play to form a bigger combination, their pair and your pair of the next rank, or their run and your card that extends it, both of you immediately discard one extra card. You are beating your neighbour and helping them in the same move.",
+     "total": 51.0
+    },
+    {
+     "rank": 86,
+     "title": "Front of the Line",
+     "family": "Ladder Climbing",
+     "hook": "Winning the round doesn't give you the lead. You bid cards for it.",
+     "core_twist": "When a round ends, each player may place cards face-down as a bid for the next lead. The largest bid wins the lead and those cards are discarded, which is shedding. Losing bidders take their cards back and draw one more. The round's winner breaks ties.",
+     "total": 50.6
+    },
+    {
+     "rank": 87,
+     "title": "Game Show",
+     "family": "Push Your Luck",
+     "hook": "Climb the prize ladder one flip at a time. A repeated colour sends you home with your last safe rung.",
+     "core_twist": "Each flip that is a colour you have not yet shown this turn moves you up a rung of a seven-step prize ladder. A repeated colour ends the turn and drops you to the last safe rung you passed, the third or the fifth. You may walk away with your current rung at any time.",
+     "total": 50.6
+    },
+    {
+     "rank": 88,
+     "title": "Each-Way Bet",
+     "family": "Push Your Luck",
+     "hook": "Before every flip, call it safe or risky. Safe scores one. Risky scores the number on the card.",
+     "core_twist": "Before each flip you declare 'safe' or 'risk'. A safe card scores one point whatever it is, and a hazard flipped as safe is simply discarded. A risk card scores its face value, but a second hazard flipped at risk loses everything from the turn, safe points included.",
+     "total": 50.4
+    },
+    {
+     "rank": 89,
+     "title": "Never Look Down",
+     "family": "Ladder Climbing",
+     "hook": "A new round doesn't start from the bottom. You have to lead higher than what just won.",
+     "core_twist": "The player who wins a round must open the next with a play that outranks the play they won with, in any shape. If they cannot, they take a penalty card and the height resets, letting them lead anything. The table climbs across rounds until somebody runs out of headroom.",
+     "total": 50.2
+    },
+    {
+     "rank": 90,
+     "title": "Biggest Hand First",
+     "family": "Ladder Climbing",
+     "hook": "The player with the most cards acts first, and the one about to go out acts last.",
+     "core_twist": "Turn order is not by seat. In every round players act in order of hand size, largest first, with ties going clockwise from the leader. The player nearest to going out always has to beat whatever everyone else has piled up.",
+     "total": 49.6
+    },
+    {
+     "rank": 91,
+     "title": "Spot the Difference",
+     "family": "Set Collection",
+     "hook": "Build a line where each card differs from the last in exactly one way.",
+     "core_twist": "Cards have a colour, a number and a shape. Each card you draft is added to either end of your line. You score the longest stretch in which every neighbouring pair differs in exactly one of the three features. A card that changes two things at once breaks the stretch.",
+     "total": 49.4
+    },
+    {
+     "rank": 92,
+     "title": "Fill the Card",
+     "family": "Hybrid",
+     "hook": "Five cards, two redraws, and a scorecard where every box can be filled once.",
+     "core_twist": "Push-your-luck feeding set collection. Draw five cards; twice you may discard any of them and redraw. Then you must score the hand in one unused box of your card: pair, three of a kind, run of four, flush, full house, or chance. A hand that fits no open box scores zero in a box of your choice.",
+     "total": 49.2
+    },
+    {
+     "rank": 93,
+     "title": "Top That Total",
+     "family": "Push Your Luck",
+     "hook": "The first player draws to a total and stands. Everyone after has to beat it without passing twenty-one.",
+     "core_twist": "The round's first player flips cards to a total and stops. Each following player must flip until they exceed the standing total, without going over twenty-one, or drop out. A player who succeeds becomes the total to beat. The last total standing wins the pot, and the first seat rotates.",
+     "total": 47.7
+    },
+    {
+     "rank": 94,
+     "title": "By the Numbers",
+     "family": "Trick-taking",
+     "hook": "You don't follow suit. You follow the number.",
+     "core_twist": "A player who holds a card of the same rank as the lead must play it; otherwise they play anything. Only cards of the led rank can win, and among those the suits are ranked in a fixed order shown on the table. If nobody matches the number, the leader takes the trick.",
+     "total": 46.6
+    },
+    {
+     "rank": 95,
+     "title": "In for a Penny",
+     "family": "Push Your Luck",
+     "hook": "The first card you turn tells you how many more you have to turn before you're allowed to stop.",
+     "core_twist": "The number on your first flip is both its value and your commitment: you must flip that many more cards before you may bank. A high opener is a big score with a long walk attached. After the commitment is met you continue or stop as you please; two hazards at any point lose the turn.",
+     "total": 46.5
+    },
+    {
+     "rank": 96,
+     "title": "Run for It",
+     "family": "Hybrid",
+     "hook": "Flip cards to build a run. Every card that doesn't fit is a gap, and two gaps end it.",
+     "core_twist": "Push-your-luck building a set. Flip a card to start a run. Each further flip either extends the run at one end by being the next rank up or down, or it is a gap. Stop to score the square of the run's length; a second gap loses it. The longer the run, the fewer cards can still extend it.",
+     "total": 46.3
+    },
+    {
+     "rank": 97,
+     "title": "On a Roll",
+     "family": "Push Your Luck",
+     "hook": "You score your longest run of one colour. Keep flipping to make it longer.",
+     "core_twist": "Flip cards into a row. When you stop, you score the square of your longest unbroken run of a single colour. Black cards belong to no colour and a second black card loses the row. A change of colour costs nothing but starts the count again.",
+     "total": 45.3
+    },
+    {
+     "rank": 98,
+     "title": "Double Booking",
+     "family": "Set Collection",
+     "hook": "You're building two rows at once. One is scored from the left, the other from the right.",
+     "core_twist": "Each card you draft goes at the end of either your day row or your night row. A card scores for symbols on the cards that come after it in the day row, and for symbols on the cards that came before it in the night row. The same card is an early promise in one row and a late payoff in the other.",
+     "total": 44.8
+    },
+    {
+     "rank": 99,
+     "title": "The Long Way Home",
+     "family": "Hybrid",
+     "hook": "Each card you add to your journey scores from the ones that come after. Stop before the second storm.",
+     "core_twist": "A positional set collection built by push-your-luck. On your turn flip a card onto the end of your row or declare the journey over. Each card scores for matching symbols on cards placed after it, so early cards need the row to go on. A second storm card ends the journey and removes its last two cards.",
+     "total": 42.3
+    },
+    {
+     "rank": 100,
+     "title": "Four Guesses",
+     "family": "Push Your Luck",
+     "hook": "Red or black, higher or lower, inside or outside, which suit. Bank after any of them.",
+     "core_twist": "A turn is up to four guesses about the next card: its colour, then whether it is higher or lower than the last, then inside or outside the two shown, then its suit. Correct guesses are worth one, two, four and eight. You may bank after any guess; a wrong one loses the turn's winnings.",
+     "total": 35.4
+    }
+   ]
   }
  ]
 }
