@@ -1,6 +1,6 @@
-# Trick-taking watchlist — 2026-12-06
+# Trick-taking watchlist — 2026-12-07
 
-Scope: trick-taking, playable at 2–4 players, weight 1.5–2.0. Plays = logged plays over the 7 days before the snapshot. Δ compares with 2026-11-29.
+Scope: trick-taking, playable at 2–4 players, weight 1.5–2.0. Plays = logged plays over the 7 days before the snapshot. Δ compares with 2026-11-30.
 
 \* weight unconfirmed (fewer than 5 votes).
 
@@ -8,51 +8,51 @@ Scope: trick-taking, playable at 2–4 players, weight 1.5–2.0. Plays = logged
 
 | Game | Year | Players | Weight | Plays | Δ | Plays/100 owners | Wishlist | Hot # | Heat |
 |---|---|---|---|---|---|---|---|---|---|
-| [Schadenfreude](https://boardgamegeek.com/boardgame/324711) | 2020 | 3–5 | 1.76 | 727 | -112 | 16.2 | 2662 | 11 | 96.5 |
-| [Apocalypse](https://boardgamegeek.com/boardgame/470482) | 2026 | 3–6 | 2.00 | 110 | +25 | 24.3 | 244 |  | 81.8 |
-| [The Lord of the Rings: The Return of the King – Trick-Taking Game](https://boardgamegeek.com/boardgame/482565) \* | 2027 | 1–4 | 2.00 | 60 | +48 | 81.1 | 833 |  | 81.1 |
-| [Minikin City](https://boardgamegeek.com/boardgame/458770) | 2026 | 2–5 | 1.76 | 176 | +4 | 13.0 | 473 |  | 79.3 |
-| [The Lord of the Rings: The Fellowship of the Ring – Trick-Taking Game](https://boardgamegeek.com/boardgame/429293) | 2025 | 1–4 | 1.94 | 827 | -162 | 2.7 | 4367 |  | 72.0 |
-| [Moustache](https://boardgamegeek.com/boardgame/448428) | 2025 | 3–6 | 1.58 | 67 | -28 | 5.0 | 337 |  | 70.9 |
-| [Oshaka Trick](https://boardgamegeek.com/boardgame/468836) \* | 2026 | 3–4 | 1.75 | 33 | -7 | 10.2 | 214 |  | 70.8 |
-| [Tax the Rich](https://boardgamegeek.com/boardgame/446492) | 2025 | 3–6 | 1.86 | 33 | +12 | 2.9 | 742 |  | 69.3 |
-| [Trick to the Future](https://boardgamegeek.com/boardgame/456965) \* | 2026 | 2–5 | 1.50 | 32 | +15 | 4.3 | 460 |  | 68.7 |
-| [Trick Stakes](https://boardgamegeek.com/boardgame/420932) \* | 2024 | 3–4 | 1.67 | 22 | +4 | 7.6 | 177 |  | 64.2 |
-| [Rebel Princess](https://boardgamegeek.com/boardgame/381249) | 2023 | 3–6 | 1.86 | 102 | +19 | 1.3 | 1461 |  | 63.8 |
-| [Shards of Creation](https://boardgamegeek.com/boardgame/451772) \* | 2026 | 2–4 | 1.67 | 22 | -3 | 2.8 | 369 |  | 61.0 |
-| [Fishing 2](https://boardgamegeek.com/boardgame/468799) | 2026 | 3–5 | 1.80 | 26 | -8 | 4.0 | 202 |  | 59.8 |
-| [Matchmakers](https://boardgamegeek.com/boardgame/474696) \* | 2026 | 2–4 | 2.50 | 16 | +5 | 6.1 | 158 |  | 59.7 |
-| [Cry Baby](https://boardgamegeek.com/boardgame/453781) | 2026 | 3–5 | 2.00 | 31 | +10 | 10.2 | 70 |  | 59.5 |
-| [3 Chapters](https://boardgamegeek.com/boardgame/423517) | 2024 | 2–6 | 1.67 | 67 | +11 | 1.2 | 819 |  | 59.1 |
-| [Last Lemming](https://boardgamegeek.com/boardgame/472329) \* | 2026 | 3–6 | 2.00 | 25 | -23 | 10.7 | 69 |  | 58.8 |
-| [The Six of VIII](https://boardgamegeek.com/boardgame/394691) | 2024 | 3–4 | 2.00 | 22 | +9 | 2.2 | 366 |  | 58.6 |
-| [Seven Prophecies](https://boardgamegeek.com/boardgame/260568) | 2017 | 2–4 | 1.50 | 14 | -3 | 2.2 | 320 |  | 55.6 |
-| [Zombie Princess](https://boardgamegeek.com/boardgame/443074) | 2026 | 3–6 | 2.00 | 21 | -2 | 1.6 | 466 |  | 55.3 |
-| [Dracula vs Van Helsing](https://boardgamegeek.com/boardgame/381278) | 2023 | 2–2 | 1.74 | 50 | -15 | 0.8 | 1463 |  | 54.3 |
-| [Mythical Dice](https://boardgamegeek.com/boardgame/191071) | 2016 | 3–6 | 1.58 | 40 | -7 | 1.2 | 541 |  | 54.2 |
-| [Skull King](https://boardgamegeek.com/boardgame/150145) | 2013 | 2–8 | 1.73 | 250 | -75 | 0.7 | 2742 |  | 53.4 |
-| [Euchre](https://boardgamegeek.com/boardgame/6901) | 1848 | 2–7 | 1.69 | 45 | -50 | 1.8 | 99 |  | 53.1 |
-| [Off With Their Heads!](https://boardgamegeek.com/boardgame/445476) \* | 2026 | 2–4 | 2.00 | 13 | -17 | 1.4 | 390 |  | 50.6 |
+| [Schadenfreude](https://boardgamegeek.com/boardgame/324711) | 2020 | 3–5 | 1.77 | 764 | -81 | 16.8 | 2676 | 11 | 96.6 |
+| [The Lord of the Rings: The Return of the King – Trick-Taking Game](https://boardgamegeek.com/boardgame/482565) \* | 2027 | 1–4 | 2.00 | 121 | +106 | 130.1 | 841 |  | 85.3 |
+| [Apocalypse](https://boardgamegeek.com/boardgame/470482) | 2026 | 3–6 | 2.00 | 111 | +21 | 24.2 | 250 |  | 81.2 |
+| [Minikin City](https://boardgamegeek.com/boardgame/458770) | 2026 | 2–5 | 1.76 | 174 | +13 | 12.8 | 472 |  | 79.4 |
+| [The Lord of the Rings: The Fellowship of the Ring – Trick-Taking Game](https://boardgamegeek.com/boardgame/429293) | 2025 | 1–4 | 1.94 | 784 | -259 | 2.5 | 4369 |  | 71.9 |
+| [Moustache](https://boardgamegeek.com/boardgame/448428) | 2025 | 3–6 | 1.58 | 71 | -23 | 5.2 | 337 |  | 70.6 |
+| [Trick to the Future](https://boardgamegeek.com/boardgame/456965) \* | 2026 | 2–5 | 1.50 | 39 | +24 | 5.1 | 459 |  | 70.6 |
+| [Tax the Rich](https://boardgamegeek.com/boardgame/446492) | 2025 | 3–6 | 1.86 | 37 | +16 | 3.2 | 743 |  | 68.8 |
+| [Trick Stakes](https://boardgamegeek.com/boardgame/420932) \* | 2024 | 3–4 | 1.67 | 28 | +14 | 9.5 | 178 |  | 66.9 |
+| [Oshaka Trick](https://boardgamegeek.com/boardgame/468836) \* | 2026 | 3–4 | 1.75 | 27 | -17 | 8.3 | 215 |  | 66.3 |
+| [Rebel Princess](https://boardgamegeek.com/boardgame/381249) | 2023 | 3–6 | 1.86 | 99 | +9 | 1.3 | 1461 |  | 62.2 |
+| [Matchmakers](https://boardgamegeek.com/boardgame/474696) \* | 2026 | 2–4 | 2.50 | 20 | +12 | 7.5 | 158 |  | 59.7 |
+| [Cry Baby](https://boardgamegeek.com/boardgame/453781) | 2026 | 3–5 | 2.00 | 29 | +8 | 9.6 | 70 |  | 59.4 |
+| [Shards of Creation](https://boardgamegeek.com/boardgame/451772) \* | 2026 | 2–4 | 1.67 | 23 | -1 | 2.9 | 368 |  | 59.1 |
+| [The Six of VIII](https://boardgamegeek.com/boardgame/394691) | 2024 | 3–4 | 2.00 | 26 | +16 | 2.6 | 366 |  | 58.7 |
+| [3 Chapters](https://boardgamegeek.com/boardgame/423517) | 2024 | 2–6 | 1.67 | 66 | -3 | 1.1 | 820 |  | 56.7 |
+| [Zombie Princess](https://boardgamegeek.com/boardgame/443074) | 2026 | 3–6 | 2.00 | 24 | +5 | 1.8 | 468 |  | 55.7 |
+| [Dracula vs Van Helsing](https://boardgamegeek.com/boardgame/381278) | 2023 | 2–2 | 1.74 | 51 | +2 | 0.8 | 1460 |  | 55.0 |
+| [Fishing 2](https://boardgamegeek.com/boardgame/468799) | 2026 | 3–5 | 1.80 | 22 | -9 | 3.3 | 202 |  | 54.8 |
+| [Skull King](https://boardgamegeek.com/boardgame/150145) | 2013 | 2–8 | 1.73 | 241 | -111 | 0.7 | 2740 |  | 52.6 |
+| [Last Lemming](https://boardgamegeek.com/boardgame/472329) \* | 2026 | 3–6 | 2.00 | 19 | -23 | 8.1 | 70 |  | 52.3 |
+| [Euchre](https://boardgamegeek.com/boardgame/6901) | 1848 | 2–7 | 1.69 | 44 | -56 | 1.7 | 99 |  | 52.1 |
+| [Yokai Septet](https://boardgamegeek.com/boardgame/251433) | 2018 | 2–4 | 1.85 | 29 | -9 | 0.8 | 1132 |  | 51.4 |
+| [Mythical Dice](https://boardgamegeek.com/boardgame/191071) | 2016 | 3–6 | 1.58 | 38 | -4 | 1.1 | 541 |  | 50.8 |
+| [Seven Prophecies](https://boardgamegeek.com/boardgame/260568) | 2017 | 2–4 | 1.50 | 12 | -6 | 1.9 | 322 |  | 50.5 |
 
 ## Biggest play gains
 
 | Game | Plays | Δ plays | Δ owned | Δ wishlist |
 |---|---|---|---|---|
-| [The Lord of the Rings: The Return of the King – Trick-Taking Game](https://boardgamegeek.com/boardgame/482565) \* | 60 | +48 | +41 | +74 |
-| [Apocalypse](https://boardgamegeek.com/boardgame/470482) | 110 | +25 | +48 | +16 |
-| [Rebel Princess](https://boardgamegeek.com/boardgame/381249) | 102 | +19 | +27 | +7 |
-| [Trick to the Future](https://boardgamegeek.com/boardgame/456965) \* | 32 | +15 | +54 | +6 |
-| [The Fox in the Forest Duet](https://boardgamegeek.com/boardgame/288169) | 21 | +12 | +25 | +0 |
-| [Tax the Rich](https://boardgamegeek.com/boardgame/446492) | 33 | +12 | +20 | -3 |
-| [3 Chapters](https://boardgamegeek.com/boardgame/423517) | 67 | +11 | +22 | +3 |
-| [LUZ](https://boardgamegeek.com/boardgame/420862) | 22 | +11 | +21 | +0 |
-| [Cry Baby](https://boardgamegeek.com/boardgame/453781) | 31 | +10 | +7 | +2 |
-| [The Six of VIII](https://boardgamegeek.com/boardgame/394691) | 22 | +9 | +36 | +5 |
-| [Tidal Blades: Banner Festival](https://boardgamegeek.com/boardgame/364994) | 13 | +8 | +13 | -2 |
-| [Fuego](https://boardgamegeek.com/boardgame/429508) \* | 9 | +8 | +5 | +1 |
-| [Jekyll vs. Hyde](https://boardgamegeek.com/boardgame/297129) | 25 | +7 | +10 | +1 |
-| [Faust vs Mephisto](https://boardgamegeek.com/boardgame/446269) | 5 | +5 | +2 | -1 |
-| [Wizard: Jubiläumsedition](https://boardgamegeek.com/boardgame/191475) | 9 | +5 | +2 | +0 |
+| [The Lord of the Rings: The Return of the King – Trick-Taking Game](https://boardgamegeek.com/boardgame/482565) \* | 121 | +106 | +59 | +75 |
+| [Trick to the Future](https://boardgamegeek.com/boardgame/456965) \* | 39 | +24 | +53 | +0 |
+| [Apocalypse](https://boardgamegeek.com/boardgame/470482) | 111 | +21 | +53 | +20 |
+| [Tax the Rich](https://boardgamegeek.com/boardgame/446492) | 37 | +16 | +13 | -1 |
+| [The Six of VIII](https://boardgamegeek.com/boardgame/394691) | 26 | +16 | +37 | +4 |
+| [Trick Stakes](https://boardgamegeek.com/boardgame/420932) \* | 28 | +14 | +18 | +0 |
+| [Minikin City](https://boardgamegeek.com/boardgame/458770) | 174 | +13 | +38 | +6 |
+| [The Crew: Family Adventure](https://boardgamegeek.com/boardgame/406299) | 23 | +12 | +14 | +0 |
+| [Matchmakers](https://boardgamegeek.com/boardgame/474696) \* | 20 | +12 | +14 | +2 |
+| [LUZ](https://boardgamegeek.com/boardgame/420862) | 25 | +11 | +24 | +0 |
+| [Rebel Princess](https://boardgamegeek.com/boardgame/381249) | 99 | +9 | +26 | +3 |
+| [Cry Baby](https://boardgamegeek.com/boardgame/453781) | 29 | +8 | +6 | +2 |
+| [Claim](https://boardgamegeek.com/boardgame/233961) | 35 | +7 | +13 | -3 |
+| [The Fox in the Forest Duet](https://boardgamegeek.com/boardgame/288169) | 19 | +7 | +21 | +0 |
+| [Skull Queen](https://boardgamegeek.com/boardgame/423432) | 17 | +7 | +8 | +2 |
 
 ## Sleepers
 
@@ -60,21 +60,21 @@ Under 2,000 owners, played often by the people who have it.
 
 | Game | Year | Players | Weight | Plays | Owned | Plays/100 owners |
 |---|---|---|---|---|---|---|
-| [The Lord of the Rings: The Return of the King – Trick-Taking Game](https://boardgamegeek.com/boardgame/482565) \* | 2027 | 1–4 | 2.00 | 60 | 74 | 81.1 |
-| [Apocalypse](https://boardgamegeek.com/boardgame/470482) | 2026 | 3–6 | 2.00 | 110 | 452 | 24.3 |
-| [Minikin City](https://boardgamegeek.com/boardgame/458770) | 2026 | 2–5 | 1.76 | 176 | 1357 | 13.0 |
-| [Last Lemming](https://boardgamegeek.com/boardgame/472329) \* | 2026 | 3–6 | 2.00 | 25 | 233 | 10.7 |
-| [Oshaka Trick](https://boardgamegeek.com/boardgame/468836) \* | 2026 | 3–4 | 1.75 | 33 | 324 | 10.2 |
-| [Cry Baby](https://boardgamegeek.com/boardgame/453781) | 2026 | 3–5 | 2.00 | 31 | 303 | 10.2 |
-| [Trick Stakes](https://boardgamegeek.com/boardgame/420932) \* | 2024 | 3–4 | 1.67 | 22 | 289 | 7.6 |
-| [Matchmakers](https://boardgamegeek.com/boardgame/474696) \* | 2026 | 2–4 | 2.50 | 16 | 264 | 6.1 |
-| [Moustache](https://boardgamegeek.com/boardgame/448428) | 2025 | 3–6 | 1.58 | 67 | 1352 | 5.0 |
-| [Trick to the Future](https://boardgamegeek.com/boardgame/456965) \* | 2026 | 2–5 | 1.50 | 32 | 751 | 4.3 |
-| [Fishing 2](https://boardgamegeek.com/boardgame/468799) | 2026 | 3–5 | 1.80 | 26 | 655 | 4.0 |
-| [Fox Grove](https://boardgamegeek.com/boardgame/459195) \* | 2026 | 2–4 | 2.00 | 7 | 191 | 3.7 |
-| [Tax the Rich](https://boardgamegeek.com/boardgame/446492) | 2025 | 3–6 | 1.86 | 33 | 1153 | 2.9 |
-| [Shards of Creation](https://boardgamegeek.com/boardgame/451772) \* | 2026 | 2–4 | 1.67 | 22 | 793 | 2.8 |
-| [All Mine!](https://boardgamegeek.com/boardgame/467955) \* | 2026 | 3–4 | 2.00 | 6 | 254 | 2.4 |
+| [The Lord of the Rings: The Return of the King – Trick-Taking Game](https://boardgamegeek.com/boardgame/482565) \* | 2027 | 1–4 | 2.00 | 121 | 93 | 130.1 |
+| [Apocalypse](https://boardgamegeek.com/boardgame/470482) | 2026 | 3–6 | 2.00 | 111 | 459 | 24.2 |
+| [Minikin City](https://boardgamegeek.com/boardgame/458770) | 2026 | 2–5 | 1.76 | 174 | 1362 | 12.8 |
+| [Cry Baby](https://boardgamegeek.com/boardgame/453781) | 2026 | 3–5 | 2.00 | 29 | 303 | 9.6 |
+| [Trick Stakes](https://boardgamegeek.com/boardgame/420932) \* | 2024 | 3–4 | 1.67 | 28 | 295 | 9.5 |
+| [Oshaka Trick](https://boardgamegeek.com/boardgame/468836) \* | 2026 | 3–4 | 1.75 | 27 | 325 | 8.3 |
+| [Last Lemming](https://boardgamegeek.com/boardgame/472329) \* | 2026 | 3–6 | 2.00 | 19 | 235 | 8.1 |
+| [Matchmakers](https://boardgamegeek.com/boardgame/474696) \* | 2026 | 2–4 | 2.50 | 20 | 267 | 7.5 |
+| [Moustache](https://boardgamegeek.com/boardgame/448428) | 2025 | 3–6 | 1.58 | 71 | 1357 | 5.2 |
+| [Trick to the Future](https://boardgamegeek.com/boardgame/456965) \* | 2026 | 2–5 | 1.50 | 39 | 759 | 5.1 |
+| [Daytime Minutes](https://boardgamegeek.com/boardgame/461564) \* | 2026 | 3–5 | 2.00 | 9 | 255 | 3.5 |
+| [Fishing 2](https://boardgamegeek.com/boardgame/468799) | 2026 | 3–5 | 1.80 | 22 | 657 | 3.3 |
+| [Tax the Rich](https://boardgamegeek.com/boardgame/446492) | 2025 | 3–6 | 1.86 | 37 | 1155 | 3.2 |
+| [Fox Grove](https://boardgamegeek.com/boardgame/459195) \* | 2026 | 2–4 | 2.00 | 6 | 191 | 3.1 |
+| [Shards of Creation](https://boardgamegeek.com/boardgame/451772) \* | 2026 | 2–4 | 1.67 | 23 | 795 | 2.9 |
 
 ## Anticipated
 
@@ -82,21 +82,21 @@ Recent or upcoming releases with wishlists outrunning ownership.
 
 | Game | Year | Players | Weight | Wishlist | Owned |
 |---|---|---|---|---|---|
-| [Sail Legacy](https://boardgamegeek.com/boardgame/438975) \* | 2027 | 2–2 | n/a | 1188 | 82 |
-| [The Lord of the Rings: The Return of the King – Trick-Taking Game](https://boardgamegeek.com/boardgame/482565) \* | 2027 | 1–4 | 2.00 | 833 | 74 |
+| [Sail Legacy](https://boardgamegeek.com/boardgame/438975) \* | 2027 | 2–2 | n/a | 1189 | 82 |
+| [The Lord of the Rings: The Return of the King – Trick-Taking Game](https://boardgamegeek.com/boardgame/482565) \* | 2027 | 1–4 | 2.00 | 841 | 93 |
 | [The Adventure Store](https://boardgamegeek.com/boardgame/470760) \* | 2027 | 2–4 | n/a | 187 | 25 |
 | [The Adventures of Tintin: The Trick-Taking Game](https://boardgamegeek.com/boardgame/442639) \* | 2026 | 4–4 | n/a | 123 | 0 |
-| [Sick Tricks](https://boardgamegeek.com/boardgame/447703) \* | 2026 | 3–4 | 2.00 | 178 | 37 |
+| [Sick Tricks](https://boardgamegeek.com/boardgame/447703) \* | 2026 | 3–4 | 2.00 | 177 | 37 |
 | [Shakespeare's First Folio](https://boardgamegeek.com/boardgame/396341) \* | 2027 | 2–4 | 1.00 | 118 | 10 |
-| [Don Quixote](https://boardgamegeek.com/boardgame/460671) \* | 2026 | 3–5 | 2.00 | 162 | 142 |
+| [Don Quixote](https://boardgamegeek.com/boardgame/460671) \* | 2026 | 3–5 | 2.00 | 163 | 141 |
 | [The Four Deuces](https://boardgamegeek.com/boardgame/468750) \* | 2026 | 2–2 | 1.50 | 115 | 126 |
-| [Tax the Rich](https://boardgamegeek.com/boardgame/446492) | 2025 | 3–6 | 1.86 | 742 | 1153 |
+| [Tax the Rich](https://boardgamegeek.com/boardgame/446492) | 2025 | 3–6 | 1.86 | 743 | 1155 |
 | [Faust vs Mephisto](https://boardgamegeek.com/boardgame/446269) | 2025 | 2–2 | 2.00 | 276 | 408 |
-| [Trick to the Future](https://boardgamegeek.com/boardgame/456965) \* | 2026 | 2–5 | 1.50 | 460 | 751 |
-| [Oshaka Trick](https://boardgamegeek.com/boardgame/468836) \* | 2026 | 3–4 | 1.75 | 214 | 324 |
-| [ウロボロストリック (Ouroboros Trick)](https://boardgamegeek.com/boardgame/458859) \* | 2025 | 3–5 | 1.50 | 86 | 113 |
+| [Oshaka Trick](https://boardgamegeek.com/boardgame/468836) \* | 2026 | 3–4 | 1.75 | 215 | 325 |
+| [Trick to the Future](https://boardgamegeek.com/boardgame/456965) \* | 2026 | 2–5 | 1.50 | 459 | 759 |
+| [ウロボロストリック (Ouroboros Trick)](https://boardgamegeek.com/boardgame/458859) \* | 2025 | 3–5 | 1.50 | 85 | 113 |
 | [The Slasher](https://boardgamegeek.com/boardgame/446466) | 2025 | 2–2 | 1.50 | 204 | 344 |
-| [Matchmakers](https://boardgamegeek.com/boardgame/474696) \* | 2026 | 2–4 | 2.50 | 158 | 264 |
+| [Matchmakers](https://boardgamegeek.com/boardgame/474696) \* | 2026 | 2–4 | 2.50 | 158 | 267 |
 
 ## New to the pool (last 30 days)
 
@@ -169,16 +169,16 @@ Card games with the Ladder Climbing mechanic, same player count and weight. Heat
 
 | Game | Year | Players | Weight | Plays | Wishlist | Heat |
 |---|---|---|---|---|---|---|
-| [Pipoca](https://boardgamegeek.com/boardgame/448179) | 2025 | 1–2 | 1.00 | 26 | 123 | 79.3 |
-| [Woo](https://boardgamegeek.com/boardgame/476515) | 2026 | 2–4 | 2.00 | 21 | 94 | 75.1 |
-| [LOOP](https://boardgamegeek.com/boardgame/475385) | 2026 | 4–6 | n/a | 13 | 158 | 72.5 |
-| [Loners](https://boardgamegeek.com/boardgame/464200) | 2026 | 2–4 | 1.50 | 11 | 227 | 66.7 |
-| [Haunted Mouse](https://boardgamegeek.com/boardgame/443195) | 2026 | 2–5 | 1.57 | 19 | 214 | 62.9 |
-| [Lepidoptery](https://boardgamegeek.com/boardgame/422368) | 2025 | 2–2 | 1.86 | 11 | 119 | 60.1 |
-| [Crisps!](https://boardgamegeek.com/boardgame/415108) | 2025 | 2–2 | 1.64 | 10 | 220 | 58.9 |
-| [The Yellow House](https://boardgamegeek.com/boardgame/420385) | 2024 | 2–2 | 1.57 | 15 | 428 | 57.0 |
-| [Alebrijes](https://boardgamegeek.com/boardgame/438736) | 2025 | 3–5 | 2.00 | 6 | 89 | 53.6 |
-| [Of What's Left](https://boardgamegeek.com/boardgame/369509) | 2023 | 3–4 | 2.00 | 4 | 444 | 49.7 |
+| [Pipoca](https://boardgamegeek.com/boardgame/448179) | 2025 | 1–2 | 1.00 | 24 | 122 | 79.3 |
+| [Woo](https://boardgamegeek.com/boardgame/476515) | 2026 | 2–4 | 2.00 | 21 | 93 | 75.4 |
+| [Loners](https://boardgamegeek.com/boardgame/464200) | 2026 | 2–4 | 1.50 | 12 | 234 | 74.9 |
+| [LOOP](https://boardgamegeek.com/boardgame/475385) | 2026 | 4–6 | n/a | 9 | 167 | 69.3 |
+| [Haunted Mouse](https://boardgamegeek.com/boardgame/443195) | 2026 | 2–5 | 1.57 | 23 | 214 | 69.2 |
+| [Crisps!](https://boardgamegeek.com/boardgame/415108) | 2025 | 2–2 | 1.64 | 10 | 219 | 63.1 |
+| [Of What's Left](https://boardgamegeek.com/boardgame/369509) | 2023 | 3–4 | 2.00 | 6 | 445 | 61.2 |
+| [Flamenco](https://boardgamegeek.com/boardgame/456709) | 2025 | 2–5 | 1.33 | 7 | 50 | 54.0 |
+| [Lepidoptery](https://boardgamegeek.com/boardgame/422368) | 2025 | 2–2 | 1.86 | 7 | 119 | 53.7 |
+| [Maskmen](https://boardgamegeek.com/boardgame/159581) | 2014 | 2–6 | 1.78 | 24 | 683 | 51.3 |
 
 ## Also watched: Push Your Luck
 
@@ -186,16 +186,16 @@ Card games with the Push Your Luck mechanic, same player count and weight. Heat 
 
 | Game | Year | Players | Weight | Plays | Wishlist | Heat |
 |---|---|---|---|---|---|---|
-| [YRO](https://boardgamegeek.com/boardgame/402207) | 2024 | 1–5 | 1.97 | 92 | 614 | 85.4 |
-| [L'oaf](https://boardgamegeek.com/boardgame/439803) | 2025 | 2–6 | 1.62 | 30 | 376 | 78.2 |
-| [Honeypot](https://boardgamegeek.com/boardgame/458391) | 2026 | 1–6 | 1.56 | 37 | 307 | 73.3 |
-| [Trailblazers](https://boardgamegeek.com/boardgame/352454) | 2023 | 1–8 | 1.79 | 24 | 1966 | 67.1 |
-| [Mr. Cabbagehead's Garden](https://boardgamegeek.com/boardgame/192312) | 2016 | 1–2 | 1.73 | 19 | 641 | 60.1 |
-| [Please Don't Burn My Village!](https://boardgamegeek.com/boardgame/438119) | 2025 | 2–5 | 1.50 | 10 | 194 | 59.9 |
-| [Port Royal](https://boardgamegeek.com/boardgame/156009) | 2014 | 2–5 | 1.64 | 87 | 2175 | 58.5 |
-| [Port Royal: Big Box](https://boardgamegeek.com/boardgame/331265) | 2022 | 1–5 | 1.76 | 49 | 802 | 58.5 |
-| [Urbion](https://boardgamegeek.com/boardgame/94389) | 2012 | 1–2 | 1.83 | 10 | 606 | 55.5 |
-| [Celestia Duo](https://boardgamegeek.com/boardgame/434422) | 2025 | 2–2 | 2.00 | 3 | 152 | 51.5 |
+| [YRO](https://boardgamegeek.com/boardgame/402207) | 2024 | 1–5 | 1.97 | 90 | 615 | 83.4 |
+| [L'oaf](https://boardgamegeek.com/boardgame/439803) | 2025 | 2–6 | 1.62 | 31 | 376 | 78.9 |
+| [Honeypot](https://boardgamegeek.com/boardgame/458391) | 2026 | 1–6 | 1.56 | 32 | 306 | 73.8 |
+| [Trailblazers](https://boardgamegeek.com/boardgame/352454) | 2023 | 1–8 | 1.79 | 23 | 1966 | 71.0 |
+| [Port Royal](https://boardgamegeek.com/boardgame/156009) | 2014 | 2–5 | 1.64 | 101 | 2175 | 62.6 |
+| [Please Don't Burn My Village!](https://boardgamegeek.com/boardgame/438119) | 2025 | 2–5 | 1.50 | 10 | 193 | 59.9 |
+| [Port Royal: Big Box](https://boardgamegeek.com/boardgame/331265) | 2022 | 1–5 | 1.76 | 41 | 802 | 59.1 |
+| [Mr. Cabbagehead's Garden](https://boardgamegeek.com/boardgame/192312) | 2016 | 1–2 | 1.73 | 14 | 641 | 58.3 |
+| [Shallow Regrets](https://boardgamegeek.com/boardgame/434870) | 2025 | 2–3 | 1.69 | 18 | 310 | 54.1 |
+| [Urbion](https://boardgamegeek.com/boardgame/94389) | 2012 | 1–2 | 1.83 | 9 | 606 | 53.9 |
 
 ## Also watched: Set Collection
 
@@ -203,16 +203,16 @@ Card games with the Set Collection mechanic, same player count and weight. Heat 
 
 | Game | Year | Players | Weight | Plays | Wishlist | Heat |
 |---|---|---|---|---|---|---|
-| [Hilt](https://boardgamegeek.com/boardgame/484019) | 2026 | 3–6 | 2.00 | 68 | 1302 | 84.7 |
-| [Castle Combo](https://boardgamegeek.com/boardgame/416851) | 2024 | 2–5 | 1.74 | 1141 | 4687 | 84.6 |
-| [Knarr](https://boardgamegeek.com/boardgame/379629) | 2023 | 2–4 | 1.91 | 214 | 3186 | 76.9 |
-| [Faraway](https://boardgamegeek.com/boardgame/385761) | 2023 | 2–6 | 1.95 | 788 | 4773 | 76.0 |
-| [Carnuta](https://boardgamegeek.com/boardgame/457386) | 2026 | 2–4 | 1.66 | 81 | 608 | 75.0 |
-| [Point City](https://boardgamegeek.com/boardgame/368017) | 2023 | 1–4 | 1.72 | 358 | 1255 | 70.8 |
-| [Onirim (Second Edition)](https://boardgamegeek.com/boardgame/156336) | 2014 | 1–2 | 1.61 | 85 | 2576 | 67.2 |
-| [Fantasy Realms](https://boardgamegeek.com/boardgame/223040) | 2017 | 2–6 | 1.82 | 228 | 3495 | 65.5 |
-| [Splendor](https://boardgamegeek.com/boardgame/148228) | 2014 | 2–4 | 1.77 | 539 | 11507 | 63.5 |
-| [스플렌더: Pokémon (Splendor: Pokémon)](https://boardgamegeek.com/boardgame/406291) | 2023 | 2–4 | 1.85 | 44 | 876 | 62.2 |
+| [Hilt](https://boardgamegeek.com/boardgame/484019) | 2026 | 3–6 | 2.00 | 75 | 1323 | 86.7 |
+| [Castle Combo](https://boardgamegeek.com/boardgame/416851) | 2024 | 2–5 | 1.74 | 1134 | 4690 | 84.6 |
+| [Carnuta](https://boardgamegeek.com/boardgame/457386) | 2026 | 2–4 | 1.66 | 93 | 607 | 76.8 |
+| [Knarr](https://boardgamegeek.com/boardgame/379629) | 2023 | 2–4 | 1.91 | 213 | 3185 | 76.2 |
+| [Faraway](https://boardgamegeek.com/boardgame/385761) | 2023 | 2–6 | 1.95 | 791 | 4770 | 76.1 |
+| [Point City](https://boardgamegeek.com/boardgame/368017) | 2023 | 1–4 | 1.72 | 329 | 1254 | 71.0 |
+| [Fantasy Realms](https://boardgamegeek.com/boardgame/223040) | 2017 | 2–6 | 1.82 | 242 | 3496 | 67.0 |
+| [Onirim (Second Edition)](https://boardgamegeek.com/boardgame/156336) | 2014 | 1–2 | 1.61 | 86 | 2576 | 66.0 |
+| [Splendor](https://boardgamegeek.com/boardgame/148228) | 2014 | 2–4 | 1.77 | 553 | 11511 | 63.7 |
+| [스플렌더: Pokémon (Splendor: Pokémon)](https://boardgamegeek.com/boardgame/406291) | 2023 | 2–4 | 1.85 | 51 | 876 | 63.3 |
 
 ---
 204 confirmed and 974 weight-unconfirmed games in scope; 150 tracked in this snapshot. Data from BoardGameGeek.
