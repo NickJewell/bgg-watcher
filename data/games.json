@@ -137300,8 +137300,9 @@
   "categories": [
    "Card Game"
   ],
+  "description": "A climbing and shedding game revolving around drafting individual contract cards with objectives for you to complete each round. Beware of players BREACHing their contract for when they do they get points based off how many others fail to complete their contract! This game has numerous contracts designed to be a challenge for new and veteran players alike. Good and \"bad\" hands all have a place in this four round game.",
   "designers": [],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 459561,
   "max_players": 4,
@@ -137385,10 +137386,11 @@
    "Animals",
    "Deduction"
   ],
+  "description": "You are an aquarium keeper searching for the one penguin that no one has seen. Players take turns acting as the lead player, and the game unfolds with trick-taking–style play, where following the suit—here, the penguin species—matters. Each penguin belongs to one of three species, and players must play a penguin of the same species as the one led by the active player. But what happens if you don’t have a penguin of the required species…? By choosing and playing cards carefully, you gather clues about the other players’ hands and deduce the whereabouts of the missing penguin. Through this…",
   "designers": [
    "Rail Amasaki"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 459657,
   "max_players": 4,
@@ -137397,21 +137399,21 @@
   ],
   "min_players": 2,
   "name": "Spur Note",
-  "numcomments": 21,
+  "numcomments": 22,
   "numweights": 2,
-  "owned": 101,
+  "owned": 103,
   "playing_time": 20,
   "publishers": [
    "14games",
    "JJ Board Game"
   ],
-  "rank": 19323,
+  "rank": 19350,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 35,
   "wanting": 3,
   "weight": 2.0,
-  "wishing": 31,
+  "wishing": 32,
   "year": 2025
  },
  "459658": {
@@ -137924,10 +137926,11 @@
   "categories": [
    "Card Game"
   ],
+  "description": "The 12 Days of Tricksmas is a cooperative, campaign-style trick-taking game where players try to clear 12 holiday missions in as few hands as possible. Each hand begins with an unusual twist: players sort the cards for someone else. Players then play a fixed-trump, must-follow trick-taking game, trying to solve the missions on the checklist. The team wins by completing the full checklist within six hands, with an “extraordinary” victory achievable in four. The 12 Days of Tricksmas blends deduction, cooperation, and trick-taking. It was designed for the KCTTS's 2025 Christmas party.…",
   "designers": [
    "Christopher Wray"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 460056,
   "max_players": 4,
@@ -138293,11 +138296,12 @@
    "Card Game",
    "Deduction"
   ],
+  "description": "Conniving Coyotes is a 2-4 player card-shedding, bluffing game by Aaron Frias and Richard Codopony. Based on the folk tale of the prairie dogs who looked to the sky for rain, only to be devoured by the coyote while they were distracted. At the beginning of the game, each player is dealt a secret role, either a prairie dog or the lone coyote. Players are dealt a hand of cards and will play a set or run that beats the previous set or run played before it, hoping to shed their cards as quickly as possible. If they can't beat the current set or run, then they must play a coyote card if they have…",
   "designers": [
    "Richard Codopony",
    "Aaron Frias"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 460316,
   "max_players": 4,
@@ -138367,10 +138371,11 @@
    "Fighting",
    "Number"
   ],
+  "description": "Trick-Taking Yankee Theme that brings together members of various Yankee gangs to battle it out. The winner isn't the strongest, but the one who predicts the situation most accurately. In each round, players predict the number of Yankee cards their team will need to win. Players then send out 1, 2, or 3 Yankees (cards) at a time to battle, with winners ranked by strength. If a player wins, a Yankee card is placed in front of the player. The round ends when the player runs out of cards. At the end of the round, the player who correctly predicted the outcome deals damage to all other players…",
   "designers": [
    "Nutthapol  Orpipath"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 460353,
   "max_players": 4,
@@ -138462,16 +138467,17 @@
   "year": 2026
  },
  "460428": {
-  "average": 6.361,
+  "average": 6.346,
   "categories": [
    "Animals",
    "Card Game",
    "Number"
   ],
+  "description": "Kittens are obsessed with their toys! They're on a mission to collect as many different ones as possible. But watch out: if players get too greedy and keep collecting the same toy over and over, they'll crash—and the others will pounce on their toys. Who has the cunning of a cat and knows when to hold back? Play any card—no need to follow suit. Play the highest card or a trump to win the trick. Collect 5 different colors—but don’t take more than 4 of any one! —description from the publisher",
   "designers": [
    "Nagi-an (凪庵)"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 460428,
   "max_players": 5,
@@ -138484,18 +138490,18 @@
   "name": "Cat Trick",
   "numcomments": 28,
   "numweights": 3,
-  "owned": 165,
+  "owned": 170,
   "playing_time": 15,
   "publishers": [
    "Helvetiq"
   ],
-  "rank": 21505,
+  "rank": 21291,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 56,
+  "usersrated": 59,
   "wanting": 3,
   "weight": 1.333,
-  "wishing": 30,
+  "wishing": 29,
   "year": 2026
  },
  "460432": {
@@ -138507,10 +138513,11 @@
    "Card Game",
    "Religious"
   ],
+  "description": "As the floodwaters rise, Noah’s Ark teeters under the weight of its passengers. Players must help balance the animals boarding the ark so it doesn’t tip to one side. Elephants, giraffes, penguins, and other creatures need to be placed carefully, for the fate of this floating zoo depends on your sense of balance and timing. Balance the Ark is a trick-taking game for 3–4 players. Players play animal cards to tricks, with each card showing a species and weight that influence the ark’s balance. The winner and loser of each trick must place their played cards on either side of a physical ark…",
   "designers": [
    "しぶ (Shibu)"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 460432,
   "max_players": 4,
@@ -138532,7 +138539,7 @@
   "usersrated": 25,
   "wanting": 6,
   "weight": 2.0,
-  "wishing": 33,
+  "wishing": 34,
   "year": 2025
  },
  "460433": {
@@ -138588,8 +138595,9 @@
    "Card Game",
    "Science Fiction"
   ],
+  "description": "Mysterious “Domino Aliens” have landed, and they love chaining together for explosive combos! Players link these colorful alien tiles to trigger dazzling cascades of reactions. Each careful placement may spark another burst, so plan your connections wisely to unleash the ultimate domino chain reaction and watch the aliens dance across your puzzle board. Comboron is a trick-taking and puzzle-combo game for 2–4 players. Players first engage in trick-taking rounds to collect “Domino Alien Cards,” then strategically place them into their personal puzzle area. By aligning same-colored numbers that…",
   "designers": [],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 460436,
   "max_players": 4,
@@ -138619,8 +138627,9 @@
   "categories": [
    "Card Game"
   ],
+  "description": "Chosen by the goddess herself, the players take on the roles of priests conducting sacred rituals to return wandering souls to heaven. Each ceremony is a battle of faith and foresight, where divine crystals and soul cards channel celestial power. As the ritual unfolds, only those who interpret the goddess’s will and manage their spiritual energy wisely will ascend to divine favor. Oracle is a game for 3–6 players in which players, acting as priests and deacons, perform consecutive “rituals” to earn the goddess’s blessing. Each ritual alternates between a Declaration Phase, where players wager…",
   "designers": [],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 460437,
   "max_players": 6,
@@ -138643,7 +138652,7 @@
   "usersrated": 2,
   "wanting": 0,
   "weight": 2.0,
-  "wishing": 1,
+  "wishing": 2,
   "year": 2025
  },
  "460439": {
@@ -138651,10 +138660,11 @@
   "categories": [
    "Card Game"
   ],
+  "description": "In the distant reaches of the cosmos, brilliant astronomers and researchers study the mysterious “space turtle,” a celestial being whose movements seem to obey an unknown cosmic equation. Players compete to predict the turtle’s course through logic, intuition, and observation—seeking to uncover the formula that defines the universe’s most enigmatic creature. Uchū Kame no Hōteishiki (The Equation of the Space Turtle) is a two-player trick-taking game where players alternately act as the astronomer and the turtle. Each round, both play a card simultaneously, comparing celestial numbers and…",
   "designers": [
    "Sencha (せんちゃ)"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 460439,
   "max_players": 2,
@@ -138665,7 +138675,7 @@
   "name": "宇宙亀の方程式 (Uchū Kame no Hōteishiki)",
   "numcomments": 5,
   "numweights": 0,
-  "owned": 28,
+  "owned": 29,
   "playing_time": 20,
   "publishers": [
    "MowMowGames"
@@ -138718,10 +138728,11 @@
   "categories": [
    "Card Game"
   ],
+  "description": "In a world divided by sharp contrasts, two forces: light and shadow, order and chaos, serif and sans-serif—vie for harmony through clever play. Each hand becomes a battle of balance and prediction, as players use monochrome cards to outwit one another in a duel of design and deduction. Trick-taking in Black and White: Serif & Sans-serif is a trick-taking card game for 3–4 players that uses dual-colored numeric cards to create a unique bidding and prediction challenge. Players must forecast their success and manage both “white” and “black” cards, with tricks determined by clever number play…",
   "designers": [
    "Tsutomu Dejima (出嶋 勉)"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 460441,
   "max_players": 4,
@@ -138881,15 +138892,16 @@
   "year": 2025
  },
  "460571": {
-  "average": 7.006,
+  "average": 7.024,
   "categories": [
    "Animals",
    "Card Game"
   ],
+  "description": "This is Catte, a cafe where pretty cats work. They serve incredibly delicious coffee, so be careful not to order too much. It's a must-follow trick-taking game where you aim to collect cards without exceeding your limit. The Japanese listing explains further: Gameplay Must-follow trick-taking with three card colors (black, white, brown) and sets combining to form other colors. Each trick awards a coffee card for points. Exceeding a set score limit (“burst”) ends the round with no points for the bursting player. Changes to trick rules come from special cards that can alter whether you must…",
   "designers": [
    "LEO (レオ)"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 460571,
   "max_players": 4,
@@ -138899,19 +138911,19 @@
   "min_players": 3,
   "name": "Catte",
   "numcomments": 13,
-  "numweights": 0,
-  "owned": 128,
+  "numweights": 1,
+  "owned": 129,
   "playing_time": 30,
   "publishers": [
    "VicVillage (ヴィックヴィレッジ)"
   ],
-  "rank": 16451,
+  "rank": 16462,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 55,
-  "wanting": 11,
-  "weight": 0.0,
-  "wishing": 43,
+  "usersrated": 56,
+  "wanting": 10,
+  "weight": 1.0,
+  "wishing": 42,
   "year": 2025
  },
  "460576": {
@@ -139168,10 +139180,11 @@
   "categories": [
    "Card Game"
   ],
+  "description": "You start with 7 cards in your hand, and there are face-up cards on the table. You begin your turn by deciding whether you want any of the table cards. If you do, you may discard the same number of cards from your hand and take those cards from the table, allowing you to create a strong starting hand. You can then use your cards to perform various actions (for example: stealing cards, grabbing money from another player’s piggy bank, trying to slow down an opponent, or drawing more cards for yourself), or to acquire customers from the market, which adds money to your piggy bank. You go through…",
   "designers": [
    "Ingrid Wigman"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 460706,
   "max_players": 4,
@@ -139270,10 +139283,11 @@
   "categories": [
    "Card Game"
   ],
+  "description": "In 四色絵画の収集家たち, roughly translated as \"Collectors of Four Color Paintings\", the players are competing in a trick-taking game. Each card features two illustrations in the style of cards from the game Illusion, and on the back, show the percent of each of 4 colors in those drawings. Each player will play a card to each trick, then reveal the percent of the lead color on the back, with the highest percent winning the trick. Players also then draft new cards into their hand beginning with the player who had the least of the lead color on their card. As players lead to tricks, they use a colored…",
   "designers": [
    "アキト (Akito)"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 460819,
   "max_players": 5,
@@ -139452,10 +139466,11 @@
    "Bluffing",
    "Card Game"
   ],
+  "description": "Double Bluff is a trick taking game played with dominoes. The goal of the game is to capture more doubles than your opponent each round. Each time a player wins a trick, their hand size will be reduced by one, limiting their options. When one player runs out of tiles in their hand, the round ends. In addition to typical must-follow trick taking, tiles can be played face down. When playing a tile face down, a player must declare that it is one of the 7 doubles. By successfully bluffing, and double bluffing, a player can have more control over the hand they are dealt. If, however, they are…",
   "designers": [
    "Conrad Ratchford"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 461007,
   "max_players": 2,
@@ -139580,10 +139595,11 @@
   "categories": [
    "Card Game"
   ],
+  "description": "Mythical Tricks of Ancient Civilisations is a fast, tactical two-player trick-taking duel set in 1870, during the height of archaeological exploration. Rival scholars compete across a series of expeditions, presenting ancient artifacts to outshine one another and earn academic glory. The game uses a compact 20-card deck, where players capture Gold and Silver Stars by winning tricks, or by combining matching halves of ancient treasure maps into major discoveries. All cards belong to an ancient civilizations and must match to win a trick, but Atlantean artifacts overshadow all others, acting as…",
   "designers": [
    "Greg Lichtensteiner"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 461101,
   "max_players": 2,
@@ -139623,10 +139639,11 @@
    "Card Game",
    "Economic"
   ],
+  "description": "A criminal mastermind is retiring. Over seven jobs, players compete to prove their crew can deliver results and earn the reputation needed to take over the syndicate. The Job is a 2–5 player trick-taking game built around wagering, prediction, and follow-through. Each round, players commit Crew, secretly decide how many tricks they plan to win, and then play out a seven-trick hand. Hitting your Promise is rewarded. Missing it carries consequences that can affect future rounds. At its core, the game uses familiar trick-taking rules, but nearly everything around that core is shaped by theme.…",
   "designers": [
    "Brent Peterson"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 461154,
   "max_players": 5,
@@ -140090,10 +140107,11 @@
    "Animals",
    "Card Game"
   ],
+  "description": "Ants is a trick-taking game for 2 players. Players rearrange the hand they are dealt into cards they will follow with and cards they will lead with. They demarcate this with a \"Queen\" card. The Queen card is the only card that could be used to lead or follow. The game lasts for a single hand, with the first player to win a trick that includes the Queen winning the game.",
   "designers": [
    "kota konno"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 461455,
   "max_players": 2,
@@ -140104,12 +140122,12 @@
   "name": "ants",
   "numcomments": 7,
   "numweights": 2,
-  "owned": 67,
+  "owned": 69,
   "playing_time": 10,
   "publishers": [
    "konno."
   ],
-  "rank": 19633,
+  "rank": 19662,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 37,
@@ -140123,10 +140141,11 @@
   "categories": [
    "Card Game"
   ],
+  "description": "Monster Taking is a must follow trick-taking game for 2 players, with a player drafted trump suit. Each card has a certain number of pips on it, in addition to the rank. If the 2 players play the same suit, the person who loses the trick must give their opponent a number of cards from their hand equal to the difference of the pips on the cards in the trick. If the cards are of different suits, then the loser of the tricks discards such cards rather than giving them to their opponent. The first person to run out of cards in their hand loses.",
   "designers": [
    "Ryusei Nakata"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 461460,
   "max_players": 2,
@@ -140294,10 +140313,11 @@
    "Card Game",
    "City Building"
   ],
+  "description": "Nopporina is a must-not-follow trick-taking game in which players invest in the colors of cards that they think will be added to a building board.",
   "designers": [
    "ぴよらぷたこ (Piyoraputako)"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 461575,
   "max_players": 5,
@@ -140365,8 +140385,9 @@
    "Card Game",
    "Number"
   ],
+  "description": "A trick-taking game by Mariano Schmidt in which players try to be the second highest to win. On each turn, players play their cards simultaneously. The player who plays the second highest card scores the points of the highest card. After three rounds, the player with the second-highest number of cards wins \"France\". —description from the designer",
   "designers": [],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 461612,
   "max_players": 4,
@@ -140392,14 +140413,15 @@
   "year": 2025
  },
  "461616": {
-  "average": 7.024,
+  "average": 6.983,
   "categories": [
    "Card Game"
   ],
+  "description": "A light-hearted game for 3-4 players about responding to tragic events. Thoughts and Prayers are worth nothing. What's really important is winning the Hearts and Minds. Except when it isn't. Hearts and Minds is a trick taking game, where each round players will choose their scoring conditions by selecting a Goal card from their hand. Each can be used only once in the game and may have rules that change how the player must play that hand.",
   "designers": [
    "Daniel Newman"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 461616,
   "max_players": 4,
@@ -140410,7 +140432,7 @@
   "name": "Hearts and Minds",
   "numcomments": 14,
   "numweights": 0,
-  "owned": 84,
+  "owned": 87,
   "playing_time": 0,
   "publishers": [
    "New Mill Industries"
@@ -140418,7 +140440,7 @@
   "rank": 0,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 17,
+  "usersrated": 18,
   "wanting": 6,
   "weight": 0.0,
   "wishing": 12,
@@ -140549,14 +140571,15 @@
   "year": 2025
  },
  "461731": {
-  "average": 0.0,
+  "average": 7.0,
   "categories": [
    "Card Game"
   ],
+  "description": "The goal is not to win tricks, but to secretly declare and collect the powers of the divine beasts. Because both suit strength and rank strength matter, the range of valid follow plays is relatively wide. A neutral Kirin disrupts the table, causing the balance of strength to swing wildly.",
   "designers": [
    "Mana"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 461731,
   "max_players": 6,
@@ -140575,7 +140598,7 @@
   "rank": 0,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 0,
+  "usersrated": 1,
   "wanting": 1,
   "weight": 0.0,
   "wishing": 4,
@@ -140875,8 +140898,9 @@
    "Animals",
    "Card Game"
   ],
+  "description": "Tori Tori Trick is a cooperative trick-taking game, where the suits of the card are visible on the rear. The players are working together to make sure each player wins a specific amount of tricks. It is a \"must-follow\" game, and each person will play cards from the hand of the person on their left - so the person choosing the card knows the suit, but not the specific rank. The players succeed if they each uniquely win one of the specific bids available.",
   "designers": [],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 461918,
   "max_players": 4,
@@ -141015,10 +141039,11 @@
   "categories": [
    "Card Game"
   ],
+  "description": "Before the trick-taking phase begins, players must carefully construct and arrange their hands, as they may not rearrange the cards once play starts. During play, you can only play cards from either end of your hand—the leftmost or rightmost card—adding a clever layer of planning and strategy. There’s no must-follow or may-follow suit rule here, setting it apart from traditional trick-taking games. Victory points are earned for winning tricks, but at the end of each round, a “deck enhancement” phase takes place: in a draft starting from the players with the fewest points, powerful new cards…",
   "designers": [
    "ユヤ  (Yuya)"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 462029,
   "max_players": 4,
@@ -141051,10 +141076,11 @@
    "Environmental",
    "Print & Play"
   ],
+  "description": "In Forecasts, 2–4 chief meteorologists clash in a high-stakes battle for broadcast dominance. Every round begins with an unhedged commitment: before you ever touch the market, you must publicly declare your Station Forecast—exactly how many storm fronts (tricks) you will capture when the weather breaks. Bidding on a raw deal is only the beginning. Once your forecast is locked, you step into the Market Phase. Spend your finite Market capital to run blind draws, execute precise trades from the public Market, or trigger massive 5-card Market Sweeps to strip suits from your hand and dump unwanted…",
   "designers": [
    "David McDougal"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 462031,
   "max_players": 4,
@@ -141162,10 +141188,11 @@
    "Fantasy",
    "Mythology"
   ],
+  "description": "Classic of Mountains and Seas: The Card Game is adapted from the Ming Dynasty card game Madiao Pai. Madiao Pai consists of 40 cards. Each player draws eight cards initially, while the remaining eight are placed face down in the center on the board. The game is divided into two stages: playing cards to take tricks and entering the scoring phase. The name Madiao derives from Ma (horse), referring to betting chips, and Diao (to settle), meaning the resolution of bets—hence the combination Madiao. Madiao Pai significantly influenced modern boardgames like Mahjong. In Classic of Mountains and…",
   "designers": [
    "Xuchenou(徐晨鸥)"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 462079,
   "max_players": 4,
@@ -141273,10 +141300,11 @@
   "categories": [
    "Card Game"
   ],
+  "description": "Pippins Aplenty is traditional-pack trick-taker for four players, where the hierarchy of trump suits, and the value of captured cards, changes over the course of each deal. Playing in partnerships, trickplay follows Whist-like rules. Play initially starts without trumps. After each trick, the lowest rank played that is higher than any existing trump-setting cards ('reaches') sets the new highest trump suit. The rank of this card also sets the scoring threshold - all cards above this are worth nothing. Points are scored by cards won in tricks - lower-ranked trump suits are worth more points…",
   "designers": [
    "Andy Bond"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 462188,
   "max_players": 4,
@@ -141450,10 +141478,11 @@
   "categories": [
    "Children's Game"
   ],
+  "description": "Ape-Mod-X is a classic, luck-based comparative card game with a twist in the gameplay; The extra trait used in defence. Ape-Mod-X is a children's/family card game. No strategy is involved - simply the ability to recognise how the cards are ranked/scored, and to follow the procedure of the game. To play: Shuffle the cards and split them equally between players. If the cards don't divide evenly, place any spare cards on the table and they become a bonus for the winner of the first round. Hold your cards in front of you so that you can only see the front(character) of the top card. After…",
   "designers": [
    "Goodebags"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 462267,
   "max_players": 5,
@@ -141977,14 +142006,15 @@
   "year": 2026
  },
  "462643": {
-  "average": 6.892,
+  "average": 6.835,
   "categories": [
    "Card Game"
   ],
+  "description": "\"A good tea time is made with good ingredients. The giraffes host a tea party every day. Everyone smiles when they enjoy the delicious black tea. But oh dear... There's another tea party tomorrow. Are you sure it fine to be so generous?\" - story from the rules \"The goal of this game is to reduce the number of cards you have. You play small games using the cards in your hand, and you may discard some cards you played depending on the result of the small game. You keep the cards that you didn't discard and use them as your new hand when you run out of your hand. You may easily win a small game…",
   "designers": [
    "きゃし (Ikumo Tasaka)"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 462643,
   "max_players": 5,
@@ -141994,20 +142024,20 @@
   ],
   "min_players": 3,
   "name": "Storm in a Teacup",
-  "numcomments": 16,
+  "numcomments": 17,
   "numweights": 1,
-  "owned": 85,
+  "owned": 89,
   "playing_time": 30,
   "publishers": [
    "ごみ国際 (Gomi Kokusai)"
   ],
-  "rank": 20661,
+  "rank": 20785,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 36,
-  "wanting": 17,
+  "usersrated": 37,
+  "wanting": 18,
   "weight": 2.0,
-  "wishing": 69,
+  "wishing": 67,
   "year": 2025
  },
  "462652": {
@@ -142153,11 +142183,12 @@
    "Card Game",
    "Pirates"
   ],
+  "description": "Trunfos e Tesouros (Trumps and Treasures) is a trick-taking game where players represent pirate leaders trying to reach Treasure Island. Besides battling each other, they must watch out for a rather unstable Kraken that can change plans in an instant. In the first part of the game, players simultaneously bid for cards (in a draft) and for the number of tricks they intend to do. During the games, certain cards move the Kraken and can change trump suddenly! Trunfos & Tesouros demands good hand planning, but also the skill and resilience to deal with sudden changes caused by their opponents.",
   "designers": [
    "Mauro Fernandez",
    "Amábili Vieira"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 462684,
   "max_players": 4,
@@ -142192,10 +142223,11 @@
    "Mature / Adult",
    "Science Fiction"
   ],
+  "description": "To win each battle, you gotta throw hands! Get the coolest cards, throw out your strongest hand, and watch them try to do something about it. Will you sap their stamina with a bunch of small hands or go for the throat with a big hand? The first player to take too much damage loses the round. Win enough rounds to win the war! Players play hands of either runs or sets, targeting the opponent to their left. That player must play also play a run or set of a higher value, so a 3-3-3 must be beaten by a 4-4-4 or higher. And a 2-3-4-5 must be beaten by at least a 3-4-5-6 or higher. If not, that…",
   "designers": [
    "D. Brad Talton, Jr."
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 462700,
   "max_players": 5,
@@ -142280,10 +142312,11 @@
   "categories": [
    "Card Game"
   ],
+  "description": "In this must not follow trick taking game, players will place tiles onto the board based on cards played and attempt to predict which suit will have the most board coverage at the end of the hand. —description from the designer",
   "designers": [
    "Jake Stanley"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 462755,
   "max_players": 4,
@@ -142748,11 +142781,12 @@
   "categories": [
    "Card Game"
   ],
+  "description": "On a warm, sunny summer afternoon, the branches and flowers across a hillside meadow lazily sway in the gentle breeze. Suddenly, a gust sweeps through and lifts leaves and petals into the air, creating Windblooms. Capture the magic of the experience as you collect sprightly blooms floating by on a late summer day! Players will play cards of different suits and values into each round’s breeze. Earn points by winning breezes and creating beautiful, flowing gusts. Rounds continue until any player(s) has collected 25+ victory points. Whoever earns the most points wins! —description from the…",
   "designers": [
    "Eduardo Baraf",
    "Justin DeBaker"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 463042,
   "max_players": 4,
@@ -142777,7 +142811,7 @@
   "usersrated": 2,
   "wanting": 4,
   "weight": 0.0,
-  "wishing": 33,
+  "wishing": 36,
   "year": 2027
  },
  "463096": {
@@ -142893,10 +142927,11 @@
   "categories": [
    "Card Game"
   ],
+  "description": "QYRSQYRS (Kirskirs) is a fast-paced, tactical trick-taking card game for three to four players, focused on bold decisions, risk management, and reading your opponents. Each player plays individually, all against all. The goal is to score as few points as possible, as all card values collected in tricks count as penalty points at the end of the round. The game consists of 32 cards, featuring number cards from 2 to 8 in multiple suits, as well as four Queen cards, which act as permanent trump cards. In a four-player game, each player receives eight cards; in a three-player game, each player…",
   "designers": [
    "Harald Rosenbaum"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 463205,
   "max_players": 4,
@@ -143042,10 +143077,11 @@
    "Card Game",
    "Medieval"
   ],
+  "description": "Behind every great medieval story are unseen hands shaping its fate. In Medieval Madness, you take on the role of a hidden puppet master, guiding kings, knights, and troubadours as their stories unfold. Each game brings a different mix of dramatic events and turning points, ensuring every tale is unique and every play tells a new story. Across multiple rounds, you’ll weave strategy and foresight into every trick. Will you carefully build your deck to shape events, or take bold risks for powerful plays? In Medieval Madness, each decision pulls you deeper into chaos and only the cleverest…",
   "designers": [
    "Krzysztof Matusik"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 463292,
   "max_players": 4,
@@ -144843,8 +144879,9 @@
   "categories": [
    "Card Game"
   ],
+  "description": "What starts as an ordinary trick-taking game can suddenly propel you toward victory thanks to hidden cards that grant psychic powers (color and number) as special win conditions. If you manage to use a psychic power, the points you earn are doubled. Expose your opponent’s psychic power (their hidden card), and your score is doubled again! Round 1 uses must-follow rules. But— Round 2 switches to may-follow. Reveal your opponent’s power, steal it, and dodge their plays so they can’t use it— an over-the-top, psychic-power battle trick-taking game!",
   "designers": [],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 464416,
   "max_players": 5,
@@ -144874,10 +144911,11 @@
   "categories": [
    "Space Exploration"
   ],
+  "description": "Did you hear about Pluto? It'll always be a planet in my heart. Did You Hear About Pluto is a funky trick taking game for four players, played with a traditional set of double-9 dominoes. By winning tricks you will strive to capture and collect as many planets/celestial bodies as possible, each represented by a suit. After three hands, the player who scored best wins! Your dominoes are partially locked-suit! During tricks, dominoes may be rotated to signify which side is the suit, and which is the number. But when at the end of the day only the heavy end of the domino will count! (call it a…",
   "designers": [
    "Justin Bush"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 464419,
   "max_players": 4,
@@ -145270,10 +145308,11 @@
    "Animals",
    "Card Game"
   ],
+  "description": "Tricksy Rabbits is a trick taking game with no bidding featuring tricksy rabbits that can help you score points or cost you points. This is a must follow, may trump game where players follow the suit of the lead card and the highest numbered card of that suit wins the trick and two points. However, tricksy rabbits can be played at any time and a trick won with a tricksy rabbit scores the sum of the cards! Each player starts with a -3 and a -5 tricksy rabbit so playing them at the right time matters. If there is more than one tricksy rabbit in a trick, the first tricksy rabbit played wins the…",
   "designers": [
    "Tommy Kerbow"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 464678,
   "max_players": 5,
@@ -145284,7 +145323,7 @@
   "name": "Tricksy Rabbits",
   "numcomments": 10,
   "numweights": 1,
-  "owned": 9,
+  "owned": 10,
   "playing_time": 20,
   "publishers": [
    "(Self-Published)"
@@ -145306,11 +145345,12 @@
    "Educational",
    "Number"
   ],
+  "description": "Complementary Produce is a pocket-sized spin on a classic trick-taking game. Each player is dealt 5 cards. Play one or multiple cards face up in front of you and have the highest shown number to win the hand. Cards can be combined to create a higher number if they are the same color or complementary colors. win a round by having won the most hands or tying for the most hands won. Play to a mutually agreed upon final score. Easy to learn, but hard to master. Know when to combine your cards or risk running out of cards while others still have more to play. For children, the cards can be used…",
   "designers": [
    "Ben Teich",
    "John Teich"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 464681,
   "max_players": 6,
@@ -145367,10 +145407,11 @@
   "categories": [
    "Card Game"
   ],
+  "description": "Extinction Point is a thrilling cooperative card game that uniquely blends the classic strategy of trick-taking with the desperate creativity of base-building. You and your fellow leaders must win tricks to take actions - using the very cards you played in the tricks to build structures, recruit people, and create weapons and shields to survive against the Mothership's attacks, all while outsmarting an Alien Infiltrator sent to sabotage your plans! Every trick is a tense decision. Every round brings you closer to victory... Or extinction! —description from the designer",
   "designers": [
    "Robert Mallon"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 464755,
   "max_players": 4,
@@ -145382,7 +145423,7 @@
   "name": "Extinction Point",
   "numcomments": 0,
   "numweights": 0,
-  "owned": 9,
+  "owned": 10,
   "playing_time": 40,
   "publishers": [
    "FTZ Games"
@@ -145725,10 +145766,11 @@
    "Card Game",
    "Farming"
   ],
+  "description": "SEWN is a 3 Phase trick-taking game with a farming arc: Seed Phase: You play 6 tricks with no trump and no scoring. Each trick's played cards become face-up \"seed\" cards in four shared field piles (South, East, West, North). Then each player \"plants\" one hidden card into those same piles. End of Summer Phase: Everyone plays their last card in a single special trick, highest rank wins, ties break by suit hierarchy. The winning card is set aside, its suit becomes trump for the Harvest. Harvest Phase: Play 12 scoring tricks with trump active. Each trick won is 1 point. After 3 rounds, high score…",
   "designers": [
    "David McDougal"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 465109,
   "max_players": 4,
@@ -145764,10 +145806,11 @@
   "categories": [
    "Card Game"
   ],
+  "description": "An educational and entertaining game to discover the most iconic dragons from Catalonia’s traditional festivities Nan Cucut, one of the most emblematic characters of our culture, gives his name to this 110‑card game that showcases the most representative festive beasts from towns across Catalonia. It is a filler‑type game with an easy and very fun dynamic. Form words or reach the required point values using cards featuring the capgrossos and gegants of different towns to feed the cucaferes or dragons you need. Win the game before the other players steal them from you by using their action…",
   "designers": [
    "Joan Marc Clofent"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 465118,
   "max_players": 6,
@@ -145778,7 +145821,7 @@
   "name": "Nan Cucut",
   "numcomments": 0,
   "numweights": 1,
-  "owned": 12,
+  "owned": 13,
   "playing_time": 25,
   "publishers": [
    "duestasses"
@@ -145981,10 +146024,11 @@
    "Card Game",
    "Wargame"
   ],
+  "description": "Common Sense is an asymmetrical card-driven wargame. One player will take control of the 13 colonies in their fight for independence while the other uses the might of the British crown to quash the rebellion. The game revolves around the Will to Fight track which tracks both sides' willingness to continue to fight the war. As it is an asymmetrical game, both sides have different problems they will have to manage to resist the decline of their Will to Fight. The colonies are primarily concerned with morale and their ability to believe that they could potentially win their independence. Losing…",
   "designers": [
    "Sam London"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 465237,
   "max_players": 2,
@@ -146488,10 +146532,11 @@
   "categories": [
    "Card Game"
   ],
+  "description": "“Ninja Tricks” is a trick-taking game featuring a special “must-not-follow” rule: you may not play a card of the same suit as any suit that has already been played in the current trick. The goal of the game is to have the highest total score at the end of all rounds. Cards that lose a trick become Scroll Cards, which you can use in future tricks. If you collect enough Scroll Cards before winning a trick, you can score a large number of points. Be careful not to be disrupted by other players’ trump “10” cards. Since ties in number (strength) are broken in favor of the later-played card, the…",
   "designers": [
    "TANAX"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 465624,
   "max_players": 4,
@@ -146701,10 +146746,11 @@
    "Card Game",
    "Murder / Mystery"
   ],
+  "description": "In Time Crimes, you are Detectives tasked with investigating and building a case against a serial murderer. Within the department, there is a new promotion coming up that you're competing for. At your disposal to aid you in this task is the new Time Stream technology, that will allow you to play with time and manipulate the evidence in your favor. Only time will tell who can build the most compelling case and win the coveted promotion. Time Crimes is a competitive, must follow trick taking game, in which the tricks are the collection and manipulation of evidence from the crimes. Each of the…",
   "designers": [
    "Micah Sturr"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 465789,
   "max_players": 4,
@@ -146736,10 +146782,11 @@
   "categories": [
    "Card Game"
   ],
+  "description": "You are attending a family style potluck dinner. Everyone will bring a dish to dinner, selected by your family members. Work to make an amazing meal and bring the perfect amount of food for the exact number of guests, without having any leftovers. So pass the potatoes and get preparing. Family Style is a must follow trick taking game in which players will set their bid - estimated number of guests to feed - and leftover suit - personal trump - by passing cards around the table. Then take or avoid tricks to feed the guests you bid on, without having any leftovers. Score the most points to win…",
   "designers": [
    "Micah Sturr"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 465790,
   "max_players": 6,
@@ -146770,11 +146817,12 @@
    "Animals",
    "Card Game"
   ],
+  "description": "Chase cunning animals, recover stolen loot and outsmart your rivals in this fast-paced, twist-filled board game for 1-5 players. Bag & Snatch! Ocean Turmoil is the second stand alone expansion for the Bag & Snatch system. Bag & Snatch! is a fast-paced, strategic card game designed by David Spada and Nestore Mangone, lasting about 15 minutes, ideal for quick and fun games! Players use cards to steal tokens from the table, divided into four groups of animals, each with abilities that can change the game, disrupt opponents and create new strategies. Strategy is key! Points are awarded each turn…",
   "designers": [
    "Nestore Mangone",
    "David Spada"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 465822,
   "max_players": 5,
@@ -147020,10 +147068,11 @@
    "Fantasy",
    "Medieval"
   ],
+  "description": "Another standalone game in the Cutetopia universe, this is a trick-taking game about bounty hunters capturing their mark. A co-operative game of four players in two teams, each person is given a hand of five cards, with the top card of the draw deck being flipped over to determine trump. Then a card from the Baddie deck is placed in the center, and five rounds of tricks are played, the team that won the most gets the Baddie card. After this sequence is repeated four more times, the team with the highest value of Baddies wins the game.",
   "designers": [
    "Joshua Mason"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 465896,
   "max_players": 4,
@@ -147223,10 +147272,11 @@
   "categories": [
    "Card Game"
   ],
+  "description": "Bonehead is a trick-taking game played using a normal set of 28 dominoes. It takes inspiration from traditional games like Schafkopf and Skat, but offers new twists on play. Every domino is counts as its \"lighter end\": the side with the smaller number. For example, a 6-1 is worth 1 point, and a 3-0 is worth 0 points. There are therefore 56 points total in the deck of tiles. Players will bid how many points out of 56 they think they can capture. The player with the highest bid becomes the declarer, and gets to announce the game type and trumps. The trumps announcement can either be \"Doubles…",
   "designers": [
    "Zoë Cappallo"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 466019,
   "max_players": 4,
@@ -147250,7 +147300,7 @@
   "usersrated": 1,
   "wanting": 0,
   "weight": 0.0,
-  "wishing": 1,
+  "wishing": 2,
   "year": 2026
  },
  "466022": {
@@ -147300,10 +147350,11 @@
    "Deduction",
    "Environmental"
   ],
+  "description": "Apou! A Game of Cunning and Strategy! Between nighttime battles, raging elements, and the sneaky maneuvers of rival families, you’ll need to sharpen your claws and fangs to claim your share of territory. A game of bidding, bluffing, and hand management… Dive into a wild adventure where every card played can change the course of the game! In a world inhabited by clever animals, families clash through tricks, duels, and unexpected surprises! Prepare to face storms, sudden maneuvers, and the twists brought by chaos cards. Use your cards to disrupt your opponents, change your objectives during…",
   "designers": [
    "Gilles Beaumé"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 466024,
   "max_players": 4,
@@ -147577,8 +147628,9 @@
   "categories": [
    "Card Game"
   ],
+  "description": "Shoots is a trick-taking game similar to Spades with a Rock, Paper, Scissors theme. Players hold 3 cards in their hand at all times, and each player takes a turn playing a one card aiming to win the book (trick). After playing a card, players draw to replenish their hand. Cards played must beat the current winner by either being a higher rank of the same suit (rock, paper, or scissors), or by being a card of a suit that trumps the current suit (i.e. paper beats rock, scissors beats paper, and rock beats scissors). The first person or team to reach 175 points wins.",
   "designers": [],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 466291,
   "max_players": 4,
@@ -147823,11 +147875,12 @@
   "categories": [
    "Card Game"
   ],
+  "description": "Flip Tricks with Jack’s Mom is a 3-player trick-taking card game that plays in about 15–20 minutes. Players compete across several rounds to win tricks and score points by carefully choosing when to play their strongest cards and when to hold back. Each trick requires players to follow suit when possible, forcing difficult decisions about timing, hand management, and reading opponents’ intentions. Because only three players are involved, every card played has a significant impact on the round, creating a tense back-and-forth where players must constantly adapt their strategy. Winning the…",
   "designers": [
    "Matthew Fletcher",
    "Brent Peterson"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 466421,
   "max_players": 3,
@@ -147868,10 +147921,11 @@
    "Card Game",
    "Print & Play"
   ],
+  "description": "This game is playable with a standard deck of cards. Story: The Frog King is planning his retirement. Unsure which of his 2 children should replace him, he creates a competition. Over 4 rounds, the potential heirs must use strategy and tactics to outscore their sibling. The winner will take the throne. Overview: Leapfrog is a trick-taking game for 2 players. Each player plays 2 cards to each trick, following suit if possible. Each time a player wins a trick, they’ll move clockwise 1 space onto the next lily pad. If the next lily pad is occupied, they’ll leapfrog over them to the next…",
   "designers": [
    "Matthew LaBrake"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 466434,
   "max_players": 2,
@@ -148329,10 +148383,11 @@
    "Collectible Components",
    "Economic"
   ],
+  "description": "Rice, houses, pineapples make your island a paradise! GAME DESCRIPTION Moluku is a trick-taking game unlike any other. At the end of each trick, players each take one card from the trick and place it on their island (place it in front of them). The player who played the highest card chooses first, and so on. At the end of the round, when all the tricks have been played, each player scores the points for their island. Each player then takes back the cards from their island: they will only use these cards for the next round! The game is played over 3 rounds. So what to do? Focus on the high…",
   "designers": [
    "Jean-Michel Maman"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 466636,
   "max_players": 4,
@@ -148345,7 +148400,7 @@
   "name": "MOLUKU",
   "numcomments": 3,
   "numweights": 2,
-  "owned": 23,
+  "owned": 24,
   "playing_time": 55,
   "publishers": [
    "Spiel-ou-Face"
@@ -148501,10 +148556,11 @@
    "Print & Play",
    "Wargame"
   ],
+  "description": "LORE: The throne sits empty, and the kingdom is fractured. Two legendary commanders, evenly matched in military might, have brought the realm to the brink of total war. Both armies boast the exact same forces—fourteen (14) of the kingdom's most elite units—but the fog of war is thick, and only ten (10) of the units join the frontlines. The war will be decided across three (3) critical battle zones. In each zone, commanders must secretly deploy a vanguard of three (3) units. Combat is swift and brutal; victory demands perfectly timed counter-strikes, devastating ambushes, and the assassination…",
   "designers": [
    "Ahasan Ahamed"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 466754,
   "max_players": 2,
@@ -148829,10 +148885,11 @@
    "Animals",
    "Industry / Manufacturing"
   ],
+  "description": "Rival butchers compete to achieve the leanest cuts of meat by winning as few tricks as possible—ideally just one. A twist on a trick-avoidance game, players gain blood when they win tricks, which can be spent to trim the value of their cards in future tricks and avoid extra wins. Each player can use their cleaver to split a trick into two separate tricks, creating new tactical choices. At the end of each round, the player who wins the fewest tricks (winning zero tricks does not qualify) is the round winner, with blood used as a tiebreaker if needed. The first player to win three rounds wins…",
   "designers": [
    "Todd McDonough"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 466971,
   "max_players": 4,
@@ -148931,10 +148988,11 @@
    "Animals",
    "Fantasy"
   ],
+  "description": "All across the country, cats gather in search of the next great feast. They crave Fish, and no celebration is complete without Sake. As long as there’s plenty of both, the festival is sure to be a success! Festival of a Thousand Cats is a trick-taking game with a clever twist: both high and low numbers can be powerful. The game features four suits — Spring, Summer, Fall, and Winter — and each season has its own unique number distribution. Every card matters, so timing and careful play are key. Watch out for the crows, make clever use of the Yorozu cards, and outsmart your opponents to collect…",
   "designers": [
    "Fukutarou"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 467105,
   "max_players": 4,
@@ -149039,10 +149097,11 @@
    "Card Game",
    "Educational"
   ],
+  "description": "Die Crew Mission Geldanlage is a finance themed cooperative trick taking game based on the other the crew games. You have to complete 30 different missions and will only reach success if you're working together as a team.",
   "designers": [
    "Thomas Sing"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 467257,
   "max_players": 5,
@@ -149234,10 +149293,11 @@
    "Card Game",
    "Print & Play"
   ],
+  "description": "Who generates the most money after 10 rounds? Each player receives coins worth 30 at the start. - The previously designated card dealer pays 3 coins into the pot that is in the middle. Procedure: - Players look at their cards face down and can then decide whether they want to play this round or pass, i.e., drop out for this round. If they wish to play, they can exchange up to three cards from the draw pile in turn. The dealer handles the exchange of cards from the draw pile. Play always proceeds clockwise. The player to the left of the dealer comes out and plays 3 of his 9 hand cards as the…",
   "designers": [
    "Joe J. Jago"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 467330,
   "max_players": 6,
@@ -149432,10 +149492,11 @@
   "categories": [
    "Card Game"
   ],
+  "description": "THERE IS UNREST IN THE KINGDOMS! Outwit the rival realms and lead your team to victory in this challenging game where you must win a majority of the tricks to score points. Not sure if you can prevail? Try rolling the fate die for a chance to improve your lot...but beware: war or famine could break out at any moment! —description from the publisher",
   "designers": [
    "Jeffrey Irving"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 467386,
   "max_players": 6,
@@ -149447,7 +149508,7 @@
   "name": "Feudal",
   "numcomments": 0,
   "numweights": 0,
-  "owned": 19,
+  "owned": 20,
   "playing_time": 40,
   "publishers": [
    "Weathervane Games, LLC"
@@ -149603,10 +149664,11 @@
    "Card Game",
    "Humor"
   ],
+  "description": "Players are dealt a three-card hand and play cards over successive rounds, with a Roshambo-like mechanism: Poo scares Fingers away, Fingers tear Paper, and Paper wipes Poo away. When the deck is exhausted, the person who has collected the most cards wins.",
   "designers": [
    "Joshua Mason"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 467425,
   "max_players": 2,
@@ -149633,16 +149695,17 @@
   "year": 2026
  },
  "467433": {
-  "average": 9.167,
+  "average": 9.375,
   "categories": [
    "Card Game",
    "Humor",
    "Party Game"
   ],
+  "description": "Skip the Salad! is a trick-taking card game for 3-8 players where the goal is inverted — you are trying to LOSE the right tricks, not win them. Each round features a different penalty vegetable that you must avoid collecting. Players take turns playing cards to win or lose tricks strategically, keeping track of which ingredient is dangerous that round. Extra topping cards — including Rotten Tomato, can be added to increase chaos and strategic depth. The player with the lowest score at the end wins. —description from the publisher",
   "designers": [
    "Brandon Camp"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 467433,
   "max_players": 8,
@@ -149652,9 +149715,9 @@
   ],
   "min_players": 3,
   "name": "Skip the Salad",
-  "numcomments": 2,
+  "numcomments": 3,
   "numweights": 0,
-  "owned": 3,
+  "owned": 4,
   "playing_time": 40,
   "publishers": [
    "Gotta Play Games"
@@ -149662,7 +149725,7 @@
   "rank": 0,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 3,
+  "usersrated": 4,
   "wanting": 0,
   "weight": 0.0,
   "wishing": 1,
@@ -149864,10 +149927,11 @@
    "Card Game",
    "Number"
   ],
+  "description": "In Tricky Traps, it's easy to score points. The real challenge is to hold onto them! The game plays over 3 rounds. Each round, you’ll draft 9 cards (3 at a time), then play them out in tricks. Every card has a value, and the highest card wins the trick. But setting traps is the real game: The winner takes all the cards won from the trick and adds them to their personal scoring zone, grouped by trap \"type\". Only your lowest cards score, and consecutive runs cancel each other out. Every trick is a delicate balance of risk VS reward. You’ll collect plenty of points… just don’t expect to keep…",
   "designers": [
    "Ignasi Ferré"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 467581,
   "max_players": 5,
@@ -149880,7 +149944,7 @@
   "name": "Tricky Traps",
   "numcomments": 21,
   "numweights": 0,
-  "owned": 170,
+  "owned": 188,
   "playing_time": 30,
   "publishers": [
    "Inside Up Games"
@@ -149891,7 +149955,7 @@
   "usersrated": 25,
   "wanting": 4,
   "weight": 0.0,
-  "wishing": 24,
+  "wishing": 27,
   "year": 2026
  },
  "467638": {
@@ -149917,10 +149981,11 @@
   "categories": [
    "Card Game"
   ],
+  "description": "Two Pants is a set of three two-suited trick-taking games where players draft their hand and try to complete goals. In Two Pants (the basic game), players try to take the majority of tricks in one suit. If two players succeed at that, they win, and the other player loses. If, however, one player captures the majority in both suits, the other players win. Reversible Two Pants has the same goal, but the cards have the other suit on their opposite side, and players can earn gems, which they can spend to flip their cards. They thus control the suits in their hands. Totally Not a Compantendium…",
   "designers": [
    "Christopher Wray"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 467809,
   "max_players": 3,
@@ -150174,10 +150239,11 @@
    "Card Game",
    "Fighting"
   ],
+  "description": "Fight Me, Bro! is a quirky, trick-taking game for 2-4 players. Six original characters who have the superpower of creating multiples of themselves are going head to head, in an epic street brawl, and you're along for the ride. During play, your goal is to collect cards in an effort to make your play into an upcoming trick the strongest possible, when it is ultimately triggered by a \"Fight Me, Bro!\" card. The more multiples of a character you have, and the greater the power rating of those cards, the better chance you have to take the trick, and get ahead. Be the first to win 3 tricks, and you…",
   "designers": [
    "Joshua Mason"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 468057,
   "max_players": 4,
@@ -150294,8 +150360,9 @@
   "categories": [
    "Card Game"
   ],
+  "description": "Clanimals is a trick-taking card game where rule-breaking creatures bend the conventions of traditional play. Instead of suits like hearts and spades, players compete to win tricks using four animal clans: Mammals, Birds, Reptiles & Amphibians, and Ocean creatures. Each clan includes 20 unique cards, led by a dominant King of Beasts and supported by three Apex Beasts—powerful cards that can break the usual rules of trick-taking. Clanimals is played with 3–6 players. With 4 or 6 players, players form two-person teams; with 3 or 5, everyone plays solo. Each player is dealt 13 cards, and a card…",
   "designers": [],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 468143,
   "max_players": 6,
@@ -150332,10 +150399,11 @@
    "Card Game",
    "Party Game"
   ],
+  "description": "Welcome to Vanishing Academy, the mystical school for magicians! Beyond your studies, all students are evaluated in Limelight Royale, a magic show where different teams compete to perform the most impressive tricks. As the captain of one of these teams, which magicians will you befriend and recruit? Combine your team’s skills and unleash them at the right time to put on the greatest show! Can you outshine the opposing teams to take the Limelight? Limelight is a trick-taking game for 3 to 5 players. Played over the course of 4 Acts, where each player drafts characters to their team and…",
   "designers": [
    "Patrick Mao"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 468144,
   "max_players": 5,
@@ -150459,10 +150527,11 @@
   "categories": [
    "Card Game"
   ],
+  "description": "The Seagull is a trick-taker for 2-4 players inspired by Yusuke Matsumoto’s Nokosu Dice and Anton Chekhov’s The Seagull, playable with a standard deck of cards. As in Nokosu Dice, players draft cards at the start of each round to determine trump, then play out all cards but one to determine their final bid. The twist is that players also start with two “Guns” – a card in their hand and a card on the table – which are hidden from them at the beginning of the round. These can be flipped face-up to a trick at any time to bypass following suit: potentially allowing a player to escape a tricky…",
   "designers": [
    "Alan Weston"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 468244,
   "max_players": 4,
@@ -150674,16 +150743,17 @@
   "year": 2025
  },
  "468289": {
-  "average": 5.904,
+  "average": 5.65,
   "categories": [
    "Card Game",
    "Children's Game",
    "Movies / TV / Radio theme"
   ],
+  "description": "Welcome to the zany world of Looney Tunes in Hunting Wabbits! A card game where chaos reigns and cunning is king! This game plunges you into the beloved universe of Bugs Bunny and his mischievous pals, where players face-off in a madcap battle of wits and luck. In Hunting Wabbits! each player strives to outsmart their opponent by cleverly playing character cards. The heart of the game lies in predicting your opponent’s moves and strategically using your characters' unique abilities to triumph in each round. The ultimate goal? To win the most Bugs Bunny tokens, as the clever rabbit is the key…",
   "designers": [
    "Brad Zander"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 468289,
   "max_players": 5,
@@ -150702,7 +150772,7 @@
   "rank": 0,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 13,
+  "usersrated": 15,
   "wanting": 2,
   "weight": 0.0,
   "wishing": 14,
@@ -150715,10 +150785,11 @@
    "Fantasy",
    "Movies / TV / Radio theme"
   ],
+  "description": "Schemes are whispered. Loyalties shift. Power is up for grabs. In Masters of Intrigue, players take on the roles of schemers and strategists from across Westeros, using bluffing, alliances, and betrayal to rise above their rivals. In each round of this trick-taking game, you’ll play cards representing the great Houses, choosing when to support the current power—or when to backstab and seize control for yourself. Every decision counts: who you align with, when you betray, and how well you read your opponents. Hidden agendas, shifting allegiances, and clever timing are the keys to victory. With…",
   "designers": [
    "Brad Zander"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 468290,
   "max_players": 5,
@@ -150729,7 +150800,7 @@
   "name": "Game of Thrones: Masters of Intrigue",
   "numcomments": 2,
   "numweights": 0,
-  "owned": 15,
+  "owned": 16,
   "playing_time": 45,
   "publishers": [
    "Resurrection Games"
@@ -150834,10 +150905,11 @@
    "Card Game",
    "Fantasy"
   ],
+  "description": "In a fantasy RPG-style adventure, players form a party of monster hunters who must combine their attacks to defeat dangerous creatures. Everyone needs to work together to overcome each monster’s HP, but glory and treasure do not go to the party equally: the adventurer who lands the strongest attack claims the biggest reward, creating a greedy tension between teamwork and personal gain. Trick Slayers is a trick-taking card game for 3–4 players in which players play attack cards against monsters, adding their values together in an attempt to exceed the monster’s HP. The group must cooperate to…",
   "designers": [
    "Ukiuki"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 468338,
   "max_players": 4,
@@ -150850,7 +150922,7 @@
   "name": "Trick Slayers",
   "numcomments": 9,
   "numweights": 1,
-  "owned": 22,
+  "owned": 23,
   "playing_time": 0,
   "publishers": [
    "Atobor Games"
@@ -150952,11 +151024,12 @@
    "Card Game",
    "Deduction"
   ],
+  "description": "Masquerade Trick Party takes place at a masquerade ball. Behind every mask lies a secret desire—and a role to play. Dance gracefully in the ballroom, then offer a rose to the one you believe you’ve found. Tonight, your hidden feelings will decide the ending. In Masquerade Trick Party, players receive a Role Card with two goals: a Day Mission and a Night Mission. During the Ball Phase, players play a trick-taking game for 10 tricks, managing how many tricks they win. After the final trick, players enter the Offering Phase: all players place their Rose token on the Role they believe is the…",
   "designers": [
    "Makoto Akiyama (秋山真琴)",
    "Pekora (ぺこら)"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 468437,
   "max_players": 5,
@@ -150969,12 +151042,12 @@
   "name": "Masquerade Trick Party",
   "numcomments": 17,
   "numweights": 1,
-  "owned": 161,
+  "owned": 164,
   "playing_time": 15,
   "publishers": [
    "Mysboard Games (ミスボドゲームズ)"
   ],
-  "rank": 15831,
+  "rank": 15849,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 50,
@@ -151162,16 +151235,17 @@
   "year": 2026
  },
  "468593": {
-  "average": 6.149,
+  "average": 6.15,
   "categories": [
    "Card Game"
   ],
+  "description": "In Traveluencer, players must try to make their posts go viral and become the most popular travel influencers! Trending topics change daily - only by staying on top of the latest buzz can you succeed as a KOL(key opinion leader)! Traveluencer is a trick-taking game. Players play any number of cards in an attempt to win tricks and boost engagement. They must manage their resources carefully,or they risk losing followers due to inactivity.",
   "designers": [
    "Ryo Nakamura (中村 良)",
    "Zhonghao Yang",
    "Kai Zu"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 468593,
   "max_players": 4,
@@ -151182,18 +151256,18 @@
   "name": "Traveluencer",
   "numcomments": 20,
   "numweights": 0,
-  "owned": 70,
+  "owned": 71,
   "playing_time": 30,
   "publishers": [
    "Broadway Toys LTD"
   ],
-  "rank": 24286,
+  "rank": 24217,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 37,
+  "usersrated": 38,
   "wanting": 7,
   "weight": 0.0,
-  "wishing": 55,
+  "wishing": 54,
   "year": 2026
  },
  "468601": {
@@ -151368,8 +151442,11 @@
    "Deduction",
    "Spies / Secret Agents"
   ],
-  "designers": [],
-  "details_at": "2026-11-10",
+  "description": "The trick-taking game reimagined. A trick-taking, deck building spy game of hidden agendas and tactical foresight. In play, Spytails combines trick-taking with deck-building. Each agent is represented by a unique hand-carved wooden meeple, crafted with care to match their secretive persona. Players move through a series of operations where they must forecast their success, play cards strategically, and respond to shifting situations at the table. It is not just about having strong cards, but about using them at the right moment, reading your opponents, and adapting your plan as the round…",
+  "designers": [
+   "Seb Hawden"
+  ],
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 468693,
   "max_players": 4,
@@ -151386,7 +151463,7 @@
   "name": "Spytails: Tactics in the Shadows",
   "numcomments": 6,
   "numweights": 0,
-  "owned": 7,
+  "owned": 8,
   "playing_time": 90,
   "publishers": [
    "Mokuomo"
@@ -151401,15 +151478,16 @@
   "year": 2027
  },
  "468725": {
-  "average": 7.619,
+  "average": 7.615,
   "categories": [
    "Card Game",
    "Horror"
   ],
+  "description": "Digging around in your uncle’s creepy basement, you find an old wood-paneled television set. You turn it on but it doesn’t seem to get any reception, just a blank red screen. You turn a knob and the screen turns blue. You smack the side and get static. You turn the knob and it’s still static, but in a different pattern. So weird. You turn it off and go to unplug it from the wall…but…it wasn’t plugged in? You hear a menacing laugh just before you hear a door slam and the lights go out. Dead Channels is a trick taking game, but one that oscillates between Must-Follow and Must-Not-Follow.…",
   "designers": [
    "Daniel Newman"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 468725,
   "max_players": 4,
@@ -151418,9 +151496,9 @@
   ],
   "min_players": 3,
   "name": "Dead Channels",
-  "numcomments": 13,
-  "numweights": 0,
-  "owned": 105,
+  "numcomments": 14,
+  "numweights": 1,
+  "owned": 107,
   "playing_time": 30,
   "publishers": [
    "New Mill Industries"
@@ -151428,10 +151506,10 @@
   "rank": 0,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 26,
-  "wanting": 14,
-  "weight": 0.0,
-  "wishing": 38,
+  "usersrated": 27,
+  "wanting": 15,
+  "weight": 1.0,
+  "wishing": 39,
   "year": 2026
  },
  "468730": {
@@ -151821,10 +151899,11 @@
   "categories": [
    "Card Game"
   ],
+  "description": "BAT-tle Royale is a fast-paced, two-player trick-taking card game set in the wild world of cryptocurrency, blockchains, and Web3 degen culture. The game leans heavily into BAT (Basic Attention Token) and Brave browser meme lore, most notably through its striking tuck box that features the iconic 2017 “Copium X Hopium” cubist artwork — a nostalgic tribute to longtime BAT holders. Inside, the cards contrast beautifully: sleek geometric Chain Cards representing Ethereum, Avalanche, and Solana, paired with premium Flat 2.0 illustrated NFT lion characters (The Curious, The Dabbler, The Degen, and…",
   "designers": [
    "Łukasz Karliński"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 468985,
   "max_players": 2,
@@ -151981,16 +152060,17 @@
   "year": 2026
  },
  "469096": {
-  "average": 6.784,
+  "average": 6.77,
   "categories": [
    "Adventure",
    "Card Game",
    "Science Fiction"
   ],
+  "description": "Dungeon Team is a tile-placement, co-operative, and trick-taking game. The players take on the roles of a brave party of heroes venturing into the depths to recover hidden treasures. To avoid awakening the slumbering dragon beneath the earth, players must remain silent throughout the quest. Each player must carefully manage their tricks to extend the paths and complete objectives. Along the way, you may encounter fearsome monsters, hit dead ends, or find yourself in need of torches to light the darkness. The team must complete all mission objectives within a limited number of rounds to emerge…",
   "designers": [
    "DuGuWei"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 469096,
   "max_players": 5,
@@ -152014,10 +152094,10 @@
   "rank": 0,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 25,
+  "usersrated": 27,
   "wanting": 13,
   "weight": 2.0,
-  "wishing": 65,
+  "wishing": 64,
   "year": 2026
  },
  "469104": {
@@ -152059,15 +152139,16 @@
   "year": 2026
  },
  "469108": {
-  "average": 5.985,
+  "average": 5.931,
   "categories": [
    "Card Game",
    "Economic"
   ],
+  "description": "Artsy Hype is a strategic trick-taking game. The players step into the shoes of world-renowned art investors. You will travel across the globe’s major art capitals in search of the most promising masterpieces. From Cubist treasures in Spain and Surrealist movements in Mexico to the evocative ink wash exhibitions of China, every piece of art has the potential to become a high-value centerpiece of your collection. Players must use keen insight and sharp judgment to time their acquisitions perfectly amidst fluctuating market prices, competing to secure limited editions for maximum profit.…",
   "designers": [
    "DuGuWei"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 469108,
   "max_players": 5,
@@ -152079,9 +152160,9 @@
   ],
   "min_players": 3,
   "name": "Artsy Hype",
-  "numcomments": 7,
+  "numcomments": 8,
   "numweights": 0,
-  "owned": 69,
+  "owned": 68,
   "playing_time": 30,
   "publishers": [
    "Board Game Rookie"
@@ -152089,8 +152170,8 @@
   "rank": 0,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 17,
-  "wanting": 8,
+  "usersrated": 18,
+  "wanting": 7,
   "weight": 0.0,
   "wishing": 24,
   "year": 2026
@@ -152202,10 +152283,11 @@
    "Card Game",
    "Puzzle"
   ],
+  "description": "Threed is a clever, brain-busting, abstract puzzle game for three-to-four players where every card played results in a slide puzzle that (hopefully) brings you closer to victory. Players compete to assemble a matching three-panel set to complete an image, either in the central 4x4 grid or in their personal collection of won cards. Each trick matters twice: first, it determines who wins the set card, then it determines how many slides in the grid are allowed. The easier it is to win a trick, the more difficult it is to manipulate the grid. The ruleset is relatively simple, but the execution is…",
   "designers": [
    "Brooks Barber"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 469135,
   "max_players": 4,
@@ -152413,10 +152495,11 @@
    "Math",
    "Number"
   ],
+  "description": "Players compete to win just enough, but never too much, carefully tempering each victory as they collect numbered cards and try to keep their score as close to 10 as possible. Success comes from restraint, timing, and balance: every trick won can bring valuable points, but exceeding the limit forces players to discard hard-earned cards, and even an Angel card can be lost if handled carelessly. Ten Balance is a trick-taking style number and balance game in which players play numbered red and blue cards to win tricks, collect center cards, and manage their personal score. The color reference…",
   "designers": [
    "まにゃうる（manaul）"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 469260,
   "max_players": 5,
@@ -152567,10 +152650,11 @@
    "Card Game",
    "Deduction"
   ],
+  "description": "Players face a table full of visible clues and hidden uncertainty, trying to read the cards everyone else can see while making bold guesses about their own unseen hand. Each round rewards both deduction and timing, as players score by correctly identifying hidden cards and by winning strength comparisons once cards are revealed. Hit and Win is a trick-taking and deduction card game in which each player begins with five cards they cannot see, while the other players can see them. Players insert two visible hand cards into their hidden row, ideally maintaining numerical order to improve their…",
   "designers": [
    "Fei (フェイ)"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 469330,
   "max_players": 5,
@@ -152601,10 +152685,11 @@
   "categories": [
    "Card Game"
   ],
+  "description": "Win the Trick, Collect the Bits! This is a trick-taking game where the strongest card on the table takes it all. Your mission: aim for the win when the \"\"1\"\"s are piling up! But watch out—playing the weakest card can flip the entire power structure. When is the perfect time to trigger a reversal? Despite its simple rules, you'll find deep tactical gameplay in deciding exactly when to push for a win. —description from the publisher",
   "designers": [
    "muko"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 469334,
   "max_players": 5,
@@ -152635,8 +152720,9 @@
    "Fantasy",
    "Video Game Theme"
   ],
+  "description": "\"Day after day, the hero never shows...\" Tired of being left in the \"\"backlog,\"\" the final bosses have decided to take matters into their own hands and battle to determine who is truly the strongest. Experience a trick-taking game set in a video game spin-off world! —description from the publisher",
   "designers": [],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 469336,
   "max_players": 4,
@@ -152647,7 +152733,7 @@
   "name": "The Final Bosses' Blues",
   "numcomments": 3,
   "numweights": 0,
-  "owned": 20,
+  "owned": 19,
   "playing_time": 0,
   "publishers": [
    "King's Road"
@@ -152666,8 +152752,9 @@
   "categories": [
    "Horror"
   ],
+  "description": "Behold the supreme summoner—or succumb to the darkness. After a failed raid on the demon folk, young summoners find themselves trapped within a 30-day magical barrier. Will you maintain your \"\"Noble Form\"\" through contracts with powerful spirits, or will you be dragged down by the Demon King and transform into a \"\"Wicked Fiend\"\"? A trick-taking battle for your very soul! —description from the publisher",
   "designers": [],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 469337,
   "max_players": 4,
@@ -152802,11 +152889,12 @@
    "Fantasy",
    "Mythology"
   ],
+  "description": "The world of the Norse gods has descended into chaos. Everyone is fighting over the BigWig – the ultimate artifact, granting control over all worlds and all times. BigWig is a dynamic trick-taking card game for 2–6 players in which all players secretly choose cards simultaneously. Each round, a scoring card determines the current trump colors and the value of the trick. Players compete to win these scoring cards, but ties cause rewards to slip beneath the altar, building tension for later turns. Special Holmgang duel cards allow the player with the fewest points to challenge opponents…",
   "designers": [
    "Mario Mittermüller",
    "Dominik Artefex"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 469381,
   "max_players": 6,
@@ -152832,7 +152920,7 @@
   "usersrated": 29,
   "wanting": 3,
   "weight": 2.0,
-  "wishing": 34,
+  "wishing": 32,
   "year": 2026
  },
  "469435": {
@@ -153040,8 +153128,9 @@
    "Card Game",
    "Print & Play"
   ],
+  "description": "Regular Human Climber is a co-operative print&play trick-taking game about climbing, where you each control one limb and pull off wild moves together. It is played in short rounds of 3 steps each. You start each round by playing cards in the 'Playing a Trick' step, then you use the played cards to move in the 'Moving Your Body' step and finally you check if you can stay on the wall in the 'Staying on the Wall' step. You win if you stay on the wall with both hands at the TOP. You lose if you fail to stay on the wall at any point, or if none of you have any cards left. —description from the…",
   "designers": [],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 469515,
   "max_players": 4,
@@ -153354,10 +153443,11 @@
   "categories": [
    "Card Game"
   ],
+  "description": "Mimic Trick is a pretty average trick-taking game for 3-4 players. However, a mimic has snuck into the deck and occupies the spaces between the cards! The mimic always mimics the lead suit, so you'll always have more cards available to play than you think! But be careful! The mimic is worth negative points at the end of each hand so try not to capture too much of it. —description from the designer",
   "designers": [
    "Niko Lepka"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 469611,
   "max_players": 4,
@@ -153652,10 +153742,11 @@
    "Card Game",
    "Fantasy"
   ],
+  "description": "\"\"\"Chimera Tricks\"\" is a trick-taking game where players use forbidden synthesis magic to create Chimeras and compete for Grimoires. The game’s key feature is the Chimera system, which lets you synthesize cards. The non-winning players leave their cards in their play area, and combines with the card played from their hand in the next trick to create a powerful \"\"Chimera\"\" with an increased rank and multiple suits. Will you intentionally lose to build up your strength, or win to claim a \"\"Grimoire\"\" for points? The next trick’s reward Grimoire is revealed in advance, so planned defeats that…",
   "designers": [
    "ましう (Mashiu)"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 469675,
   "max_players": 4,
@@ -153666,7 +153757,7 @@
   "name": "キメラトリックス (Chimera Tricks)",
   "numcomments": 7,
   "numweights": 1,
-  "owned": 59,
+  "owned": 61,
   "playing_time": 0,
   "publishers": [
    "ましうgames (Mashiu games)"
@@ -153677,7 +153768,7 @@
   "usersrated": 19,
   "wanting": 9,
   "weight": 2.0,
-  "wishing": 26,
+  "wishing": 27,
   "year": 2026
  },
  "469681": {
@@ -153685,10 +153776,11 @@
   "categories": [
    "Card Game"
   ],
+  "description": "protocole-zero is a strategic trick-taking game focused on area control and resource manipulation. Cards are not collected when won: instead, they create value cards in the center of the table, which players compete to control using tokens. These values can be contested, shifted, or temporarily disabled.",
   "designers": [
    "Nicolas Outin"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 469681,
   "max_players": 4,
@@ -153720,10 +153812,11 @@
   "categories": [
    "Card Game"
   ],
+  "description": "In a playful world of explosive modern art, players try to collect just the right amount of colorful cards without letting their artistic ambition go too far. Each trick represents a risky creative clash, where taking too many cards can turn a promising masterpiece into a disastrous overproduction. Passing can leave a tempting work on display for everyone to see, while repeated “5” cards can cancel each other out and disrupt the entire composition. Pop Art Trick is a trick-taking game with must-follow rules, no trump suit, passing, cancellation, and bust-style scoring. Players compete in…",
   "designers": [
    "Naoki Hashimoto (橋本 直樹)"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 469702,
   "max_players": 4,
@@ -153790,10 +153883,11 @@
    "Card Game",
    "Sports"
   ],
+  "description": "Outsk8 is a competitive trick-taking card game inspired by the game of SKATE, where players try to force each other into mistakes, land clean tricks, and survive multiple rounds of escalating pressure. Each round plays like a battle of momentum and positioning: players duel over suits, timing, and risk-taking while a shared \"cardline\" evolves into a shifting tactical landscape. Survive the round, manage exhaustion, and avoid bailing under pressure - because too many mistakes will cost you your life in the game. The last skater standing wins immediately, or players compete across three rounds…",
   "designers": [
    "Brian Neil Bilog"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 469709,
   "max_players": 4,
@@ -154317,10 +154411,11 @@
   "categories": [
    "Card Game"
   ],
+  "description": "The death of the great Osiris is shrouded in legend. After the passing of this beloved king of Egypt, the struggle for succession between Horus and Set escalated until it reached the moment of final judgement. In the solar palace at Heliopolis the two factions tug ceaselessly back and forth, while the assembled gods stand watching the trial unfold. Ra, the sun god, wishes to court the formidable might of Set without alienating the many followers of Horus, and so takes upon himself the role of mediator, striving to keep the scales in balance. As a servant of the gods, you will work to sway the…",
   "designers": [
    "Ag Yu"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 469936,
   "max_players": 5,
@@ -154331,9 +154426,9 @@
   ],
   "min_players": 1,
   "name": "Gods of Egypt",
-  "numcomments": 4,
+  "numcomments": 6,
   "numweights": 0,
-  "owned": 76,
+  "owned": 78,
   "playing_time": 30,
   "publishers": [
    "Board Game Rookie"
@@ -154344,7 +154439,7 @@
   "usersrated": 15,
   "wanting": 6,
   "weight": 0.0,
-  "wishing": 24,
+  "wishing": 23,
   "year": 2026
  },
  "469962": {
@@ -155082,8 +155177,9 @@
   "categories": [
    "Card Game"
   ],
+  "description": "Kurzweiler presents a crafty trick‑taking card game featuring dachshunds. Inspired by an Eastern European classic known as Fool. And since people in Bavaria would call someone like that a blöder Hund (dumb dog), we transformed the idea into a game packed with dashing dachshunds - in classic Bavarian style, complete with extra cards and exciting new rules. Play tactically in attack and defence, optimise your hand, and get rid of all your cards in the final phase. Whoever is left holding cards at the end loses.",
   "designers": [],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 470300,
   "max_players": 4,
@@ -155233,11 +155329,12 @@
    "Fantasy",
    "Print & Play"
   ],
+  "description": "Courage & Cunning is a quick trick-taking game with a twist. Beat your opponents to the loot with higher courage, or cunning, whichever fits the situation, as you explore the treacherous, labyrinthian Maw. Gameplay is described as \"fencing on rocket skates\" as players have 6 cards and 6 rounds to score the most loot. The Kickstarter Edition includes two expansions: Heroes of Cax, which adds 5 playable heroes with asymmetric abilities, and Into the Maw, which adds a replayable Story Mode. —description from the publisher",
   "designers": [
    "Salvatore Fontana",
    "Johnathan Sorce"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 470374,
   "max_players": 4,
@@ -155683,10 +155780,11 @@
    "Animals",
    "Card Game"
   ],
+  "description": "Players are hunters trying to catch bears coming down from the mountains and put them safely into cages. Unfortunately, foolish tanuki have disguised themselves as bears in hopes of finding food, only to be lured into the cages themselves. Once revealed, the tanuki refuse to leave, creating trouble for the hunters as they try to score points by catching real bears while avoiding penalties from poorly managed cages. The uploaded rules list this as a 3–5 player, 15-minute game for ages 8+. Tanuki wa mō, oshimai desu. Torite (It’s All Over for the Tanuki: A Trick-Taking Game) is a trick-taking…",
   "designers": [
    "ぴよらぷたこ (Piyoraputako)"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 470775,
   "max_players": 5,
@@ -155716,10 +155814,11 @@
   "categories": [
    "Card Game"
   ],
+  "description": "Inside a mysterious cauldron, magical cards swirl together and decide what players must follow. Rather than relying only on the cards in hand, players must watch the shared cauldron carefully, using its contents as a shifting source of suit obligation. Winning requires restraint, timing, and a little magical intuition, since taking too many tricks can be just as dangerous as taking too few. Must Follow wa Kama no Naka (\"Must-Follow Is in the Cauldron\") is a trick-taking game in which the follow-suit obligation is determined not only by the cards in players’ hands, but by cards placed in a…",
   "designers": [
    "イイヅカ (Iizuka)"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 470777,
   "max_players": 4,
@@ -155741,7 +155840,7 @@
   "usersrated": 6,
   "wanting": 2,
   "weight": 0.0,
-  "wishing": 7,
+  "wishing": 8,
   "year": 2026
  },
  "470778": {
@@ -155750,10 +155849,11 @@
    "Card Game",
    "Horror"
   ],
+  "description": "A terrifying monster lurks in its lair, waiting as cards pile up in the center of the table. Each trick risks awakening disaster: once all three colors appear, the accumulated cards surge forward like an unavoidable attack. Players try to survive the encounter, sometimes begging for mercy by relying on hidden cards to escape a catastrophic loss. Rudira is a trick-taking game for three players using a 30-card deck in three suits numbered 1–10. Players must follow suit, and there is no trump suit. After each trick, the winner takes only the card they played, while the other two cards are placed…",
   "designers": [
    "イイヅカ (Iizuka)"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 470778,
   "max_players": 3,
@@ -155775,7 +155875,7 @@
   "usersrated": 1,
   "wanting": 1,
   "weight": 0.0,
-  "wishing": 3,
+  "wishing": 4,
   "year": 2026
  },
  "470783": {
@@ -155784,10 +155884,11 @@
    "Card Game",
    "Horror"
   ],
+  "description": "As villages fall under nightly attacks by monsters, a band of adventurers must protect the innocent while pressing onward toward the Demon Lord. Each battle demands trust, instinct, and perfect coordination, as the heroes cannot freely reveal everything they know. By reading the flow of combat, sharing strength, and sealing monsters with the right swords, the party brings hope back to each village before dawn breaks. Silent Guardians is a cooperative trick-taking game for 3–4 players in which players attempt to win tricks and place sword tokens on them according to the colors most represented…",
   "designers": [
    "Ryusei Nakata"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 470783,
   "max_players": 4,
@@ -155819,10 +155920,11 @@
    "Card Game",
    "Mythology"
   ],
+  "description": "Trying to keep Olympus peaceful is no easy task when Zeus keeps slipping away for secret meetings with the women he loves. Players act as Zeus’s servants, helping him reach the right place at the right time while avoiding the watchful eye of his wife Hera. Successful meetings bring relief, but failed rendezvous or being caught in the act will unleash Hera’s fury, so sometimes the safest plan is to spend time with Hera—or leave Zeus alone for a while. Zeusu no Aishita Onna-tachi (\"The Women Zeus Loved\") is a trick-taking game for 3–4 players with must-follow rules and no trump suit. Each…",
   "designers": [
    "しぶ (Shibu)"
   ],
-  "details_at": "2026-11-10",
+  "details_at": "2026-12-16",
   "first_seen": "2026-11-10",
   "id": 470785,
   "max_players": 4,
@@ -155831,7 +155933,7 @@
   ],
   "min_players": 3,
   "name": "ゼウスの愛した女たち (Zeusu no Aishita Onna-tachi)",
-  "numcomments": 6,
+  "numcomments": 5,
   "numweights": 0,
   "owned": 54,
   "playing_time": 30,
