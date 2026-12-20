@@ -8,11 +8,11 @@ Scope: trick-taking, playable at 2–4 players, weight 1.5–2.0. Plays = logged
 
 | Game | Year | Players | Weight | Plays | Δ | Plays/100 owners | Wishlist | Hot # | Heat |
 |---|---|---|---|---|---|---|---|---|---|
-| [Schadenfreude](https://boardgamegeek.com/boardgame/324711) | 2020 | 3–5 | 1.75 | 980 | +33 | 18.9 | 2871 | 8 | 96.6 |
+| [Schadenfreude](https://boardgamegeek.com/boardgame/324711) | 2020 | 3–5 | 1.75 | 981 | +34 | 19.0 | 2871 | 8 | 96.6 |
 | [Apocalypse](https://boardgamegeek.com/boardgame/470482) | 2026 | 3–6 | 1.83 | 102 | +29 | 18.7 | 345 |  | 81.6 |
 | [Minikin City](https://boardgamegeek.com/boardgame/458770) | 2026 | 2–5 | 1.78 | 135 | -39 | 9.2 | 514 |  | 79.0 |
 | [Moustache](https://boardgamegeek.com/boardgame/448428) | 2025 | 3–6 | 1.62 | 109 | +46 | 7.6 | 349 |  | 73.6 |
-| [The Lord of the Rings: The Fellowship of the Ring – Trick-Taking Game](https://boardgamegeek.com/boardgame/429293) | 2025 | 1–4 | 1.93 | 1043 | +365 | 3.3 | 4396 |  | 73.4 |
+| [The Lord of the Rings: The Fellowship of the Ring – Trick-Taking Game](https://boardgamegeek.com/boardgame/429293) | 2025 | 1–4 | 1.93 | 1056 | +378 | 3.4 | 4396 |  | 73.4 |
 | [Orbita](https://boardgamegeek.com/boardgame/452324) | 2025 | 2–2 | 1.50 | 49 | – | 6.3 | 348 |  | 71.8 |
 | [Last Lemming](https://boardgamegeek.com/boardgame/472329) \* | 2026 | 3–6 | 2.00 | 46 | +13 | 17.0 | 78 |  | 66.0 |
 | [Trick to the Future](https://boardgamegeek.com/boardgame/456965) \* | 2026 | 2–5 | 1.50 | 27 | -17 | 3.2 | 459 |  | 65.2 |
@@ -38,11 +38,11 @@ Scope: trick-taking, playable at 2–4 players, weight 1.5–2.0. Plays = logged
 
 | Game | Plays | Δ plays | Δ owned | Δ wishlist |
 |---|---|---|---|---|
-| [The Lord of the Rings: The Fellowship of the Ring – Trick-Taking Game](https://boardgamegeek.com/boardgame/429293) | 1043 | +365 | +225 | +26 |
+| [The Lord of the Rings: The Fellowship of the Ring – Trick-Taking Game](https://boardgamegeek.com/boardgame/429293) | 1056 | +378 | +225 | +26 |
 | [The Crew: The Quest for Planet Nine](https://boardgamegeek.com/boardgame/284083) | 334 | +72 | +87 | +6 |
 | [Moustache](https://boardgamegeek.com/boardgame/448428) | 109 | +46 | +43 | +13 |
 | [Rebel Princess](https://boardgamegeek.com/boardgame/381249) | 93 | +35 | +36 | +3 |
-| [Schadenfreude](https://boardgamegeek.com/boardgame/324711) | 980 | +33 | +362 | +131 |
+| [Schadenfreude](https://boardgamegeek.com/boardgame/324711) | 981 | +34 | +362 | +131 |
 | [Apocalypse](https://boardgamegeek.com/boardgame/470482) | 102 | +29 | +56 | +17 |
 | [Wizard](https://boardgamegeek.com/boardgame/1465) | 59 | +27 | +42 | +3 |
 | [The Fox in the Forest](https://boardgamegeek.com/boardgame/221965) | 65 | +23 | +29 | +6 |
@@ -194,7 +194,7 @@ Card games with the Push Your Luck mechanic, same player count and weight. Heat 
 | [Shallow Regrets](https://boardgamegeek.com/boardgame/434870) | 2025 | 2–3 | 1.69 | 32 | 320 | 64.1 |
 | [All Aboard!](https://boardgamegeek.com/boardgame/402674) | 2025 | 2–5 | 1.62 | 20 | 125 | 60.9 |
 | [Port Royal: Big Box](https://boardgamegeek.com/boardgame/331265) | 2022 | 1–5 | 1.76 | 52 | 804 | 58.5 |
-| [Port Royal](https://boardgamegeek.com/boardgame/156009) | 2014 | 2–5 | 1.64 | 62 | 2175 | 57.6 |
+| [Port Royal](https://boardgamegeek.com/boardgame/156009) | 2014 | 2–5 | 1.64 | 63 | 2175 | 57.6 |
 | [Please Don't Burn My Village!](https://boardgamegeek.com/boardgame/438119) | 2025 | 2–5 | 1.50 | 8 | 190 | 55.4 |
 | [Celestia Duo](https://boardgamegeek.com/boardgame/434422) | 2025 | 2–2 | 2.00 | 3 | 151 | 49.7 |
 
@@ -204,16 +204,63 @@ Card games with the Set Collection mechanic, same player count and weight. Heat 
 
 | Game | Year | Players | Weight | Plays | Wishlist | Heat |
 |---|---|---|---|---|---|---|
-| [Castle Combo](https://boardgamegeek.com/boardgame/416851) | 2024 | 2–5 | 1.74 | 1035 | 4715 | 84.6 |
-| [Knarr](https://boardgamegeek.com/boardgame/379629) | 2023 | 2–4 | 1.91 | 210 | 3228 | 77.9 |
+| [Castle Combo](https://boardgamegeek.com/boardgame/416851) | 2024 | 2–5 | 1.74 | 1037 | 4715 | 84.6 |
+| [Knarr](https://boardgamegeek.com/boardgame/379629) | 2023 | 2–4 | 1.91 | 212 | 3228 | 77.9 |
 | [Hilt](https://boardgamegeek.com/boardgame/484019) | 2026 | 3–6 | 2.00 | 102 | 1404 | 77.9 |
-| [Faraway](https://boardgamegeek.com/boardgame/385761) | 2023 | 2–6 | 1.95 | 858 | 4785 | 76.7 |
+| [Faraway](https://boardgamegeek.com/boardgame/385761) | 2023 | 2–6 | 1.95 | 859 | 4785 | 76.7 |
 | [Carnuta](https://boardgamegeek.com/boardgame/457386) | 2026 | 2–4 | 1.66 | 77 | 629 | 74.6 |
 | [Point City](https://boardgamegeek.com/boardgame/368017) | 2023 | 1–4 | 1.71 | 238 | 1262 | 68.7 |
 | [스플렌더: Pokémon (Splendor: Pokémon)](https://boardgamegeek.com/boardgame/406291) | 2023 | 2–4 | 1.85 | 49 | 886 | 65.7 |
 | [Splendor](https://boardgamegeek.com/boardgame/148228) | 2014 | 2–4 | 1.77 | 528 | 11538 | 65.0 |
 | [Century: Golem Edition](https://boardgamegeek.com/boardgame/232832) | 2017 | 2–5 | 1.72 | 69 | 4219 | 64.4 |
 | [Fantasy Realms](https://boardgamegeek.com/boardgame/223040) | 2017 | 2–6 | 1.82 | 185 | 3504 | 64.1 |
+
+## Also watched: Betting and Bluffing
+
+Card games with the Betting and Bluffing mechanic, same player count and weight. Heat is relative to this group.
+
+| Game | Year | Players | Weight | Plays | Wishlist | Heat |
+|---|---|---|---|---|---|---|
+| [Space Aztecs](https://boardgamegeek.com/boardgame/352725) | 2022 | 2–6 | 2.00 | 1 | 64 | 86.0 |
+| [TROLLympics](https://boardgamegeek.com/boardgame/429516) | 2025 | 3–6 | n/a | 0 | 18 | 20.0 |
+| [Paragon: Monsters & Mayhem](https://boardgamegeek.com/boardgame/425018) | 2025 | 2–4 | n/a | 0 | 4 | 12.0 |
+| [Palette Poker](https://boardgamegeek.com/boardgame/484416) | 2026 | 2–4 | n/a | 0 | 3 | 8.0 |
+| [Chrono Core Trading Card Game](https://boardgamegeek.com/boardgame/432940) | 2025 | 2–4 | n/a | 0 | 3 | 4.0 |
+| [Consul of Rome](https://boardgamegeek.com/boardgame/476401) | 2026 | 1–4 | n/a | 0 | 2 | 0.0 |
+
+## Also watched: Closed Drafting
+
+Card games with the Closed Drafting mechanic, same player count and weight. Heat is relative to this group.
+
+| Game | Year | Players | Weight | Plays | Wishlist | Heat |
+|---|---|---|---|---|---|---|
+| [Bear Necessities](https://boardgamegeek.com/boardgame/465600) | 2026 | 2–4 | 1.89 | 67 | 256 | 84.1 |
+| [Casinopolis](https://boardgamegeek.com/boardgame/408828) | 2025 | 1–4 | 1.73 | 50 | 197 | 68.8 |
+| [Strange World Above the Clouds](https://boardgamegeek.com/boardgame/425560) | 2024 | 1–4 | 1.93 | 27 | 520 | 63.3 |
+| [Sprawlopolis](https://boardgamegeek.com/boardgame/251658) | 2018 | 1–4 | 1.79 | 86 | 3429 | 60.8 |
+| [Dionysia](https://boardgamegeek.com/boardgame/434860) | 2025 | 2–2 | 1.78 | 23 | 119 | 57.3 |
+| [Neuroscape TCG](https://boardgamegeek.com/boardgame/411373) | 2025 | 2–4 | 2.00 | 5 | 29 | 55.1 |
+| [Magic Wands](https://boardgamegeek.com/boardgame/468586) | 2026 | 2–5 | 2.00 | 3 | 39 | 48.2 |
+| [Naturopolis](https://boardgamegeek.com/boardgame/352606) | 2023 | 1–4 | 1.71 | 15 | 479 | 46.8 |
+| [Atheneum: Mystic Library](https://boardgamegeek.com/boardgame/307844) | 2020 | 2–5 | 1.80 | 4 | 808 | 45.3 |
+| [Earth Express](https://boardgamegeek.com/boardgame/467570) | 2027 | 1–8 | 2.00 | 1 | 233 | 44.2 |
+
+## Also watched: Melding and Splaying
+
+Card games with the Melding and Splaying mechanic, same player count and weight. Heat is relative to this group.
+
+| Game | Year | Players | Weight | Plays | Wishlist | Heat |
+|---|---|---|---|---|---|---|
+| [Stem & Branch](https://boardgamegeek.com/boardgame/418388) | 2026 | 1–4 | 1.83 | 3 | 181 | 65.1 |
+| [Schotten Totten](https://boardgamegeek.com/boardgame/372) | 1999 | 2–2 | 1.67 | 138 | 2744 | 57.6 |
+| [Battle Line: Medieval](https://boardgamegeek.com/boardgame/297985) | 2017 | 2–2 | 1.80 | 24 | 732 | 57.0 |
+| [Muster: Raise the Banners](https://boardgamegeek.com/boardgame/410580) | 2025 | 2–2 | 1.33 | 3 | 77 | 55.9 |
+| [Battle Line](https://boardgamegeek.com/boardgame/760) | 2000 | 2–2 | 1.89 | 22 | 3013 | 40.6 |
+| [Córdoba](https://boardgamegeek.com/boardgame/424515) | 2024 | 2–2 | 1.50 | 1 | 21 | 34.0 |
+| [Böse Kuh](https://boardgamegeek.com/boardgame/312206) | 2020 | 2–5 | 2.00 | 1 | 8 | 33.2 |
+| [...and then, we held hands.](https://boardgamegeek.com/boardgame/153999) | 2015 | 2–2 | 1.76 | 1 | 745 | 22.7 |
+| [One Deck Dungeon: Relics of the Forge](https://boardgamegeek.com/boardgame/425724) | 2026 | 1–2 | n/a | 0 | 167 | 20.0 |
+| [Bowie](https://boardgamegeek.com/boardgame/257028) | 2018 | 3–4 | 2.00 | 0 | 73 | 18.2 |
 
 ---
 207 confirmed and 983 weight-unconfirmed games in scope; 150 tracked in this snapshot. Data from BoardGameGeek.
