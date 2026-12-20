@@ -7,7 +7,8 @@ played, what is gaining, what is anticipated, and which mechanics are showing up
 alongside trick-taking in new releases.
 
 Trick-taking is the primary family. A smaller watch is kept on card games from
-three neighbouring families (ladder climbing, push your luck, set collection),
+six other families (ladder climbing, push your luck, set collection, betting
+and bluffing, closed drafting, melding and splaying),
 same player count and weight, so the weekly design analysis has more than one
 kind of game to draw on. The list is `families` in `bggwatch/config.py`.
 
@@ -32,7 +33,7 @@ python -m unittest discover -s tests
 | Logged plays in the last 7 days | `xmlapi2/plays`, page 1 only | 1 per watched game (150 trick-taking, 40 for each other family) | daily |
 | Every game tagged with each other family's mechanic | `api/geekitem/linkeditems` | 50 games per page, at most 40 pages per family per day | weekly, resumed over several days if long |
 
-A normal day is about 285 requests once all four families are being watched;
+A normal day is about 411 requests once all seven families are being watched;
 the weekly trick-taking listing adds about 67. The other families' listings
 and the one-off details for their candidates are fetched last, with whatever
 is left of the day's budget, so they can never cost the daily snapshot its
@@ -60,7 +61,7 @@ copy of each week in [`analyses/`](analyses), following
 [`ANALYSIS_TASK.md`](ANALYSIS_TASK.md). It runs on a Claude subscription, makes
 no BGG requests and calls no paid API.
 
-1. **Extract and remix.** The 24 hottest games, an equal share from each
+1. **Extract and remix.** The 28 hottest games, an equal share from each
    family that has games in the snapshot and ranked by heat within the family,
    plus anything on BGG's hot list, go in with their stats, tags and
    descriptions. A quarter of each share is held for games that were not
@@ -96,7 +97,7 @@ sorting a hundred ideas; they are not a sales forecast.
 
 All of this lives in `bggwatch/client.py` and is covered by tests.
 
-- **Hard request budget** per run (450). When it is spent the run saves what it
+- **Hard request budget** per run (600). When it is spent the run saves what it
   has and stops; the remainder is picked up next time.
 - **One request at a time**, 2.5–3.5 seconds apart.
 - **Backoff** on 202, 429 and 5xx (5s, 10s, 20s, 40s, or `Retry-After` if

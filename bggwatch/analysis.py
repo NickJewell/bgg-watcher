@@ -131,6 +131,9 @@ FAMILY_NOTES = {
     "Ladder Climbing": "climbing and shedding: beat the previous play with a higher card or combination, or pass, usually to empty your hand",
     "Push Your Luck": "keep drawing, flipping or playing for more, at the risk of losing what the turn has earned",
     "Set Collection": "the cards are worth what they add up to as sets, runs or groups",
+    "Betting and Bluffing": "players stake something on hidden information and may misrepresent what they hold",
+    "Closed Drafting": "pick-and-pass: keep one card from a hand in secret and pass the rest on",
+    "Melding and Splaying": "rummy-style: lay cards from hand to the table in valid groups, and build on what has been laid",
 }
 
 

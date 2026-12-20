@@ -13,7 +13,8 @@ class Config:
     # BGG mechanic names, spelled as BGG spells them. The first is the primary
     # family: it owns WATCHLIST.md and the main watchlist. The others are
     # crawled with whatever request budget is left each day.
-    families: tuple = ("Trick-taking", "Ladder Climbing", "Push Your Luck", "Set Collection")
+    families: tuple = ("Trick-taking", "Ladder Climbing", "Push Your Luck", "Set Collection",
+                       "Betting and Bluffing", "Closed Drafting", "Melding and Splaying")
     mechanic_id: int = 2009  # BGG id of the primary family; the others' ids are learned from BGG's own data
     card_category: str = "Card Game"  # games from the other families must carry this BGG category
     min_players: int = 2  # a game is in scope if its player range overlaps
@@ -31,7 +32,7 @@ class Config:
     pool_pages_per_run: int = 40  # listing pages read per other family per run (a big listing resumes next day)
 
     # --- politeness ---------------------------------------------------------
-    request_budget: int = 450  # hard cap on network requests per run
+    request_budget: int = 600  # hard cap on network requests per run
     min_delay: float = 2.5  # seconds between requests
     jitter: float = 1.0  # plus up to this many random seconds
     max_retries: int = 4  # per request, on 202/429/5xx
@@ -40,7 +41,7 @@ class Config:
     timeout: float = 30.0
 
     # --- design analysis ----------------------------------------------------
-    analysis_sources: int = 24  # games fed to the analysis, split evenly across families with data (hot-list games are added)
+    analysis_sources: int = 28  # games fed to the analysis, split evenly across families with data (hot-list games are added)
     analysis_fresh_share: float = 0.25  # share of each family's slots held for games not in last week's sources
     analysis_variants: int = 100
     analysis_keep: int = 10
