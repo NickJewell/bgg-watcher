@@ -1,15 +1,30 @@
 {
  "mechanic_ids": {
+  "Betting and Bluffing": 2014,
+  "Closed Drafting": 2984,
   "Ladder Climbing": 2980,
+  "Melding and Splaying": 2981,
   "Push Your Luck": 2661,
   "Set Collection": 2004,
   "Trick-taking": 2009
  },
  "pool_refreshed": "2026-12-17",
  "pools": {
+  "Betting and Bluffing": {
+   "next_page": 41,
+   "size": 3498
+  },
+  "Closed Drafting": {
+   "refreshed": "2026-12-20",
+   "size": 840
+  },
   "Ladder Climbing": {
    "refreshed": "2026-12-14",
    "size": 485
+  },
+  "Melding and Splaying": {
+   "refreshed": "2026-12-20",
+   "size": 288
   },
   "Push Your Luck": {
    "refreshed": "2026-12-16",
