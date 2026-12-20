@@ -221,12 +221,16 @@ Card games with the Betting and Bluffing mechanic, same player count and weight.
 
 | Game | Year | Players | Weight | Plays | Wishlist | Heat |
 |---|---|---|---|---|---|---|
-| [Space Aztecs](https://boardgamegeek.com/boardgame/352725) | 2022 | 2–6 | 2.00 | 1 | 64 | 86.0 |
-| [TROLLympics](https://boardgamegeek.com/boardgame/429516) | 2025 | 3–6 | n/a | 0 | 18 | 20.0 |
-| [Paragon: Monsters & Mayhem](https://boardgamegeek.com/boardgame/425018) | 2025 | 2–4 | n/a | 0 | 4 | 12.0 |
-| [Palette Poker](https://boardgamegeek.com/boardgame/484416) | 2026 | 2–4 | n/a | 0 | 3 | 8.0 |
-| [Chrono Core Trading Card Game](https://boardgamegeek.com/boardgame/432940) | 2025 | 2–4 | n/a | 0 | 3 | 4.0 |
-| [Consul of Rome](https://boardgamegeek.com/boardgame/476401) | 2026 | 1–4 | n/a | 0 | 2 | 0.0 |
+| [Mindbug: Battlefruit Galaxy](https://boardgamegeek.com/boardgame/419645) | 2025 | 2–2 | 1.83 | 16 | 142 | 72.4 |
+| [Póker a Voces](https://boardgamegeek.com/boardgame/445039) | 2025 | 3–6 | 1.00 | 4 | 81 | 70.0 |
+| [The Last Wizard](https://boardgamegeek.com/boardgame/453430) | 2025 | 3–6 | 1.50 | 3 | 42 | 63.6 |
+| [Heroes for Sale](https://boardgamegeek.com/boardgame/396091) | 2023 | 2–2 | 1.91 | 4 | 142 | 63.1 |
+| [Hidden Leaders](https://boardgamegeek.com/boardgame/320718) | 2022 | 2–6 | 1.84 | 14 | 963 | 62.1 |
+| [Oriflamme](https://boardgamegeek.com/boardgame/287084) | 2019 | 3–5 | 1.69 | 14 | 1284 | 58.0 |
+| [Tribunal 1920](https://boardgamegeek.com/boardgame/313439) | 2022 | 2–2 | 1.50 | 2 | 115 | 50.0 |
+| [Spies & Lies: A Stratego Story](https://boardgamegeek.com/boardgame/283871) | 2019 | 2–2 | 1.75 | 2 | 263 | 46.8 |
+| [Colleagues](https://boardgamegeek.com/boardgame/455864) | 2026 | 2–5 | 1.00 | 1 | 46 | 45.1 |
+| [Time Bomb Evolution](https://boardgamegeek.com/boardgame/231748) | 2016 | 4–6 | 1.65 | 4 | 265 | 43.3 |
 
 ## Also watched: Closed Drafting
 
