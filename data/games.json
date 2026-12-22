@@ -1795,7 +1795,7 @@
   "year": 2004
  },
  "11": {
-  "average": 7.087,
+  "average": 7.088,
   "categories": [
    "Card Game",
    "Farming",
@@ -1805,7 +1805,7 @@
   "designers": [
    "Uwe Rosenberg"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 11,
   "max_players": 7,
@@ -1819,9 +1819,9 @@
   ],
   "min_players": 3,
   "name": "Bohnanza",
-  "numcomments": 10704,
+  "numcomments": 10708,
   "numweights": 3134,
-  "owned": 86579,
+  "owned": 86585,
   "playing_time": 45,
   "publishers": [
    "AMIGO",
@@ -1831,10 +1831,10 @@
   "rank": 547,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 52587,
+  "usersrated": 52590,
   "wanting": 461,
   "weight": 1.667,
-  "wishing": 4575,
+  "wishing": 4577,
   "year": 1997
  },
  "11015": {
@@ -1981,7 +1981,7 @@
   "designers": [
    "Stefan Dorra"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 1107,
   "max_players": 5,
@@ -1995,7 +1995,7 @@
   "name": "Nyet!",
   "numcomments": 680,
   "numweights": 106,
-  "owned": 5101,
+  "owned": 5099,
   "playing_time": 60,
   "publishers": [
    "Goldsieber Spiele",
@@ -2008,7 +2008,7 @@
   "usersrated": 3053,
   "wanting": 169,
   "weight": 1.906,
-  "wishing": 713,
+  "wishing": 714,
   "year": 1997
  },
  "110922": {
@@ -2194,7 +2194,7 @@
   "year": 2013
  },
  "1116": {
-  "average": 6.906,
+  "average": 6.907,
   "categories": [
    "Card Game"
   ],
@@ -2202,7 +2202,7 @@
   "designers": [
    "Geoffrey Mott-Smith"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 1116,
   "max_players": 7,
@@ -2221,7 +2221,7 @@
    "Are You Game?",
    "Cadaco"
   ],
-  "rank": 2845,
+  "rank": 2844,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 1753,
@@ -3284,7 +3284,7 @@
   "designers": [
    "Brett J. Gilbert"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 118418,
   "max_players": 4,
@@ -3304,7 +3304,7 @@
    "asmodee",
    "SUNNY BIRD"
   ],
-  "rank": 3201,
+  "rank": 3202,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 1730,
@@ -3904,7 +3904,7 @@
   "year": 2012
  },
  "122298": {
-  "average": 6.967,
+  "average": 6.968,
   "categories": [
    "Card Game",
    "Educational"
@@ -3913,7 +3913,7 @@
   "designers": [
    "Brent Povis"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 122298,
   "max_players": 2,
@@ -3926,7 +3926,7 @@
   "name": "Morels",
   "numcomments": 2382,
   "numweights": 396,
-  "owned": 19867,
+  "owned": 19868,
   "playing_time": 30,
   "publishers": [
    "Two Lanterns Games",
@@ -3936,10 +3936,10 @@
   "rank": 1040,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 10394,
+  "usersrated": 10393,
   "wanting": 358,
   "weight": 1.735,
-  "wishing": 2676,
+  "wishing": 2677,
   "year": 2012
  },
  "1223": {
@@ -4748,7 +4748,7 @@
   "designers": [
    "Reiner Knizia"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 12589,
   "max_players": 5,
@@ -4762,20 +4762,20 @@
   "name": "Ratzia",
   "numcomments": 742,
   "numweights": 246,
-  "owned": 2938,
+  "owned": 2939,
   "playing_time": 45,
   "publishers": [
    "AMIGO",
    "25th Century Games",
    "Dragonfly Publishing"
   ],
-  "rank": 2470,
+  "rank": 2471,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 2210,
   "wanting": 117,
   "weight": 1.968,
-  "wishing": 408,
+  "wishing": 407,
   "year": 2004
  },
  "126": {
@@ -4797,7 +4797,7 @@
    "George S. Parker",
    "Grace Parker"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 1260,
   "max_players": 6,
@@ -4810,16 +4810,16 @@
   ],
   "min_players": 2,
   "name": "Rook",
-  "numcomments": 1168,
+  "numcomments": 1169,
   "numweights": 194,
-  "owned": 10854,
+  "owned": 10851,
   "playing_time": 45,
   "publishers": [
    "Editrice Giochi",
    "Hasbro",
    "Miro Company"
   ],
-  "rank": 3191,
+  "rank": 3193,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 3213,
@@ -6027,7 +6027,7 @@
   "designers": [
    "Ryan Laukat"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 131366,
   "max_players": 5,
@@ -6049,7 +6049,7 @@
    "999 Games",
    "Bard Centrum Gier"
   ],
-  "rank": 1904,
+  "rank": 1905,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 9048,
@@ -7230,7 +7230,7 @@
   "designers": [
    "Paolo Mori"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 137297,
   "max_players": 6,
@@ -7251,13 +7251,13 @@
    "Lautapelit.fi",
    "Vennerød Forlag AS"
   ],
-  "rank": 1473,
+  "rank": 1475,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 8635,
+  "usersrated": 8636,
   "wanting": 139,
   "weight": 1.645,
-  "wishing": 927,
+  "wishing": 926,
   "year": 2013
  },
  "137397": {
@@ -7547,7 +7547,7 @@
   "designers": [
    "Satoshi Nakamura"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 13823,
   "max_players": 5,
@@ -7568,10 +7568,10 @@
    "Z-Man Games",
    "Edge Entertainment"
   ],
-  "rank": 1535,
+  "rank": 1533,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 9074,
+  "usersrated": 9073,
   "wanting": 208,
   "weight": 1.767,
   "wishing": 1436,
@@ -7674,7 +7674,7 @@
    "Thomas Jansen",
    "Patrick Zuidhof"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 139326,
   "max_players": 4,
@@ -7686,14 +7686,14 @@
   "name": "UGO!",
   "numcomments": 174,
   "numweights": 44,
-  "owned": 1162,
+  "owned": 1161,
   "playing_time": 40,
   "publishers": [
    "IELLO",
    "KOSMOS",
    "PLAYthisONE"
   ],
-  "rank": 5469,
+  "rank": 5470,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 800,
@@ -8003,7 +8003,7 @@
   "designers": [
    "David Sirlin"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 140163,
   "max_players": 6,
@@ -8020,7 +8020,7 @@
   "publishers": [
    "Sirlin Games"
   ],
-  "rank": 12209,
+  "rank": 12211,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 301,
@@ -8751,7 +8751,7 @@
    "Jeff Morrow",
    "Sam Waller"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 142402,
   "max_players": 4,
@@ -8764,7 +8764,7 @@
   "name": "The Red Dragon Inn 4",
   "numcomments": 177,
   "numweights": 16,
-  "owned": 4158,
+  "owned": 4160,
   "playing_time": 60,
   "publishers": [
    "Hobby World",
@@ -9117,7 +9117,7 @@
   "year": 2013
  },
  "143986": {
-  "average": 6.561,
+  "average": 6.562,
   "categories": [
    "Card Game",
    "Dice",
@@ -9127,7 +9127,7 @@
   "designers": [
    "Filip Miłuński"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 143986,
   "max_players": 4,
@@ -9144,7 +9144,7 @@
   "name": "CV",
   "numcomments": 1317,
   "numweights": 280,
-  "owned": 8550,
+  "owned": 8549,
   "playing_time": 60,
   "publishers": [
    "Gigamic",
@@ -9154,7 +9154,7 @@
   "rank": 2040,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 6741,
+  "usersrated": 6740,
   "wanting": 159,
   "weight": 1.839,
   "wishing": 1192,
@@ -9826,7 +9826,7 @@
   "designers": [
    "Ken Fisher"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 1465,
   "max_players": 6,
@@ -9838,9 +9838,9 @@
   ],
   "min_players": 3,
   "name": "Wizard",
-  "numcomments": 2687,
+  "numcomments": 2688,
   "numweights": 655,
-  "owned": 26856,
+  "owned": 26855,
   "playing_time": 45,
   "publishers": [
    "K. Fisher Enterprises Ltd.",
@@ -9850,7 +9850,7 @@
   "rank": 861,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 14153,
+  "usersrated": 14154,
   "wanting": 59,
   "weight": 1.696,
   "wishing": 803,
@@ -10001,7 +10001,7 @@
    "Robert Dougherty",
    "Darwin Kastle"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 147020,
   "max_players": 2,
@@ -10020,9 +10020,9 @@
   ],
   "min_players": 2,
   "name": "Star Realms",
-  "numcomments": 7650,
+  "numcomments": 7651,
   "numweights": 1534,
-  "owned": 72601,
+  "owned": 72609,
   "playing_time": 20,
   "publishers": [
    "Wise Wizard Games",
@@ -10035,7 +10035,7 @@
   "usersrated": 48714,
   "wanting": 327,
   "weight": 1.911,
-  "wishing": 5269,
+  "wishing": 5271,
   "year": 2014
  },
  "147021": {
@@ -10368,7 +10368,7 @@
   "designers": [
    "Marc André"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 148228,
   "max_players": 4,
@@ -10380,9 +10380,9 @@
   ],
   "min_players": 2,
   "name": "Splendor",
-  "numcomments": 13004,
+  "numcomments": 13005,
   "numweights": 3004,
-  "owned": 143412,
+  "owned": 143431,
   "playing_time": 30,
   "publishers": [
    "Space Cowboys",
@@ -10392,10 +10392,10 @@
   "rank": 245,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 92665,
+  "usersrated": 92680,
   "wanting": 790,
   "weight": 1.773,
-  "wishing": 11539,
+  "wishing": 11543,
   "year": 2014
  },
  "148290": {
@@ -10779,7 +10779,7 @@
    "Brent Beck",
    "Jeffrey Beck"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 150145,
   "max_players": 8,
@@ -10791,9 +10791,9 @@
   ],
   "min_players": 2,
   "name": "Skull King",
-  "numcomments": 2535,
+  "numcomments": 2536,
   "numweights": 368,
-  "owned": 36294,
+  "owned": 36302,
   "playing_time": 30,
   "publishers": [
    "Grandpa Beck's Games",
@@ -10803,7 +10803,7 @@
   "rank": 286,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 16914,
+  "usersrated": 16920,
   "wanting": 212,
   "weight": 1.734,
   "wishing": 2746,
@@ -11024,7 +11024,7 @@
   "designers": [
    "Donald X. Vaccarino"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 151247,
   "max_players": 5,
@@ -11041,7 +11041,7 @@
   "name": "Greed",
   "numcomments": 614,
   "numweights": 113,
-  "owned": 3706,
+  "owned": 3707,
   "playing_time": 30,
   "publishers": [
    "Queen Games",
@@ -11301,7 +11301,7 @@
   "year": 2000
  },
  "152162": {
-  "average": 6.846,
+  "average": 6.845,
   "categories": [
    "Card Game"
   ],
@@ -11309,7 +11309,7 @@
   "designers": [
    "Mike Fitzgerald"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 152162,
   "max_players": 6,
@@ -11327,10 +11327,10 @@
    "Stronghold Games",
    "Broadway Toys LTD"
   ],
-  "rank": 1493,
+  "rank": 1494,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 5860,
+  "usersrated": 5861,
   "wanting": 141,
   "weight": 1.561,
   "wishing": 872,
@@ -11994,7 +11994,7 @@
    "David Chircop",
    "Yannick Massa"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 153999,
   "max_players": 2,
@@ -12010,13 +12010,13 @@
   "name": "...and then, we held hands.",
   "numcomments": 636,
   "numweights": 63,
-  "owned": 3820,
+  "owned": 3822,
   "playing_time": 45,
   "publishers": [
    "LudiCreations",
    "(Web published)"
   ],
-  "rank": 6225,
+  "rank": 6227,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 2036,
@@ -12147,7 +12147,7 @@
   "designers": [
    "Nicolas Poncin"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 154386,
   "max_players": 5,
@@ -12851,7 +12851,7 @@
   "designers": [
    "Alexander Pfister"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 156009,
   "max_players": 5,
@@ -12869,9 +12869,9 @@
   ],
   "min_players": 2,
   "name": "Port Royal",
-  "numcomments": 3041,
+  "numcomments": 3039,
   "numweights": 635,
-  "owned": 29144,
+  "owned": 29148,
   "playing_time": 50,
   "publishers": [
    "Pegasus Spiele",
@@ -12881,10 +12881,10 @@
   "rank": 645,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 19493,
+  "usersrated": 19492,
   "wanting": 269,
   "weight": 1.636,
-  "wishing": 2175,
+  "wishing": 2177,
   "year": 2014
  },
  "156073": {
@@ -12925,7 +12925,7 @@
   "year": 2014
  },
  "156336": {
-  "average": 7.031,
+  "average": 7.032,
   "categories": [
    "Card Game",
    "Exploration",
@@ -12935,7 +12935,7 @@
   "designers": [
    "Shadi Torbey"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 156336,
   "max_players": 2,
@@ -12949,19 +12949,19 @@
   ],
   "min_players": 1,
   "name": "Onirim (Second Edition)",
-  "numcomments": 2273,
+  "numcomments": 2274,
   "numweights": 308,
-  "owned": 16296,
+  "owned": 16299,
   "playing_time": 15,
   "publishers": [
    "inPatience",
    "Z-Man Games",
    "Devir"
   ],
-  "rank": 883,
+  "rank": 882,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 11365,
+  "usersrated": 11367,
   "wanting": 227,
   "weight": 1.614,
   "wishing": 2576,
@@ -13452,7 +13452,7 @@
    "Sérgio Halaban",
    "André Zatz"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 157969,
   "max_players": 5,
@@ -13469,7 +13469,7 @@
   "name": "Sheriff of Nottingham",
   "numcomments": 5748,
   "numweights": 857,
-  "owned": 57931,
+  "owned": 57934,
   "playing_time": 60,
   "publishers": [
    "Arcane Wonders",
@@ -13482,7 +13482,7 @@
   "usersrated": 38349,
   "wanting": 505,
   "weight": 1.658,
-  "wishing": 6634,
+  "wishing": 6636,
   "year": 2014
  },
  "158247": {
@@ -13809,7 +13809,7 @@
    "Jun Sasaki",
    "新澤 大樹 (Taiki Shinzawa)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 159581,
   "max_players": 6,
@@ -13821,7 +13821,7 @@
   "name": "Maskmen",
   "numcomments": 563,
   "numweights": 68,
-  "owned": 5498,
+  "owned": 5499,
   "playing_time": 20,
   "publishers": [
    "Oink Games",
@@ -13834,7 +13834,7 @@
   "usersrated": 2692,
   "wanting": 104,
   "weight": 1.779,
-  "wishing": 687,
+  "wishing": 688,
   "year": 2014
  },
  "159683": {
@@ -14218,7 +14218,7 @@
   "year": 2005
  },
  "161417": {
-  "average": 6.857,
+  "average": 6.858,
   "categories": [
    "Card Game",
    "Number"
@@ -14228,7 +14228,7 @@
    "Carl Chudyk",
    "Chris Cieslik"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 161417,
   "max_players": 4,
@@ -14242,22 +14242,22 @@
   ],
   "min_players": 2,
   "name": "Red7",
-  "numcomments": 2932,
+  "numcomments": 2933,
   "numweights": 519,
-  "owned": 26680,
+  "owned": 26686,
   "playing_time": 30,
   "publishers": [
    "Asmadi Games",
    "999 Games",
    "Albi"
   ],
-  "rank": 983,
+  "rank": 984,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 17663,
+  "usersrated": 17665,
   "wanting": 176,
   "weight": 1.703,
-  "wishing": 1631,
+  "wishing": 1632,
   "year": 2014
  },
  "161543": {
@@ -14834,7 +14834,7 @@
   "designers": [
    "Jonathan Hager"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 163685,
   "max_players": 5,
@@ -14851,7 +14851,7 @@
   "publishers": [
    "Grey Fox Games"
   ],
-  "rank": 28922,
+  "rank": 28924,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 228,
@@ -16387,7 +16387,7 @@
   "year": 2015
  },
  "168679": {
-  "average": 6.281,
+  "average": 6.282,
   "categories": [
    "Card Game",
    "City Building"
@@ -16396,7 +16396,7 @@
   "designers": [
    "Chih-Fan Chen"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 168679,
   "max_players": 4,
@@ -16419,7 +16419,7 @@
   "rank": 3382,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 4197,
+  "usersrated": 4196,
   "wanting": 82,
   "weight": 1.741,
   "wishing": 624,
@@ -17107,7 +17107,7 @@
    "Fabien Riffaud",
    "Juan Rodriguez"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 171668,
   "max_players": 5,
@@ -17123,7 +17123,7 @@
   "name": "The Grizzled",
   "numcomments": 2972,
   "numweights": 388,
-  "owned": 25581,
+  "owned": 25584,
   "playing_time": 30,
   "publishers": [
    "Sweet Games",
@@ -17133,7 +17133,7 @@
   "rank": 686,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 15800,
+  "usersrated": 15799,
   "wanting": 290,
   "weight": 1.974,
   "wishing": 2932,
@@ -17400,7 +17400,7 @@
   "year": 2004
  },
  "172309": {
-  "average": 6.695,
+  "average": 6.698,
   "categories": [
    "Card Game"
   ],
@@ -17408,7 +17408,7 @@
   "designers": [
    "Ralf zur Linde"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 172309,
   "max_players": 5,
@@ -17425,10 +17425,10 @@
    "Grok Games",
    "Ravensburger AG"
   ],
-  "rank": 6486,
+  "rank": 6471,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 477,
+  "usersrated": 478,
   "wanting": 84,
   "weight": 1.905,
   "wishing": 327,
@@ -17766,7 +17766,7 @@
   "year": 2015
  },
  "173460": {
-  "average": 6.367,
+  "average": 6.369,
   "categories": [
    "Card Game",
    "Fantasy",
@@ -17776,7 +17776,7 @@
   "designers": [
    "Michael D. Kelley"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 173460,
   "max_players": 6,
@@ -17797,7 +17797,7 @@
   "rank": 8390,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 449,
+  "usersrated": 448,
   "wanting": 18,
   "weight": 1.8,
   "wishing": 118,
@@ -18441,7 +18441,7 @@
   "designers": [
    "Saashi"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 174975,
   "max_players": 4,
@@ -18457,7 +18457,7 @@
   "publishers": [
    "Saashi & Saashi"
   ],
-  "rank": 10771,
+  "rank": 10777,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 289,
@@ -18759,7 +18759,7 @@
   "designers": [
    "Kristian Čurla"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 176229,
   "max_players": 2,
@@ -18771,20 +18771,20 @@
   "name": "Tides of Time",
   "numcomments": 1525,
   "numweights": 239,
-  "owned": 11964,
+  "owned": 11965,
   "playing_time": 20,
   "publishers": [
    "Portal Games",
    "British Games Ltd (BGL)",
    "Edge Entertainment"
   ],
-  "rank": 1908,
+  "rank": 1909,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 7756,
-  "wanting": 83,
+  "wanting": 82,
   "weight": 1.548,
-  "wishing": 862,
+  "wishing": 861,
   "year": 2015
  },
  "176262": {
@@ -20778,7 +20778,7 @@
   "year": 2016
  },
  "181761": {
-  "average": 6.534,
+  "average": 6.535,
   "categories": [
    "Card Game"
   ],
@@ -20786,7 +20786,7 @@
   "designers": [
    "Matthias Cramer"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 181761,
   "max_players": 5,
@@ -20801,17 +20801,17 @@
   "name": "Plums",
   "numcomments": 378,
   "numweights": 43,
-  "owned": 2221,
+  "owned": 2220,
   "playing_time": 40,
   "publishers": [
    "Pegasus Spiele",
    "Crash Games",
    "Lucrum Games"
   ],
-  "rank": 3954,
+  "rank": 3952,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 1530,
+  "usersrated": 1529,
   "wanting": 61,
   "weight": 1.814,
   "wishing": 297,
@@ -20827,7 +20827,7 @@
   "designers": [
    "Daniel Solis"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 181810,
   "max_players": 5,
@@ -20838,22 +20838,22 @@
   ],
   "min_players": 2,
   "name": "Kodama: The Tree Spirits",
-  "numcomments": 1284,
+  "numcomments": 1285,
   "numweights": 146,
-  "owned": 12929,
+  "owned": 12932,
   "playing_time": 30,
   "publishers": [
    "Action Phase Games",
    "Capsicum Games",
    "Devir"
   ],
-  "rank": 1927,
+  "rank": 1928,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 6278,
   "wanting": 98,
   "weight": 1.637,
-  "wishing": 1025,
+  "wishing": 1023,
   "year": 2016
  },
  "181889": {
@@ -20969,7 +20969,7 @@
   "designers": [
    "Richard Garfield"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 182189,
   "max_players": 6,
@@ -20990,7 +20990,7 @@
    "Arclight Games",
    "Devir"
   ],
-  "rank": 2229,
+  "rank": 2230,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 3387,
@@ -22624,7 +22624,7 @@
   "year": 2005
  },
  "189052": {
-  "average": 6.632,
+  "average": 6.631,
   "categories": [
    "Card Game",
    "Fantasy",
@@ -22634,7 +22634,7 @@
   "designers": [
    "Théo Rivière"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 189052,
   "max_players": 4,
@@ -22649,14 +22649,14 @@
   "name": "Sea of Clouds",
   "numcomments": 534,
   "numweights": 68,
-  "owned": 4941,
+  "owned": 4940,
   "playing_time": 45,
   "publishers": [
    "IELLO",
    "2 Pionki",
    "GaGa Games"
   ],
-  "rank": 2935,
+  "rank": 2936,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 2610,
@@ -22712,7 +22712,7 @@
   "designers": [
    "新澤 大樹 (Taiki Shinzawa)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 189190,
   "max_players": 4,
@@ -22724,7 +22724,7 @@
   "name": "9 Lives",
   "numcomments": 346,
   "numweights": 25,
-  "owned": 3000,
+  "owned": 3002,
   "playing_time": 30,
   "publishers": [
    "Allplay",
@@ -23240,7 +23240,7 @@
   "designers": [
    "Manfred Reindl"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 191071,
   "max_players": 6,
@@ -23260,7 +23260,7 @@
    "Schmidt Spiele",
    "Devir"
   ],
-  "rank": 2826,
+  "rank": 2827,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 1776,
@@ -23443,7 +23443,7 @@
   "designers": [
    "Ken Fisher"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 191475,
   "max_players": 6,
@@ -23456,13 +23456,13 @@
   "name": "Wizard: Jubiläumsedition",
   "numcomments": 114,
   "numweights": 21,
-  "owned": 2472,
+  "owned": 2473,
   "playing_time": 45,
   "publishers": [
    "AMIGO",
    "G3"
   ],
-  "rank": 3370,
+  "rank": 3371,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 766,
@@ -23816,7 +23816,7 @@
   "designers": [
    "Todd Sanders"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 192312,
   "max_players": 2,
@@ -23839,7 +23839,7 @@
    "(Web published)",
    "Air and Nothingness Press"
   ],
-  "rank": 3239,
+  "rank": 3237,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 1159,
@@ -24222,7 +24222,7 @@
   "designers": [
    "Steffen Bogen"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 192947,
   "max_players": 6,
@@ -24878,7 +24878,7 @@
   "designers": [
    "Klemens Kalicki"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 194880,
   "max_players": 4,
@@ -26355,7 +26355,7 @@
   "designers": [
    "G. W. \"Jerry\" D'Arcey"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 2,
   "max_players": 4,
@@ -26372,7 +26372,7 @@
    "E. S. Lowe Company Inc.",
    "Milton Bradley"
   ],
-  "rank": 5776,
+  "rank": 5777,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 628,
@@ -26410,7 +26410,7 @@
    "Bruno Cathala",
    "Charles Chevallier"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 200147,
   "max_players": 4,
@@ -26437,10 +26437,10 @@
   "rank": 979,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 9778,
+  "usersrated": 9779,
   "wanting": 232,
   "weight": 1.991,
-  "wishing": 2390,
+  "wishing": 2389,
   "year": 2016
  },
  "20017": {
@@ -26644,7 +26644,7 @@
   "designers": [
    "Charlie Bink"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 200512,
   "max_players": 5,
@@ -26665,7 +26665,7 @@
    "Bink Ink LLC",
    "Game Factory"
   ],
-  "rank": 8765,
+  "rank": 8770,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 256,
@@ -26758,7 +26758,7 @@
   "year": 2016
  },
  "20079": {
-  "average": 6.604,
+  "average": 6.605,
   "categories": [
    "Card Game",
    "Nautical",
@@ -26770,7 +26770,7 @@
    "John Coussis",
    "Ben Knight"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 20079,
   "max_players": 7,
@@ -26791,10 +26791,10 @@
    "GMT Games",
    "Chrononauts Games"
   ],
-  "rank": 5222,
+  "rank": 5219,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 825,
+  "usersrated": 826,
   "wanting": 52,
   "weight": 2.0,
   "wishing": 147,
@@ -26814,7 +26814,7 @@
    "Bruno Faidutti",
    "Eric M. Lang"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 200847,
   "max_players": 8,
@@ -26836,7 +26836,7 @@
    "Repos Production",
    "asmodee"
   ],
-  "rank": 3446,
+  "rank": 3447,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 2691,
@@ -27471,7 +27471,7 @@
   "designers": [
    "Reiner Knizia"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 202288,
   "max_players": 6,
@@ -27829,7 +27829,7 @@
   "year": 2016
  },
  "203405": {
-  "average": 6.528,
+  "average": 6.529,
   "categories": [
    "Animals",
    "Card Game",
@@ -27840,7 +27840,7 @@
   "designers": [
    "Michael Rieneck"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 203405,
   "max_players": 4,
@@ -27859,10 +27859,10 @@
    "KOSMOS",
    "Zvezda"
   ],
-  "rank": 7031,
+  "rank": 7026,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 558,
+  "usersrated": 559,
   "wanting": 16,
   "weight": 2.0,
   "wishing": 135,
@@ -27915,7 +27915,7 @@
   "designers": [
    "Friedemann Friese"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 203427,
   "max_players": 5,
@@ -27928,17 +27928,17 @@
   "name": "Fabled Fruit",
   "numcomments": 1287,
   "numweights": 146,
-  "owned": 9904,
+  "owned": 9903,
   "playing_time": 30,
   "publishers": [
    "2F-Spiele",
    "Albi",
    "Arclight Games"
   ],
-  "rank": 1195,
+  "rank": 1196,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 6530,
+  "usersrated": 6531,
   "wanting": 222,
   "weight": 1.616,
   "wishing": 1337,
@@ -28371,7 +28371,7 @@
   "year": 2016
  },
  "205046": {
-  "average": 6.963,
+  "average": 6.964,
   "categories": [
    "Bluffing",
    "Card Game",
@@ -28382,7 +28382,7 @@
    "Kristian Amundsen Østby",
    "Eilif Svensson"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 205046,
   "max_players": 4,
@@ -28402,10 +28402,10 @@
    "Game Harbor",
    "Granna"
   ],
-  "rank": 2226,
+  "rank": 2225,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 2373,
+  "usersrated": 2372,
   "wanting": 88,
   "weight": 1.985,
   "wishing": 549,
@@ -29055,7 +29055,7 @@
   "designers": [
    "Kalle Malmioja"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 207336,
   "max_players": 5,
@@ -29189,7 +29189,7 @@
   "designers": [
    "Jesse Labbe"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 207687,
   "max_players": 4,
@@ -29203,12 +29203,12 @@
   "name": "Endangered Orphans of Condyle Cove",
   "numcomments": 340,
   "numweights": 25,
-  "owned": 2683,
+  "owned": 2684,
   "playing_time": 30,
   "publishers": [
    "Certifiable Studios"
   ],
-  "rank": 6421,
+  "rank": 6425,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 1016,
@@ -29882,7 +29882,7 @@
   "designers": [
    "Emerson Matsuuchi"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 209685,
   "max_players": 5,
@@ -29902,7 +29902,7 @@
   "name": "Century: Spice Road",
   "numcomments": 4280,
   "numweights": 704,
-  "owned": 35729,
+  "owned": 35728,
   "playing_time": 45,
   "publishers": [
    "Plan B Games",
@@ -29913,7 +29913,7 @@
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 28173,
-  "wanting": 456,
+  "wanting": 457,
   "weight": 1.803,
   "wishing": 4677,
   "year": 2017
@@ -30077,7 +30077,7 @@
   "designers": [
    "Robin David"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 209926,
   "max_players": 6,
@@ -30097,7 +30097,7 @@
   "publishers": [
    "Uncanny Cardboard"
   ],
-  "rank": 11954,
+  "rank": 11958,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 128,
@@ -30449,7 +30449,7 @@
   "year": 2016
  },
  "213266": {
-  "average": 7.009,
+  "average": 7.01,
   "categories": [
    "Abstract Strategy",
    "American West",
@@ -30463,7 +30463,7 @@
    "Danny Devine",
    "Paul Kluka"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 213266,
   "max_players": 2,
@@ -30478,20 +30478,20 @@
   "name": "Circle the Wagons",
   "numcomments": 1102,
   "numweights": 106,
-  "owned": 9850,
+  "owned": 9851,
   "playing_time": 15,
   "publishers": [
    "Button Shy",
    "Banana Games",
    "Djama Games"
   ],
-  "rank": 1475,
+  "rank": 1474,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 4223,
+  "usersrated": 4221,
   "wanting": 133,
   "weight": 1.566,
-  "wishing": 1026,
+  "wishing": 1027,
   "year": 2017
  },
  "213304": {
@@ -30957,7 +30957,7 @@
    "Rob Daviau",
    "Justin D. Jacobson"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 215308,
   "max_players": 4,
@@ -30973,7 +30973,7 @@
   "publishers": [
    "Restoration Games"
   ],
-  "rank": 4312,
+  "rank": 4313,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 955,
@@ -31380,7 +31380,7 @@
    "Jason Harner",
    "Matthew Ransom"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 217085,
   "max_players": 4,
@@ -31392,7 +31392,7 @@
   ],
   "min_players": 2,
   "name": "Unearth",
-  "numcomments": 1078,
+  "numcomments": 1079,
   "numweights": 125,
   "owned": 10682,
   "playing_time": 60,
@@ -31401,7 +31401,7 @@
    "Edge Entertainment",
    "GaGa Games"
   ],
-  "rank": 1730,
+  "rank": 1731,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 5572,
@@ -32048,7 +32048,7 @@
   "designers": [
    "Stefan Risthaus"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 218995,
   "max_players": 6,
@@ -32102,7 +32102,7 @@
   "designers": [
    "Justin Gary"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 219276,
   "max_players": 5,
@@ -32639,7 +32639,7 @@
   "designers": [
    "Joshua Buergel"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 221965,
   "max_players": 2,
@@ -32652,9 +32652,9 @@
   ],
   "min_players": 2,
   "name": "The Fox in the Forest",
-  "numcomments": 3351,
+  "numcomments": 3353,
   "numweights": 346,
-  "owned": 40180,
+  "owned": 40186,
   "playing_time": 30,
   "publishers": [
    "Foxtrot Games",
@@ -32664,10 +32664,10 @@
   "rank": 707,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 18829,
+  "usersrated": 18832,
   "wanting": 273,
   "weight": 1.619,
-  "wishing": 4001,
+  "wishing": 4002,
   "year": 2017
  },
  "221982": {
@@ -32748,7 +32748,7 @@
   "designers": [
    "Dan Letzring"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 222462,
   "max_players": 4,
@@ -32760,12 +32760,12 @@
   "name": "Mint Julep",
   "numcomments": 135,
   "numweights": 6,
-  "owned": 1367,
+  "owned": 1368,
   "playing_time": 30,
   "publishers": [
    "Button Shy"
   ],
-  "rank": 9945,
+  "rank": 9947,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 298,
@@ -32954,7 +32954,7 @@
   "designers": [
    "Bruce Glassco"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 223040,
   "max_players": 6,
@@ -32967,9 +32967,9 @@
   ],
   "min_players": 2,
   "name": "Fantasy Realms",
-  "numcomments": 2586,
+  "numcomments": 2588,
   "numweights": 452,
-  "owned": 30069,
+  "owned": 30073,
   "playing_time": 20,
   "publishers": [
    "WizKids (I)",
@@ -32979,14 +32979,14 @@
   "rank": 275,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 19046,
-  "wanting": 283,
+  "usersrated": 19048,
+  "wanting": 285,
   "weight": 1.825,
-  "wishing": 3506,
+  "wishing": 3508,
   "year": 2017
  },
  "223049": {
-  "average": 6.799,
+  "average": 6.8,
   "categories": [
    "Card Game",
    "Fantasy"
@@ -32995,7 +32995,7 @@
   "designers": [
    "John D. Clair"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 223049,
   "max_players": 6,
@@ -33011,17 +33011,17 @@
   "name": "Custom Heroes",
   "numcomments": 525,
   "numweights": 53,
-  "owned": 4467,
+  "owned": 4469,
   "playing_time": 45,
   "publishers": [
    "Alderac Entertainment Group",
    "Arclight Games",
    "asmodee"
   ],
-  "rank": 2554,
+  "rank": 2553,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 2469,
+  "usersrated": 2468,
   "wanting": 55,
   "weight": 1.623,
   "wishing": 449,
@@ -33190,7 +33190,7 @@
   "year": 2018
  },
  "223770": {
-  "average": 7.174,
+  "average": 7.175,
   "categories": [
    "Card Game",
    "Economic"
@@ -33199,7 +33199,7 @@
   "designers": [
    "Jun Sasaki"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 223770,
   "max_players": 7,
@@ -33214,19 +33214,19 @@
   ],
   "min_players": 3,
   "name": "Startups",
-  "numcomments": 1137,
+  "numcomments": 1138,
   "numweights": 137,
-  "owned": 13497,
+  "owned": 13500,
   "playing_time": 20,
   "publishers": [
    "4 Kavky",
    "Ghenos Games",
    "Hachette Boardgames UK"
   ],
-  "rank": 891,
+  "rank": 890,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 6945,
+  "usersrated": 6947,
   "wanting": 240,
   "weight": 1.606,
   "wishing": 2120,
@@ -35127,7 +35127,7 @@
   "designers": [
    "Marc André"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 230080,
   "max_players": 4,
@@ -35151,7 +35151,7 @@
   "rank": 1297,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 6855,
+  "usersrated": 6854,
   "wanting": 144,
   "weight": 1.72,
   "wishing": 1112,
@@ -35590,7 +35590,7 @@
    "Eros Lin",
    "Liu Xiao"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 231554,
   "max_players": 4,
@@ -35611,7 +35611,7 @@
    "Buly Games",
    "Deep Water Games"
   ],
-  "rank": 6261,
+  "rank": 6262,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 683,
@@ -35752,7 +35752,7 @@
   "designers": [
    "佐藤 雄介 (Yusuke Sato)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 231748,
   "max_players": 6,
@@ -35766,14 +35766,14 @@
   "name": "Time Bomb Evolution",
   "numcomments": 180,
   "numweights": 17,
-  "owned": 2415,
+  "owned": 2416,
   "playing_time": 30,
   "publishers": [
    "IELLO",
    "新ボードゲーム党 (New Board Game Party)",
    "GoKids 玩樂小子"
   ],
-  "rank": 4723,
+  "rank": 4722,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 909,
@@ -35921,7 +35921,7 @@
    "Fel Barros",
    "Warny Marçano"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 232078,
   "max_players": 6,
@@ -35941,7 +35941,7 @@
    "Hobby World",
    "Mandala Jogos"
   ],
-  "rank": 9514,
+  "rank": 9519,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 482,
@@ -36199,7 +36199,7 @@
   "designers": [
    "Reiner Knizia"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 23241,
   "max_players": 5,
@@ -36222,7 +36222,7 @@
    "Group SNE",
    "Twilight Creations, Inc."
   ],
-  "rank": 16365,
+  "rank": 16370,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 403,
@@ -36232,7 +36232,7 @@
   "year": 2005
  },
  "232417": {
-  "average": 6.449,
+  "average": 6.451,
   "categories": [
    "Card Game",
    "Fantasy"
@@ -36242,7 +36242,7 @@
    "Günter Burkhardt",
    "Wolfgang Lehmann"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 232417,
   "max_players": 5,
@@ -36262,7 +36262,7 @@
   "rank": 7418,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 513,
+  "usersrated": 514,
   "wanting": 14,
   "weight": 1.714,
   "wishing": 102,
@@ -36335,7 +36335,7 @@
   "designers": [
    "Emerson Matsuuchi"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 232832,
   "max_players": 5,
@@ -36353,7 +36353,7 @@
   "name": "Century: Golem Edition",
   "numcomments": 2382,
   "numweights": 301,
-  "owned": 22350,
+  "owned": 22354,
   "playing_time": 45,
   "publishers": [
    "Plan B Games",
@@ -36363,7 +36363,7 @@
   "rank": 283,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 14563,
+  "usersrated": 14561,
   "wanting": 459,
   "weight": 1.721,
   "wishing": 4220,
@@ -36576,7 +36576,7 @@
   "designers": [
    "Todd Sanders"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 233149,
   "max_players": 2,
@@ -36597,7 +36597,7 @@
    "Giant Roc",
    "Giochix.it"
   ],
-  "rank": 19785,
+  "rank": 19792,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 661,
@@ -36726,7 +36726,7 @@
   "designers": [
    "Scott Almes"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 233961,
   "max_players": 2,
@@ -36738,9 +36738,9 @@
   ],
   "min_players": 2,
   "name": "Claim",
-  "numcomments": 992,
+  "numcomments": 995,
   "numweights": 140,
-  "owned": 13188,
+  "owned": 13190,
   "playing_time": 25,
   "publishers": [
    "White Goblin Games",
@@ -36849,7 +36849,7 @@
   "designers": [
    "Reiner Knizia"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 234248,
   "max_players": 5,
@@ -37117,7 +37117,7 @@
   "designers": [
    "Steven Aramini"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 234776,
   "max_players": 4,
@@ -37136,7 +37136,7 @@
    "Gold Seal Games",
    "Zafty Games (Zafty)"
   ],
-  "rank": 6866,
+  "rank": 6870,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 401,
@@ -38249,7 +38249,7 @@
    "Johnny O'Neal",
    "Christopher O'Neal"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-18",
   "id": 238992,
   "max_players": 4,
@@ -38266,7 +38266,7 @@
   "name": "Call to Adventure",
   "numcomments": 1505,
   "numweights": 171,
-  "owned": 14599,
+  "owned": 14602,
   "playing_time": 60,
   "publishers": [
    "Brotherwise Games",
@@ -38276,10 +38276,10 @@
   "rank": 1153,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 7232,
+  "usersrated": 7231,
   "wanting": 160,
   "weight": 2.0,
-  "wishing": 2115,
+  "wishing": 2116,
   "year": 2019
  },
  "239016": {
@@ -38959,7 +38959,7 @@
   "year": 2006
  },
  "24310": {
-  "average": 6.54,
+  "average": 6.541,
   "categories": [
    "Card Game",
    "Fantasy",
@@ -38973,7 +38973,7 @@
    "Geoff Bottone",
    "Colleen Skadl"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 24310,
   "max_players": 4,
@@ -38986,9 +38986,9 @@
   ],
   "min_players": 2,
   "name": "The Red Dragon Inn",
-  "numcomments": 2064,
+  "numcomments": 2065,
   "numweights": 406,
-  "owned": 17104,
+  "owned": 17106,
   "playing_time": 45,
   "publishers": [
    "SlugFest Games",
@@ -38998,7 +38998,7 @@
   "rank": 2192,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 9487,
+  "usersrated": 9486,
   "wanting": 204,
   "weight": 1.66,
   "wishing": 1743,
@@ -39279,7 +39279,7 @@
    "Jeff Morrow",
    "Sam Waller"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 244258,
   "max_players": 4,
@@ -39299,7 +39299,7 @@
    "SlugFest Games",
    "Hobby World"
   ],
-  "rank": 5259,
+  "rank": 5260,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 388,
@@ -39378,7 +39378,7 @@
   "designers": [
    "Adam Porter"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 244505,
   "max_players": 5,
@@ -39391,14 +39391,14 @@
   "name": "Pikoko",
   "numcomments": 164,
   "numweights": 13,
-  "owned": 935,
+  "owned": 936,
   "playing_time": 30,
   "publishers": [
    "Brain Games",
    "17wanzy (Yihu BG)",
    "Angry Lion Games"
   ],
-  "rank": 6708,
+  "rank": 6709,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 581,
@@ -39541,7 +39541,7 @@
   "designers": [
    "Lutz Stepponat"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 24509,
   "max_players": 6,
@@ -39561,14 +39561,14 @@
   "name": "Gambit Royale",
   "numcomments": 558,
   "numweights": 215,
-  "owned": 3250,
+  "owned": 3251,
   "playing_time": 30,
   "publishers": [
    "Hans im Glück",
    "LuPri",
    "999 Games"
   ],
-  "rank": 3804,
+  "rank": 3805,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 2052,
@@ -40211,7 +40211,7 @@
    "Sébastien Gigaudaut",
    "David Rakoto"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 24742,
   "max_players": 2,
@@ -40310,7 +40310,7 @@
   "designers": [
    "Reiner Stockhausen"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 24771,
   "max_players": 5,
@@ -40327,7 +40327,7 @@
    "999 Games",
    "AMIGO"
   ],
-  "rank": 9249,
+  "rank": 9250,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 532,
@@ -40812,7 +40812,7 @@
   "year": 2019
  },
  "249763": {
-  "average": 6.922,
+  "average": 6.924,
   "categories": [
    "Card Game",
    "Fantasy"
@@ -40821,7 +40821,7 @@
   "designers": [
    "Scott Almes"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 249763,
   "max_players": 2,
@@ -40833,7 +40833,7 @@
   "name": "Claim 2",
   "numcomments": 400,
   "numweights": 50,
-  "owned": 7087,
+  "owned": 7089,
   "playing_time": 25,
   "publishers": [
    "White Goblin Games",
@@ -40843,7 +40843,7 @@
   "rank": 2399,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 2296,
+  "usersrated": 2297,
   "wanting": 57,
   "weight": 1.58,
   "wishing": 324,
@@ -41432,7 +41432,7 @@
   "year": 2006
  },
  "251433": {
-  "average": 7.434,
+  "average": 7.433,
   "categories": [
    "Card Game",
    "Fantasy",
@@ -41442,7 +41442,7 @@
   "designers": [
    "Muneyuki Yokouchi (横内宗幸)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 251433,
   "max_players": 4,
@@ -41454,17 +41454,17 @@
   "name": "Yokai Septet",
   "numcomments": 416,
   "numweights": 39,
-  "owned": 3488,
+  "owned": 3489,
   "playing_time": 45,
   "publishers": [
    "Ninja Star Games",
    "4GAMES",
    "BoardGameMan"
   ],
-  "rank": 1913,
+  "rank": 1914,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 1730,
+  "usersrated": 1732,
   "wanting": 123,
   "weight": 1.846,
   "wishing": 1137,
@@ -41680,7 +41680,7 @@
    "Danny Devine",
    "Paul Kluka"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 251658,
   "max_players": 4,
@@ -41694,9 +41694,9 @@
   ],
   "min_players": 1,
   "name": "Sprawlopolis",
-  "numcomments": 2714,
+  "numcomments": 2715,
   "numweights": 330,
-  "owned": 29136,
+  "owned": 29141,
   "playing_time": 20,
   "publishers": [
    "Button Shy",
@@ -41706,7 +41706,7 @@
   "rank": 561,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 12952,
+  "usersrated": 12954,
   "wanting": 322,
   "weight": 1.791,
   "wishing": 3430,
@@ -43120,7 +43120,7 @@
    "(Uncredited)",
    "Norman Monath"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 2553,
   "max_players": 4,
@@ -43140,7 +43140,7 @@
    "The Avalon Hill Game Co",
    "I-S ULTD"
   ],
-  "rank": 11680,
+  "rank": 11681,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 202,
@@ -43684,7 +43684,7 @@
   "designers": [
    "Daniel Bullock"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 257028,
   "max_players": 4,
@@ -44848,7 +44848,7 @@
   "year": 2018
  },
  "260568": {
-  "average": 7.331,
+  "average": 7.334,
   "categories": [
    "Card Game",
    "Fantasy"
@@ -44857,7 +44857,7 @@
   "designers": [
    "折口 日向 (Hinata Origuchi)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 260568,
   "max_players": 4,
@@ -44867,19 +44867,19 @@
   ],
   "min_players": 2,
   "name": "Seven Prophecies",
-  "numcomments": 76,
+  "numcomments": 77,
   "numweights": 8,
-  "owned": 673,
+  "owned": 677,
   "playing_time": 35,
   "publishers": [
    "Bluete Spiele",
    "Capstone Games",
    "New Mill Industries"
   ],
-  "rank": 6719,
+  "rank": 6699,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 266,
+  "usersrated": 267,
   "wanting": 46,
   "weight": 1.5,
   "wishing": 327,
@@ -45765,7 +45765,7 @@
   "designers": [
    "Neal Schlaffer"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 264,
   "max_players": 8,
@@ -45779,13 +45779,13 @@
   "name": "Enemy in Sight",
   "numcomments": 304,
   "numweights": 78,
-  "owned": 1403,
+  "owned": 1404,
   "playing_time": 120,
   "publishers": [
    "The Avalon Hill Game Co",
    "Lost Battalion Games"
   ],
-  "rank": 7061,
+  "rank": 7063,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 715,
@@ -45918,7 +45918,7 @@
    "Trevor Benjamin",
    "Brett J. Gilbert"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 264241,
   "max_players": 2,
@@ -45933,7 +45933,7 @@
   "name": "Mandala",
   "numcomments": 1338,
   "numweights": 157,
-  "owned": 11924,
+  "owned": 11925,
   "playing_time": 20,
   "publishers": [
    "Lookout Games",
@@ -45943,10 +45943,10 @@
   "rank": 585,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 7366,
+  "usersrated": 7367,
   "wanting": 301,
   "weight": 1.79,
-  "wishing": 2307,
+  "wishing": 2308,
   "year": 2019
  },
  "264270": {
@@ -46542,7 +46542,7 @@
   "designers": [
    "Zemilio"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 265785,
   "max_players": 2,
@@ -46563,7 +46563,7 @@
    "Little Rocket Games",
    "Moria Games"
   ],
-  "rank": 8092,
+  "rank": 8096,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 456,
@@ -46987,7 +46987,7 @@
   "year": 2019
  },
  "267127": {
-  "average": 7.269,
+  "average": 7.27,
   "categories": [
    "Aviation / Flight",
    "Card Game",
@@ -46998,7 +46998,7 @@
   "designers": [
    "Shadi Torbey"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 267127,
   "max_players": 2,
@@ -47020,13 +47020,13 @@
    "inPatience",
    "Z-Man Games"
   ],
-  "rank": 1923,
+  "rank": 1924,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 2087,
+  "usersrated": 2088,
   "wanting": 106,
   "weight": 1.984,
-  "wishing": 1024,
+  "wishing": 1025,
   "year": 2019
  },
  "267179": {
@@ -49133,7 +49133,7 @@
   "designers": [
    "Jonathan Woodard (II)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 276924,
   "max_players": 6,
@@ -49150,7 +49150,7 @@
    "Renegade Game Studios",
    "Origames"
   ],
-  "rank": 9091,
+  "rank": 9090,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 423,
@@ -50093,7 +50093,7 @@
   "designers": [
    "Rob Heinsoo"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 280501,
   "max_players": 6,
@@ -50114,7 +50114,7 @@
    "WizKids (I)",
    "Hobby Japan"
   ],
-  "rank": 5338,
+  "rank": 5340,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 562,
@@ -51008,7 +51008,7 @@
   "designers": [
    "Don Eskridge"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 283871,
   "max_players": 2,
@@ -51029,7 +51029,7 @@
    "GateOnGames",
    "Outset Media"
   ],
-  "rank": 6758,
+  "rank": 6760,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 392,
@@ -51203,7 +51203,7 @@
   "designers": [
    "Thomas Sing"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 284083,
   "max_players": 5,
@@ -51216,9 +51216,9 @@
   ],
   "min_players": 2,
   "name": "The Crew: The Quest for Planet Nine",
-  "numcomments": 6625,
+  "numcomments": 6630,
   "numweights": 1024,
-  "owned": 96409,
+  "owned": 96429,
   "playing_time": 20,
   "publishers": [
    "KOSMOS",
@@ -51228,10 +51228,10 @@
   "rank": 98,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 50046,
+  "usersrated": 50051,
   "wanting": 318,
   "weight": 1.968,
-  "wishing": 6376,
+  "wishing": 6375,
   "year": 2019
  },
  "284192": {
@@ -51566,7 +51566,7 @@
    "Victoria Caña",
    "Alexandre Uboldi"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 285232,
   "max_players": 5,
@@ -51585,7 +51585,7 @@
    "Cat Quartet Games",
    "Deep Water Games"
   ],
-  "rank": 7047,
+  "rank": 7052,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 471,
@@ -52371,7 +52371,7 @@
    "Adrien Hesling",
    "Axel Hesling"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 287084,
   "max_players": 5,
@@ -52384,9 +52384,9 @@
   ],
   "min_players": 3,
   "name": "Oriflamme",
-  "numcomments": 706,
-  "numweights": 163,
-  "owned": 8735,
+  "numcomments": 705,
+  "numweights": 164,
+  "owned": 8736,
   "playing_time": 30,
   "publishers": [
    "Studio H",
@@ -52396,10 +52396,10 @@
   "rank": 1241,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 5429,
+  "usersrated": 5431,
   "wanting": 108,
-  "weight": 1.687,
-  "wishing": 1283,
+  "weight": 1.689,
+  "wishing": 1282,
   "year": 2019
  },
  "287088": {
@@ -53072,7 +53072,7 @@
   ],
   "description": "In the two-player, co-operative trick-taking game The Fox in the Forest Duet, players team up, helping each other move through the forest. Collect all the gems before the end of three rounds of play, and you win! To set up the game, place gem tokens on the designated spaces of the game board and the team tracker token in the center of the movement path. At the start of each round, shuffle the deck of thirty cards — which contains three suits, each numbered 1-10 — and deal each player a hand of eleven cards. Reveal one card as the \"decree\" card to determine the trump suit. For each trick, one…",
   "designers": [],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 288169,
   "max_players": 2,
@@ -53087,22 +53087,22 @@
   ],
   "min_players": 2,
   "name": "The Fox in the Forest Duet",
-  "numcomments": 903,
+  "numcomments": 904,
   "numweights": 93,
-  "owned": 11209,
+  "owned": 11207,
   "playing_time": 30,
   "publishers": [
    "Foxtrot Games",
    "Renegade Game Studios",
    "Banana Games"
   ],
-  "rank": 1529,
+  "rank": 1531,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 4592,
+  "usersrated": 4591,
   "wanting": 128,
   "weight": 1.774,
-  "wishing": 1569,
+  "wishing": 1570,
   "year": 2020
  },
  "288431": {
@@ -53565,7 +53565,7 @@
    "Jeffrey Chin",
    "Andrew Nerger"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 290236,
   "max_players": 5,
@@ -53582,9 +53582,9 @@
   ],
   "min_players": 1,
   "name": "Canvas",
-  "numcomments": 2916,
+  "numcomments": 2918,
   "numweights": 418,
-  "owned": 34008,
+  "owned": 34012,
   "playing_time": 30,
   "publishers": [
    "Road To Infamy Games (R2i Games)",
@@ -53594,7 +53594,7 @@
   "rank": 610,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 17157,
+  "usersrated": 17160,
   "wanting": 387,
   "weight": 1.732,
   "wishing": 4639,
@@ -53981,7 +53981,7 @@
   "designers": [
    "Marc André"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 293296,
   "max_players": 4,
@@ -53995,7 +53995,7 @@
   "name": "Splendor: Marvel",
   "numcomments": 871,
   "numweights": 119,
-  "owned": 15729,
+  "owned": 15733,
   "playing_time": 30,
   "publishers": [
    "Space Cowboys",
@@ -54008,7 +54008,7 @@
   "usersrated": 6769,
   "wanting": 110,
   "weight": 1.798,
-  "wishing": 1099,
+  "wishing": 1098,
   "year": 2020
  },
  "293459": {
@@ -55070,7 +55070,7 @@
   "year": 2007
  },
  "297129": {
-  "average": 7.157,
+  "average": 7.158,
   "categories": [
    "Card Game",
    "Novel-based"
@@ -55079,7 +55079,7 @@
   "designers": [
    "Geonil"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 297129,
   "max_players": 2,
@@ -55091,9 +55091,9 @@
   ],
   "min_players": 2,
   "name": "Jekyll vs. Hyde",
-  "numcomments": 858,
+  "numcomments": 857,
   "numweights": 143,
-  "owned": 10284,
+  "owned": 10287,
   "playing_time": 30,
   "publishers": [
    "Mandoo Games",
@@ -55103,10 +55103,10 @@
   "rank": 1028,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 5791,
+  "usersrated": 5790,
   "wanting": 162,
   "weight": 1.853,
-  "wishing": 1521,
+  "wishing": 1520,
   "year": 2021
  },
  "297253": {
@@ -55363,7 +55363,7 @@
   "designers": [
    "Reiner Knizia"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 297985,
   "max_players": 2,
@@ -55376,8 +55376,8 @@
   "min_players": 2,
   "name": "Battle Line: Medieval",
   "numcomments": 448,
-  "numweights": 59,
-  "owned": 3996,
+  "numweights": 60,
+  "owned": 4000,
   "playing_time": 30,
   "publishers": [
    "GMT Games",
@@ -55387,10 +55387,10 @@
   "rank": 1403,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 2209,
-  "wanting": 95,
-  "weight": 1.797,
-  "wishing": 733,
+  "usersrated": 2210,
+  "wanting": 94,
+  "weight": 1.783,
+  "wishing": 732,
   "year": 2017
  },
  "297996": {
@@ -55635,7 +55635,7 @@
   "year": 2020
  },
  "298638": {
-  "average": 7.2,
+  "average": 7.199,
   "categories": [
    "Bluffing",
    "Card Game",
@@ -55650,7 +55650,7 @@
    "Sérgio Halaban",
    "André Zatz"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 298638,
   "max_players": 6,
@@ -55665,20 +55665,20 @@
   "name": "Sheriff of Nottingham: 2nd Edition",
   "numcomments": 654,
   "numweights": 93,
-  "owned": 11497,
+  "owned": 11501,
   "playing_time": 60,
   "publishers": [
    "CMON Global Limited",
    "BoardM Factory",
    "Broadway Toys LTD"
   ],
-  "rank": 1270,
+  "rank": 1272,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 4433,
   "wanting": 98,
   "weight": 1.72,
-  "wishing": 1607,
+  "wishing": 1608,
   "year": 2020
  },
  "298723": {
@@ -55854,7 +55854,7 @@
   "designers": [
    "Ramy Badie"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 299252,
   "max_players": 6,
@@ -55871,9 +55871,9 @@
   ],
   "min_players": 2,
   "name": "Here to Slay",
-  "numcomments": 1709,
+  "numcomments": 1710,
   "numweights": 214,
-  "owned": 28013,
+  "owned": 28026,
   "playing_time": 60,
   "publishers": [
    "TeeTurtle",
@@ -55883,7 +55883,7 @@
   "rank": 1532,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 9943,
+  "usersrated": 9944,
   "wanting": 64,
   "weight": 1.696,
   "wishing": 1661,
@@ -56415,7 +56415,7 @@
    "Hanno Kuhn",
    "Wilfried Kuhn"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 301,
   "max_players": 5,
@@ -57727,7 +57727,7 @@
   "designers": [
    "Martín Oddino"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 307170,
   "max_players": 4,
@@ -57738,9 +57738,9 @@
   ],
   "min_players": 2,
   "name": "The Secret Valley",
-  "numcomments": 97,
+  "numcomments": 98,
   "numweights": 25,
-  "owned": 969,
+  "owned": 970,
   "playing_time": 40,
   "publishers": [
    "Cacahuete Games",
@@ -57975,7 +57975,7 @@
   "designers": [
    "L'Atelier"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 307844,
   "max_players": 5,
@@ -58157,7 +58157,7 @@
   "year": 2021
  },
  "3085": {
-  "average": 6.622,
+  "average": 6.62,
   "categories": [
    "Card Game",
    "Political"
@@ -58166,7 +58166,7 @@
   "designers": [
    "Lee Yih"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 3085,
   "max_players": 4,
@@ -58186,10 +58186,10 @@
    "Edge Entertainment",
    "The Game Dealers Ltd."
   ],
-  "rank": 3034,
+  "rank": 3038,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 2554,
+  "usersrated": 2555,
   "wanting": 35,
   "weight": 1.862,
   "wishing": 213,
@@ -58907,7 +58907,7 @@
   "year": 2021
  },
  "311031": {
-  "average": 6.919,
+  "average": 6.916,
   "categories": [
    "Card Game"
   ],
@@ -58915,7 +58915,7 @@
   "designers": [
    "かぶきけんいち (Kenichi Kabuki)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 311031,
   "max_players": 6,
@@ -58935,11 +58935,11 @@
    "The Game Builders",
    "JJ Board Game"
   ],
-  "rank": 4108,
+  "rank": 4111,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 900,
-  "wanting": 61,
+  "usersrated": 902,
+  "wanting": 60,
   "weight": 1.5,
   "wishing": 457,
   "year": 2020
@@ -59278,7 +59278,7 @@
   "designers": [
    "Marco Teubner"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 312206,
   "max_players": 5,
@@ -59295,7 +59295,7 @@
   "publishers": [
    "moses. Verlag GmbH"
   ],
-  "rank": 23982,
+  "rank": 23985,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 34,
@@ -59493,7 +59493,7 @@
   "designers": [
    "Cédrick Chaboussit"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 313262,
   "max_players": 5,
@@ -59509,20 +59509,20 @@
   "name": "Shamans",
   "numcomments": 486,
   "numweights": 48,
-  "owned": 5131,
+  "owned": 5128,
   "playing_time": 60,
   "publishers": [
    "Studio H",
    "Arrakis Games",
    "Banana Games"
   ],
-  "rank": 2486,
+  "rank": 2487,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 2445,
   "wanting": 101,
   "weight": 2.0,
-  "wishing": 976,
+  "wishing": 975,
   "year": 2021
  },
  "313293": {
@@ -59544,7 +59544,7 @@
   "designers": [
    "Grégory Grard"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 313439,
   "max_players": 2,
@@ -59556,14 +59556,14 @@
   "name": "Tribunal 1920",
   "numcomments": 39,
   "numweights": 8,
-  "owned": 401,
+  "owned": 400,
   "playing_time": 30,
   "publishers": [
    "Corax Games",
    "Evrikus",
    "Ghost Dog"
   ],
-  "rank": 11285,
+  "rank": 11288,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 194,
@@ -59830,7 +59830,7 @@
    "Danny Devine",
    "Paul Kluka"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 314088,
   "max_players": 4,
@@ -59845,14 +59845,14 @@
   "name": "Agropolis",
   "numcomments": 809,
   "numweights": 80,
-  "owned": 9512,
+  "owned": 9515,
   "playing_time": 20,
   "publishers": [
    "Button Shy",
    "Frosted Games",
    "Geekach LLC"
   ],
-  "rank": 1474,
+  "rank": 1476,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 2983,
@@ -60633,7 +60633,7 @@
    "Cyril Blondel",
    "Jim Dratwa"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 317983,
   "max_players": 5,
@@ -60646,13 +60646,13 @@
   "name": "Anansi",
   "numcomments": 215,
   "numweights": 8,
-  "owned": 1637,
+  "owned": 1638,
   "playing_time": 35,
   "publishers": [
    "Blackrock Games",
    "HeidelBÄR Games"
   ],
-  "rank": 5316,
+  "rank": 5318,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 703,
@@ -61329,7 +61329,7 @@
   "year": 2020
  },
  "320718": {
-  "average": 6.691,
+  "average": 6.692,
   "categories": [
    "Bluffing",
    "Card Game",
@@ -61343,7 +61343,7 @@
    "Markus Müller (II)",
    "Raphael Stocker"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 320718,
   "max_players": 6,
@@ -61363,7 +61363,7 @@
   "name": "Hidden Leaders",
   "numcomments": 747,
   "numweights": 101,
-  "owned": 7545,
+  "owned": 7547,
   "playing_time": 40,
   "publishers": [
    "BFF Games",
@@ -61373,7 +61373,7 @@
   "rank": 2306,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 4220,
+  "usersrated": 4222,
   "wanting": 54,
   "weight": 1.842,
   "wishing": 963,
@@ -62270,7 +62270,7 @@
   "designers": [
    "Kevin Ellenburg"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 322703,
   "max_players": 2,
@@ -62284,14 +62284,14 @@
   "name": "Death Valley",
   "numcomments": 481,
   "numweights": 54,
-  "owned": 5123,
+  "owned": 5127,
   "playing_time": 15,
   "publishers": [
    "Button Shy",
    "Banana Games",
    "Geekach LLC"
   ],
-  "rank": 3512,
+  "rank": 3511,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 1548,
@@ -62904,7 +62904,7 @@
   "designers": [
    "Neil Kimball"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 324242,
   "max_players": 4,
@@ -62920,20 +62920,20 @@
   "name": "Sheepy Time",
   "numcomments": 278,
   "numweights": 39,
-  "owned": 2431,
+  "owned": 2432,
   "playing_time": 45,
   "publishers": [
    "Alderac Entertainment Group",
    "Devir",
    "Gigamic"
   ],
-  "rank": 3655,
+  "rank": 3657,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 1142,
   "wanting": 65,
   "weight": 1.821,
-  "wishing": 535,
+  "wishing": 534,
   "year": 2021
  },
  "32425": {
@@ -62955,7 +62955,7 @@
   "designers": [
    "新澤 大樹 (Taiki Shinzawa)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 324344,
   "max_players": 4,
@@ -62973,11 +62973,11 @@
    "双子のライオン堂 (Twins Lion Do)",
    "倦怠期 (Kentaiki)"
   ],
-  "rank": 6363,
+  "rank": 6365,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 338,
-  "wanting": 94,
+  "wanting": 93,
   "weight": 1.778,
   "wishing": 302,
   "year": 2020
@@ -62992,7 +62992,7 @@
   "designers": [
    "Muneyuki Yokouchi (横内宗幸)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 324345,
   "max_players": 4,
@@ -63006,7 +63006,7 @@
   "name": "Cat in the box",
   "numcomments": 205,
   "numweights": 23,
-  "owned": 1801,
+  "owned": 1803,
   "playing_time": 45,
   "publishers": [
    "Ayatsurare Ningyoukan",
@@ -63220,7 +63220,7 @@
   "year": 2022
  },
  "324711": {
-  "average": 7.612,
+  "average": 7.613,
   "categories": [
    "Card Game"
   ],
@@ -63228,7 +63228,7 @@
   "designers": [
    "ctr"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 324711,
   "max_players": 5,
@@ -63238,22 +63238,22 @@
   ],
   "min_players": 3,
   "name": "Schadenfreude",
-  "numcomments": 601,
+  "numcomments": 602,
   "numweights": 65,
-  "owned": 5211,
+  "owned": 5258,
   "playing_time": 20,
   "publishers": [
    "Gémklub",
    "Office Dog",
    "Rebel Sp. z o.o."
   ],
-  "rank": 1035,
+  "rank": 1023,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 2908,
-  "wanting": 374,
+  "usersrated": 2933,
+  "wanting": 376,
   "weight": 1.754,
-  "wishing": 2896,
+  "wishing": 2903,
   "year": 2020
  },
  "324839": {
@@ -63311,7 +63311,7 @@
   "year": 2007
  },
  "324914": {
-  "average": 6.956,
+  "average": 6.955,
   "categories": [
    "Card Game",
    "Spies / Secret Agents"
@@ -63320,7 +63320,7 @@
   "designers": [
    "Tanner Simmons"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 324914,
   "max_players": 5,
@@ -63338,22 +63338,22 @@
   ],
   "min_players": 2,
   "name": "Inside Job",
-  "numcomments": 464,
+  "numcomments": 465,
   "numweights": 56,
-  "owned": 5060,
+  "owned": 5063,
   "playing_time": 30,
   "publishers": [
    "KOSMOS",
    "999 Games",
    "Broadway Toys LTD"
   ],
-  "rank": 2161,
+  "rank": 2162,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 2462,
+  "usersrated": 2464,
   "wanting": 103,
   "weight": 1.696,
-  "wishing": 866,
+  "wishing": 865,
   "year": 2022
  },
  "324941": {
@@ -64729,7 +64729,7 @@
    "Sam Waller",
    "Erin Wong"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 330097,
   "max_players": 5,
@@ -64748,7 +64748,7 @@
   "publishers": [
    "SlugFest Games"
   ],
-  "rank": 8122,
+  "rank": 8124,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 179,
@@ -65191,7 +65191,7 @@
   "year": 2021
  },
  "331265": {
-  "average": 7.524,
+  "average": 7.522,
   "categories": [
    "Card Game",
    "Economic",
@@ -65202,7 +65202,7 @@
   "designers": [
    "Alexander Pfister"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 331265,
   "max_players": 5,
@@ -65229,10 +65229,10 @@
   "rank": 0,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 4232,
+  "usersrated": 4234,
   "wanting": 106,
   "weight": 1.76,
-  "wishing": 804,
+  "wishing": 803,
   "year": 2022
  },
  "331312": {
@@ -65761,7 +65761,7 @@
   "designers": [
    "Lee Gianou"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 332393,
   "max_players": 4,
@@ -65784,7 +65784,7 @@
   "publishers": [
    "Portland Game Collective"
   ],
-  "rank": 6727,
+  "rank": 6728,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 403,
@@ -66334,7 +66334,7 @@
    "Geoff Bottone",
    "Colleen Skadl"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 33451,
   "max_players": 4,
@@ -66348,14 +66348,14 @@
   "name": "The Red Dragon Inn 2",
   "numcomments": 610,
   "numweights": 108,
-  "owned": 8449,
+  "owned": 8451,
   "playing_time": 45,
   "publishers": [
    "SlugFest Games",
    "Arclight Games",
    "Hobby World"
   ],
-  "rank": 2103,
+  "rank": 2105,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 3395,
@@ -66516,7 +66516,7 @@
   "year": 2021
  },
  "335271": {
-  "average": 6.831,
+  "average": 6.833,
   "categories": [
    "Animals",
    "Arabian",
@@ -66527,7 +66527,7 @@
    "Stefan Kloß",
    "Anna Oppolzer"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 335271,
   "max_players": 5,
@@ -66548,7 +66548,7 @@
    "Ediciones MasQueOca",
    "Galápagos Jogos"
   ],
-  "rank": 6534,
+  "rank": 6524,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 458,
@@ -67204,7 +67204,7 @@
   "year": 2021
  },
  "338": {
-  "average": 6.691,
+  "average": 6.693,
   "categories": [
    "Card Game"
   ],
@@ -67212,7 +67212,7 @@
   "designers": [
    "Uwe Rosenberg"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 338,
   "max_players": 4,
@@ -67224,7 +67224,7 @@
   "name": "Bargain Hunter",
   "numcomments": 484,
   "numweights": 71,
-  "owned": 2055,
+  "owned": 2054,
   "playing_time": 45,
   "publishers": [
    "Queen Games",
@@ -67233,7 +67233,7 @@
   "rank": 4106,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 1118,
+  "usersrated": 1117,
   "wanting": 105,
   "weight": 1.873,
   "wishing": 305,
@@ -67249,7 +67249,7 @@
   "year": 2020
  },
  "338069": {
-  "average": 7.469,
+  "average": 7.47,
   "categories": [
    "Adventure",
    "Card Game",
@@ -67262,7 +67262,7 @@
   "designers": [
    "Greg Favro"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 338069,
   "max_players": 2,
@@ -67283,7 +67283,7 @@
   "name": "Spire's End: Hildegard",
   "numcomments": 292,
   "numweights": 26,
-  "owned": 2786,
+  "owned": 2787,
   "playing_time": 180,
   "publishers": [
    "Favro Ventures, LLC.",
@@ -67293,10 +67293,10 @@
   "rank": 3415,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 892,
+  "usersrated": 893,
   "wanting": 98,
   "weight": 1.731,
-  "wishing": 758,
+  "wishing": 759,
   "year": 2022
  },
  "338075": {
@@ -68015,7 +68015,7 @@
    "Doris Matthäus",
    "Frank Nestel"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 340,
   "max_players": 7,
@@ -68035,7 +68035,7 @@
    "Arch Games",
    "Enigma (Bergsala Enigma)"
   ],
-  "rank": 2355,
+  "rank": 2358,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 4030,
@@ -68819,7 +68819,7 @@
   "designers": [
    "Steve Finn"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 34219,
   "max_players": 4,
@@ -68833,9 +68833,9 @@
   ],
   "min_players": 2,
   "name": "Biblios",
-  "numcomments": 4350,
-  "numweights": 833,
-  "owned": 22686,
+  "numcomments": 4349,
+  "numweights": 834,
+  "owned": 22687,
   "playing_time": 30,
   "publishers": [
    "Dr. Finn's Games",
@@ -68846,9 +68846,9 @@
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 18570,
-  "wanting": 683,
-  "weight": 1.693,
-  "wishing": 3941,
+  "wanting": 681,
+  "weight": 1.692,
+  "wishing": 3942,
   "year": 2007
  },
  "342258": {
@@ -69189,7 +69189,7 @@
   "year": 2021
  },
  "343056": {
-  "average": 6.279,
+  "average": 6.276,
   "categories": [
    "Card Game",
    "Fantasy",
@@ -69199,7 +69199,7 @@
   "designers": [
    "The Moongrel"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 343056,
   "max_players": 4,
@@ -69218,7 +69218,7 @@
   "publishers": [
    "The Moongrel"
   ],
-  "rank": 23351,
+  "rank": 23436,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 137,
@@ -69447,7 +69447,7 @@
   "year": 2021
  },
  "343696": {
-  "average": 6.211,
+  "average": 6.217,
   "categories": [
    "Card Game",
    "Movies / TV / Radio theme",
@@ -69460,7 +69460,7 @@
   "designers": [
    "Don Eskridge"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 343696,
   "max_players": 8,
@@ -69486,10 +69486,10 @@
    "ADC Blackfire Entertainment",
    "Delta Vision Publishing"
   ],
-  "rank": 12308,
+  "rank": 12234,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 306,
+  "usersrated": 307,
   "wanting": 8,
   "weight": 2.0,
   "wishing": 157,
@@ -69518,7 +69518,7 @@
   "designers": [
    "Paweł Piskorski"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 343990,
   "max_players": 6,
@@ -70027,7 +70027,7 @@
    "Jeffrey Chin",
    "Andrew Nerger"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 346057,
   "max_players": 5,
@@ -70042,7 +70042,7 @@
   ],
   "min_players": 2,
   "name": "Don't Go In There",
-  "numcomments": 333,
+  "numcomments": 334,
   "numweights": 20,
   "owned": 3077,
   "playing_time": 35,
@@ -70051,7 +70051,7 @@
    "Gameland 游戏大陆",
    "Ігромаг"
   ],
-  "rank": 4249,
+  "rank": 4250,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 1321,
@@ -70410,7 +70410,7 @@
   "year": 2008
  },
  "347218": {
-  "average": 6.978,
+  "average": 6.98,
   "categories": [
    "Card Game"
   ],
@@ -70419,7 +70419,7 @@
    "Sean Ross (I)",
    "Hanibal Sonderegger"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 347218,
   "max_players": 2,
@@ -70438,10 +70438,10 @@
    "New Mill Industries",
    "Playte"
   ],
-  "rank": 6965,
+  "rank": 6938,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 317,
+  "usersrated": 319,
   "wanting": 17,
   "weight": 1.9,
   "wishing": 145,
@@ -71901,7 +71901,7 @@
    "Sander Ambroos",
    "Beau Vankemenade"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 350750,
   "max_players": 4,
@@ -72474,7 +72474,7 @@
   "designers": [
    "Ron Gonzalo García"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 351773,
   "max_players": 6,
@@ -72483,15 +72483,15 @@
   ],
   "min_players": 2,
   "name": "AVíO",
-  "numcomments": 24,
+  "numcomments": 25,
   "numweights": 4,
-  "owned": 266,
+  "owned": 267,
   "playing_time": 35,
   "publishers": [
    "Megacorpin Games",
    "Zacatrus"
   ],
-  "rank": 10393,
+  "rank": 10394,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 131,
@@ -72685,7 +72685,7 @@
   "designers": [
    "Alex Wynnter"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 352293,
   "max_players": 6,
@@ -72706,7 +72706,7 @@
    "Sparkworks",
    "Ігрова Майстерня"
   ],
-  "rank": 14426,
+  "rank": 14429,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 158,
@@ -72780,7 +72780,7 @@
   "designers": [
    "Ryan Courtney"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 352454,
   "max_players": 8,
@@ -72809,13 +72809,13 @@
   "publishers": [
    "Bitewing Games"
   ],
-  "rank": 2066,
+  "rank": 2068,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 2619,
   "wanting": 214,
   "weight": 1.792,
-  "wishing": 1966,
+  "wishing": 1965,
   "year": 2023
  },
  "352517": {
@@ -72934,7 +72934,7 @@
    "Danny Devine",
    "Paul Kluka"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 352606,
   "max_players": 4,
@@ -72947,7 +72947,7 @@
   ],
   "min_players": 1,
   "name": "Naturopolis",
-  "numcomments": 300,
+  "numcomments": 301,
   "numweights": 21,
   "owned": 3298,
   "playing_time": 20,
@@ -73009,7 +73009,7 @@
   "year": 2022
  },
  "352725": {
-  "average": 6.534,
+  "average": 6.532,
   "categories": [
    "Adventure",
    "Card Game",
@@ -73020,7 +73020,7 @@
   "designers": [
    "Romaric Galonnier"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 352725,
   "max_players": 6,
@@ -73043,10 +73043,10 @@
    "AllGo-Games",
    "Jolly Thinkers"
   ],
-  "rank": 11551,
+  "rank": 11541,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 199,
+  "usersrated": 200,
   "wanting": 9,
   "weight": 2.0,
   "wishing": 64,
@@ -73578,7 +73578,7 @@
   "designers": [
    "Klaus Palesch"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 354,
   "max_players": 6,
@@ -73591,17 +73591,17 @@
   "name": "Stick 'Em",
   "numcomments": 1297,
   "numweights": 265,
-  "owned": 6175,
+  "owned": 6176,
   "playing_time": 60,
   "publishers": [
    "AMIGO",
    "Nürnberger-Spielkarten-Verlag",
    "Capstone Games"
   ],
-  "rank": 1412,
+  "rank": 1411,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 4167,
+  "usersrated": 4169,
   "wanting": 197,
   "weight": 1.898,
   "wishing": 858,
@@ -74798,7 +74798,7 @@
   "designers": [
    "root (ルート)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 358669,
   "max_players": 4,
@@ -74808,19 +74808,19 @@
   ],
   "min_players": 2,
   "name": "12 Chip Trick",
-  "numcomments": 344,
+  "numcomments": 343,
   "numweights": 44,
-  "owned": 2668,
+  "owned": 2670,
   "playing_time": 20,
   "publishers": [
    "(Self-Published)",
    "Blackrock Games",
    "Lavka Games"
   ],
-  "rank": 2973,
+  "rank": 2971,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 1856,
+  "usersrated": 1858,
   "wanting": 98,
   "weight": 1.659,
   "wishing": 516,
@@ -74994,7 +74994,7 @@
   "designers": [
    "Benno Thönelt"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 359237,
   "max_players": 4,
@@ -75019,7 +75019,7 @@
    "Compaya.hu: Gamer Café Kft.",
    "Rexhry"
   ],
-  "rank": 7120,
+  "rank": 7121,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 273,
@@ -75898,7 +75898,7 @@
   "designers": [
    "Robin Metz"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 361872,
   "max_players": 2,
@@ -75916,7 +75916,7 @@
   "publishers": [
    "Beaverlicious"
   ],
-  "rank": 18347,
+  "rank": 18348,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 44,
@@ -76529,7 +76529,7 @@
    "Tuna Pamir",
    "Meriç Tanzer"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 363165,
   "max_players": 4,
@@ -76551,7 +76551,7 @@
   "publishers": [
    "Arvis Games Inc."
   ],
-  "rank": 23257,
+  "rank": 23263,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 34,
@@ -76904,7 +76904,7 @@
    "Robert Coelho",
    "Luis Francisco"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 364277,
   "max_players": 5,
@@ -77224,7 +77224,7 @@
    "J.B. Howell",
    "Michael Mihealsick"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 364994,
   "max_players": 5,
@@ -77238,13 +77238,13 @@
   "name": "Tidal Blades: Banner Festival",
   "numcomments": 195,
   "numweights": 22,
-  "owned": 2460,
+  "owned": 2459,
   "playing_time": 45,
   "publishers": [
    "Druid City Games",
    "Lucky Duck Games"
   ],
-  "rank": 4059,
+  "rank": 4061,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 899,
@@ -77678,7 +77678,7 @@
   "designers": [
    "Sean Ross (I)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 365742,
   "max_players": 6,
@@ -77697,10 +77697,10 @@
    "(Web published)",
    "Allplay"
   ],
-  "rank": 3950,
+  "rank": 3949,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 1052,
+  "usersrated": 1053,
   "wanting": 38,
   "weight": 1.812,
   "wishing": 239,
@@ -77933,7 +77933,7 @@
   "designers": [
    "Taylor Reiner"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 366458,
   "max_players": 4,
@@ -77952,13 +77952,13 @@
    "Gotcha Gotcha Games",
    "(Web published)"
   ],
-  "rank": 8810,
+  "rank": 8811,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 174,
   "wanting": 61,
   "weight": 2.0,
-  "wishing": 185,
+  "wishing": 186,
   "year": 2023
  },
  "366488": {
@@ -78464,7 +78464,7 @@
    "Robert Melvin",
    "Shawn Stankewich"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 368017,
   "max_players": 4,
@@ -78475,8 +78475,8 @@
   "min_players": 1,
   "name": "Point City",
   "numcomments": 914,
-  "numweights": 122,
-  "owned": 11658,
+  "numweights": 123,
+  "owned": 11664,
   "playing_time": 30,
   "publishers": [
    "Flatout Games",
@@ -78486,10 +78486,10 @@
   "rank": 1129,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 5463,
+  "usersrated": 5467,
   "wanting": 100,
-  "weight": 1.713,
-  "wishing": 1262,
+  "weight": 1.715,
+  "wishing": 1263,
   "year": 2023
  },
  "368103": {
@@ -79141,7 +79141,7 @@
   "designers": [
    "Wolfgang Werner"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 369084,
   "max_players": 4,
@@ -79159,7 +79159,7 @@
    "(Unknown)",
    "4GAMES"
   ],
-  "rank": 5581,
+  "rank": 5584,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 485,
@@ -79351,7 +79351,7 @@
   "designers": [
    "Taylor Reiner"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 369509,
   "max_players": 4,
@@ -79363,13 +79363,13 @@
   "name": "Of What's Left",
   "numcomments": 60,
   "numweights": 2,
-  "owned": 157,
+  "owned": 156,
   "playing_time": 25,
   "publishers": [
    "(Web published)",
    "Gotcha Gotcha Games"
   ],
-  "rank": 7702,
+  "rank": 7706,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 170,
@@ -79498,7 +79498,7 @@
   "designers": [
    "Jeffrey Neil Bellinger"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 3699,
   "max_players": 8,
@@ -79515,14 +79515,14 @@
   "name": "Killer Bunnies and the Quest for the Magic Carrot",
   "numcomments": 2035,
   "numweights": 495,
-  "owned": 11439,
+  "owned": 11438,
   "playing_time": 45,
   "publishers": [
    "Playroom Entertainment",
    "Edge Entertainment",
    "Kikigagne?"
   ],
-  "rank": 31785,
+  "rank": 31788,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 6075,
@@ -79639,7 +79639,7 @@
   "year": 2023
  },
  "370325": {
-  "average": 7.397,
+  "average": 7.406,
   "categories": [
    "Card Game",
    "Fantasy"
@@ -79648,7 +79648,7 @@
   "designers": [
    "Scott Almes"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 370325,
   "max_players": 2,
@@ -79670,7 +79670,7 @@
   "rank": 6353,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 298,
+  "usersrated": 299,
   "wanting": 49,
   "weight": 1.714,
   "wishing": 242,
@@ -79706,7 +79706,7 @@
   "designers": [
    "Ryan Courtney"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 370598,
   "max_players": 4,
@@ -79725,7 +79725,7 @@
   "name": "Trailblazers: Travel Edition",
   "numcomments": 129,
   "numweights": 9,
-  "owned": 2333,
+  "owned": 2335,
   "playing_time": 30,
   "publishers": [
    "Bitewing Games",
@@ -80400,7 +80400,7 @@
   "designers": [
    "Reiner Knizia"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 372,
   "max_players": 2,
@@ -80413,22 +80413,22 @@
   ],
   "min_players": 2,
   "name": "Schotten Totten",
-  "numcomments": 2521,
+  "numcomments": 2522,
   "numweights": 544,
-  "owned": 25787,
+  "owned": 25793,
   "playing_time": 20,
   "publishers": [
    "ASS Altenburger Spielkarten",
    "IELLO",
    "Bureau de Juegos"
   ],
-  "rank": 444,
+  "rank": 443,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 14809,
+  "usersrated": 14814,
   "wanting": 287,
   "weight": 1.671,
-  "wishing": 2743,
+  "wishing": 2746,
   "year": 1999
  },
  "372198": {
@@ -80964,7 +80964,7 @@
   "designers": [
    "新澤 大樹 (Taiki Shinzawa)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 374024,
   "max_players": 4,
@@ -80973,18 +80973,18 @@
   ],
   "min_players": 3,
   "name": "Fives",
-  "numcomments": 132,
+  "numcomments": 135,
   "numweights": 8,
-  "owned": 871,
+  "owned": 876,
   "playing_time": 40,
   "publishers": [
    "CMYK",
    "倦怠期 (Kentaiki)"
   ],
-  "rank": 5152,
+  "rank": 5143,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 432,
+  "usersrated": 433,
   "wanting": 89,
   "weight": 1.875,
   "wishing": 326,
@@ -81000,7 +81000,7 @@
   "designers": [
    "Takashi Saito"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 374026,
   "max_players": 4,
@@ -81018,7 +81018,7 @@
    "Mandoo Games",
    "SUNNY BIRD"
   ],
-  "rank": 11428,
+  "rank": 11432,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 194,
@@ -81426,7 +81426,7 @@
   "year": 2022
  },
  "374866": {
-  "average": 7.517,
+  "average": 7.515,
   "categories": [
    "Card Game"
   ],
@@ -81434,7 +81434,7 @@
   "designers": [
    "Domi (ドミッチ)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 374866,
   "max_players": 3,
@@ -81443,22 +81443,22 @@
   ],
   "min_players": 3,
   "name": "Robotrick",
-  "numcomments": 222,
+  "numcomments": 223,
   "numweights": 28,
-  "owned": 1779,
+  "owned": 1780,
   "playing_time": 30,
   "publishers": [
    "The Game Gallery Works",
    "Explor8",
    "Korokorodou"
   ],
-  "rank": 2741,
+  "rank": 2739,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 993,
+  "usersrated": 996,
   "wanting": 122,
   "weight": 1.929,
-  "wishing": 466,
+  "wishing": 468,
   "year": 2020
  },
  "374868": {
@@ -81708,7 +81708,7 @@
    "Alex Foster",
    "Eric Foster"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 375370,
   "max_players": 6,
@@ -81728,7 +81728,7 @@
   "publishers": [
    "Outset Media"
   ],
-  "rank": 21431,
+  "rank": 21436,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 36,
@@ -81845,7 +81845,7 @@
   "year": 2025
  },
  "375616": {
-  "average": 6.71,
+  "average": 6.711,
   "categories": [
    "Card Game",
    "Mythology"
@@ -81854,7 +81854,7 @@
   "designers": [
    "Art Casey"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 375616,
   "max_players": 2,
@@ -81872,13 +81872,13 @@
   "publishers": [
    "Envy Born Games"
   ],
-  "rank": 10501,
+  "rank": 10464,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 321,
+  "usersrated": 322,
   "wanting": 23,
   "weight": 1.5,
-  "wishing": 307,
+  "wishing": 306,
   "year": 2024
  },
  "3758": {
@@ -83620,7 +83620,7 @@
   "designers": [
    "Scott Nelson"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 379609,
   "max_players": 4,
@@ -83696,7 +83696,7 @@
   "designers": [
    "Thomas Dupont"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 379629,
   "max_players": 4,
@@ -83708,9 +83708,9 @@
   ],
   "min_players": 2,
   "name": "Knarr",
-  "numcomments": 1280,
+  "numcomments": 1281,
   "numweights": 242,
-  "owned": 14722,
+  "owned": 14729,
   "playing_time": 30,
   "publishers": [
    "Bombyx",
@@ -83720,10 +83720,10 @@
   "rank": 483,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 9183,
+  "usersrated": 9189,
   "wanting": 371,
   "weight": 1.913,
-  "wishing": 3227,
+  "wishing": 3233,
   "year": 2023
  },
  "379753": {
@@ -83737,7 +83737,7 @@
   "designers": [
    "Steven Ungaro"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 379753,
   "max_players": 5,
@@ -83754,13 +83754,13 @@
    "(Web published)",
    "Baron Jon Games"
   ],
-  "rank": 17430,
+  "rank": 17429,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 48,
-  "wanting": 18,
+  "wanting": 17,
   "weight": 2.0,
-  "wishing": 70,
+  "wishing": 69,
   "year": 2025
  },
  "379762": {
@@ -84036,7 +84036,7 @@
    "Jeff Morrow",
    "Sam Waller"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 380868,
   "max_players": 5,
@@ -84055,7 +84055,7 @@
   "publishers": [
    "SlugFest Games"
   ],
-  "rank": 11255,
+  "rank": 11256,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 90,
@@ -84140,7 +84140,7 @@
    "Kevin Peláez",
    "Tirso Virgós"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 381249,
   "max_players": 6,
@@ -84151,9 +84151,9 @@
   ],
   "min_players": 3,
   "name": "Rebel Princess",
-  "numcomments": 634,
+  "numcomments": 635,
   "numweights": 87,
-  "owned": 7854,
+  "owned": 7857,
   "playing_time": 40,
   "publishers": [
    "Zombi Paella",
@@ -84163,10 +84163,10 @@
   "rank": 1004,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 4175,
+  "usersrated": 4177,
   "wanting": 125,
   "weight": 1.862,
-  "wishing": 1459,
+  "wishing": 1462,
   "year": 2023
  },
  "381278": {
@@ -84181,7 +84181,7 @@
    "Maxime Rambourg",
    "Théo Rivière"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 381278,
   "max_players": 2,
@@ -84197,7 +84197,7 @@
   "name": "Dracula vs Van Helsing",
   "numcomments": 501,
   "numweights": 96,
-  "owned": 6414,
+  "owned": 6416,
   "playing_time": 45,
   "publishers": [
    "Mandoo Games",
@@ -84350,7 +84350,7 @@
   "designers": [
    "Sarah Shipp"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 381790,
   "max_players": 6,
@@ -84370,7 +84370,7 @@
    "Tabletop Tycoon Inc.",
    "Corax Games"
   ],
-  "rank": 5547,
+  "rank": 5548,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 680,
@@ -84507,7 +84507,7 @@
   "designers": [
    "Seiji Kanai"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 38194,
   "max_players": 6,
@@ -84780,7 +84780,7 @@
    "Alara Cameron",
    "Travis R. Chance"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 382804,
   "max_players": 4,
@@ -84800,7 +84800,7 @@
    "Grey Fox Games",
    "Corax Games"
   ],
-  "rank": 13295,
+  "rank": 13298,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 87,
@@ -85092,7 +85092,7 @@
   "year": 2026
  },
  "383109": {
-  "average": 7.058,
+  "average": 7.059,
   "categories": [
    "Card Game",
    "Fantasy"
@@ -85101,7 +85101,7 @@
   "designers": [
    "Michael Menzel"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 383109,
   "max_players": 4,
@@ -85114,20 +85114,20 @@
   "name": "Dragonkeepers",
   "numcomments": 356,
   "numweights": 54,
-  "owned": 5029,
+  "owned": 5030,
   "playing_time": 20,
   "publishers": [
    "KOSMOS",
    "999 Games",
    "Devir"
   ],
-  "rank": 2194,
+  "rank": 2190,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 2141,
+  "usersrated": 2144,
   "wanting": 69,
   "weight": 1.963,
-  "wishing": 691,
+  "wishing": 692,
   "year": 2023
  },
  "383117": {
@@ -85347,7 +85347,7 @@
   "designers": [
    "かぶきけんいち (Kenichi Kabuki)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 383412,
   "max_players": 6,
@@ -85365,7 +85365,7 @@
    "Game Nowa",
    "Musoka Studio"
   ],
-  "rank": 14102,
+  "rank": 14104,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 102,
@@ -85383,7 +85383,7 @@
   "designers": [
    "Matthias Cramer"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 383450,
   "max_players": 5,
@@ -85400,7 +85400,7 @@
   "publishers": [
    "Allplay"
   ],
-  "rank": 8211,
+  "rank": 8212,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 477,
@@ -85428,7 +85428,7 @@
   "designers": [
    "Masato Uesugi"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 383452,
   "max_players": 4,
@@ -85438,7 +85438,7 @@
   ],
   "min_players": 2,
   "name": "Lunar",
-  "numcomments": 177,
+  "numcomments": 176,
   "numweights": 16,
   "owned": 1916,
   "playing_time": 20,
@@ -85472,7 +85472,7 @@
   "designers": [
    "Jon Barron"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 383701,
   "max_players": 6,
@@ -85484,19 +85484,19 @@
   "name": "Tricky Time Crisis",
   "numcomments": 120,
   "numweights": 8,
-  "owned": 992,
+  "owned": 993,
   "playing_time": 45,
   "publishers": [
    "Baron Jon Games",
    "Musoka Studio"
   ],
-  "rank": 5120,
+  "rank": 5122,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 500,
-  "wanting": 62,
+  "wanting": 63,
   "weight": 1.875,
-  "wishing": 265,
+  "wishing": 267,
   "year": 2023
  },
  "383791": {
@@ -85509,7 +85509,7 @@
   "designers": [
    "URiO"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 383791,
   "max_players": 5,
@@ -85520,7 +85520,7 @@
   "name": "Savage Bowl",
   "numcomments": 70,
   "numweights": 3,
-  "owned": 411,
+  "owned": 413,
   "playing_time": 30,
   "publishers": [
    "ぶれけけゲームズ (Brekeke Games)",
@@ -85533,7 +85533,7 @@
   "usersrated": 203,
   "wanting": 81,
   "weight": 1.667,
-  "wishing": 312,
+  "wishing": 311,
   "year": 2023
  },
  "384119": {
@@ -85852,7 +85852,7 @@
    "Johannes Goupy",
    "Corentin Lebrat"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 385761,
   "max_players": 6,
@@ -85869,8 +85869,8 @@
   "min_players": 2,
   "name": "Faraway",
   "numcomments": 2650,
-  "numweights": 538,
-  "owned": 36333,
+  "numweights": 539,
+  "owned": 36347,
   "playing_time": 25,
   "publishers": [
    "Catch Up Games",
@@ -85880,10 +85880,10 @@
   "rank": 254,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 20725,
+  "usersrated": 20738,
   "wanting": 383,
-  "weight": 1.95,
-  "wishing": 4783,
+  "weight": 1.952,
+  "wishing": 4787,
   "year": 2023
  },
  "385947": {
@@ -86380,7 +86380,7 @@
   "designers": [
    "Jonathan Cox"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 387015,
   "max_players": 5,
@@ -86397,7 +86397,7 @@
   "publishers": [
    "Little Dog Games"
   ],
-  "rank": 6707,
+  "rank": 6708,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 308,
@@ -86944,7 +86944,7 @@
   "year": 2023
  },
  "388720": {
-  "average": 6.907,
+  "average": 6.924,
   "categories": [
    "Card Game"
   ],
@@ -86952,7 +86952,7 @@
   "designers": [
    "Geonil"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 388720,
   "max_players": 2,
@@ -86968,7 +86968,7 @@
   "publishers": [
    "Schemers"
   ],
-  "rank": 11963,
+  "rank": 11883,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 120,
@@ -87621,7 +87621,7 @@
   "designers": [
    "Daniel Newman"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 391985,
   "max_players": 6,
@@ -87632,13 +87632,13 @@
   "name": "Enemy Anemone",
   "numcomments": 105,
   "numweights": 8,
-  "owned": 652,
+  "owned": 651,
   "playing_time": 40,
   "publishers": [
    "New Mill Industries",
    "Playte"
   ],
-  "rank": 8072,
+  "rank": 8074,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 339,
@@ -88500,7 +88500,7 @@
   "year": 2023
  },
  "394691": {
-  "average": 7.285,
+  "average": 7.281,
   "categories": [
    "Card Game",
    "Renaissance"
@@ -88509,7 +88509,7 @@
   "designers": [
    "Carol LaGrow"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 394691,
   "max_players": 4,
@@ -88521,16 +88521,16 @@
   "name": "The Six of VIII",
   "numcomments": 129,
   "numweights": 6,
-  "owned": 1098,
+  "owned": 1102,
   "playing_time": 60,
   "publishers": [
    "New Mill Industries",
    "25th Century Games"
   ],
-  "rank": 5897,
+  "rank": 5885,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 354,
+  "usersrated": 356,
   "wanting": 80,
   "weight": 2.0,
   "wishing": 359,
@@ -88952,7 +88952,7 @@
   "designers": [
    "Christian Kudahl"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 396091,
   "max_players": 2,
@@ -88964,14 +88964,14 @@
   ],
   "min_players": 2,
   "name": "Heroes for Sale",
-  "numcomments": 55,
+  "numcomments": 56,
   "numweights": 11,
-  "owned": 704,
+  "owned": 705,
   "playing_time": 20,
   "publishers": [
    "KOSMOS"
   ],
-  "rank": 7584,
+  "rank": 7587,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 274,
@@ -89025,7 +89025,7 @@
   "year": 1968
  },
  "396332": {
-  "average": 6.791,
+  "average": 6.792,
   "categories": [
    "Card Game",
    "Racing",
@@ -89035,7 +89035,7 @@
   "designers": [
    "Chris Handy (I)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 396332,
   "max_players": 4,
@@ -89056,13 +89056,13 @@
    "Perplext",
    "Matagot"
   ],
-  "rank": 10405,
+  "rank": 10365,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 176,
+  "usersrated": 177,
   "wanting": 22,
   "weight": 2.0,
-  "wishing": 134,
+  "wishing": 135,
   "year": 2024
  },
  "396333": {
@@ -89081,7 +89081,7 @@
   "designers": [
    "Chris Handy (I)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 396333,
   "max_players": 3,
@@ -89096,13 +89096,13 @@
   "name": "YET",
   "numcomments": 25,
   "numweights": 5,
-  "owned": 591,
+  "owned": 592,
   "playing_time": 30,
   "publishers": [
    "Perplext",
    "Matagot"
   ],
-  "rank": 21757,
+  "rank": 21764,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 79,
@@ -89123,7 +89123,7 @@
    "John Brieger",
    "Chris Handy (I)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 396334,
   "max_players": 4,
@@ -89145,13 +89145,13 @@
    "Perplext",
    "Matagot"
   ],
-  "rank": 15238,
+  "rank": 15244,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 112,
   "wanting": 7,
   "weight": 2.0,
-  "wishing": 55,
+  "wishing": 54,
   "year": 2024
  },
  "396337": {
@@ -89209,7 +89209,7 @@
    "Kate Bertram",
    "Kevin Bertram"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 396341,
   "max_players": 4,
@@ -89322,7 +89322,7 @@
   "designers": [
    "Dan Cassar"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 396648,
   "max_players": 4,
@@ -89877,7 +89877,7 @@
   "designers": [
    "Markus W. Leon"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 398772,
   "max_players": 4,
@@ -89894,7 +89894,7 @@
   "publishers": [
    "Zoch Verlag"
   ],
-  "rank": 14703,
+  "rank": 14704,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 189,
@@ -91039,7 +91039,7 @@
   "designers": [
    "Masato Uesugi"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 402207,
   "max_players": 5,
@@ -91052,7 +91052,7 @@
   "name": "YRO",
   "numcomments": 192,
   "numweights": 35,
-  "owned": 2067,
+  "owned": 2071,
   "playing_time": 30,
   "publishers": [
    "Studio Supernova",
@@ -91065,7 +91065,7 @@
   "usersrated": 1320,
   "wanting": 77,
   "weight": 1.943,
-  "wishing": 621,
+  "wishing": 618,
   "year": 2024
  },
  "402261": {
@@ -91441,7 +91441,7 @@
   "designers": [
    "Paco Yanez"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 402674,
   "max_players": 5,
@@ -91454,17 +91454,17 @@
   "name": "All Aboard!",
   "numcomments": 65,
   "numweights": 8,
-  "owned": 1047,
+  "owned": 1048,
   "playing_time": 20,
   "publishers": [
    "Devir",
    "999 Games",
    "GaGa Games"
   ],
-  "rank": 7216,
+  "rank": 7195,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 334,
+  "usersrated": 335,
   "wanting": 15,
   "weight": 1.625,
   "wishing": 125,
@@ -92228,7 +92228,7 @@
    "Fukutarou",
    "Yozaemon Matumoto (松本与左衛門)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 405460,
   "max_players": 5,
@@ -92248,10 +92248,10 @@
    "Jelly Monster",
    "Musoka Studio"
   ],
-  "rank": 7030,
+  "rank": 7025,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 307,
+  "usersrated": 308,
   "wanting": 21,
   "weight": 2.0,
   "wishing": 106,
@@ -92455,7 +92455,7 @@
   "designers": [
    "ましかまる (Mashikamaru)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 406238,
   "max_players": 4,
@@ -92471,7 +92471,7 @@
   "publishers": [
    "ましかまる (Mashika)"
   ],
-  "rank": 13337,
+  "rank": 13342,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 63,
@@ -92501,7 +92501,7 @@
   "designers": [
    "Marc André"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 406291,
   "max_players": 4,
@@ -92515,16 +92515,16 @@
   "name": "스플렌더: Pokémon (Splendor: Pokémon)",
   "numcomments": 355,
   "numweights": 55,
-  "owned": 4465,
+  "owned": 4468,
   "playing_time": 30,
   "publishers": [
    "Korea Boardgames",
    "Space Cowboys"
   ],
-  "rank": 1181,
+  "rank": 1182,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 2096,
+  "usersrated": 2097,
   "wanting": 203,
   "weight": 1.855,
   "wishing": 898,
@@ -92540,7 +92540,7 @@
   "designers": [
    "Thomas Sing"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 406299,
   "max_players": 5,
@@ -92555,14 +92555,14 @@
   "name": "The Crew: Family Adventure",
   "numcomments": 105,
   "numweights": 5,
-  "owned": 1658,
+  "owned": 1660,
   "playing_time": 20,
   "publishers": [
    "KOSMOS",
    "Black Sea Games",
    "Galakta"
   ],
-  "rank": 12832,
+  "rank": 12836,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 381,
@@ -92580,7 +92580,7 @@
   "designers": [
    "Reiner Knizia"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 406320,
   "max_players": 6,
@@ -92598,7 +92598,7 @@
    "999 Games",
    "Fractal Juegos"
   ],
-  "rank": 7772,
+  "rank": 7775,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 318,
@@ -92787,7 +92787,7 @@
    "Robin Karlsson",
    "Tobias Nordin"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 406852,
   "max_players": 5,
@@ -92806,7 +92806,7 @@
   "publishers": [
    "(Self-Published)"
   ],
-  "rank": 10625,
+  "rank": 10627,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 167,
@@ -92851,7 +92851,7 @@
   "designers": [
    "Takashi Saito"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 407173,
   "max_players": 4,
@@ -92863,14 +92863,14 @@
   "name": "LOOP",
   "numcomments": 30,
   "numweights": 2,
-  "owned": 311,
+  "owned": 312,
   "playing_time": 15,
   "publishers": [
    "BrainBrainGames",
    "Broadway Toys LTD",
    "Mandoo Games"
   ],
-  "rank": 10628,
+  "rank": 10630,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 126,
@@ -92942,7 +92942,7 @@
   "designers": [
    "Hisashi Hayashi"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 407581,
   "max_players": 5,
@@ -92960,7 +92960,7 @@
    "OKAZU Brand",
    "Hasbro"
   ],
-  "rank": 9233,
+  "rank": 9235,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 234,
@@ -93223,7 +93223,7 @@
    "Andrew Sheerin",
    "Andrew Tompkins"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 40871,
   "max_players": 4,
@@ -93243,7 +93243,7 @@
    "Esticorp",
    "Exile Game Studio"
   ],
-  "rank": 30195,
+  "rank": 30197,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 401,
@@ -93332,7 +93332,7 @@
   "year": 2024
  },
  "408828": {
-  "average": 7.465,
+  "average": 7.457,
   "categories": [
    "Card Game",
    "Print & Play",
@@ -93344,7 +93344,7 @@
    "Danny Devine",
    "Paul Kluka"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 408828,
   "max_players": 4,
@@ -93360,12 +93360,12 @@
   "name": "Casinopolis",
   "numcomments": 103,
   "numweights": 11,
-  "owned": 1257,
+  "owned": 1258,
   "playing_time": 15,
   "publishers": [
    "Button Shy"
   ],
-  "rank": 6868,
+  "rank": 6889,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 245,
@@ -94187,7 +94187,7 @@
   "designers": [
    "Spencer Lloyd Thomas"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 410580,
   "max_players": 2,
@@ -94209,7 +94209,7 @@
   "publishers": [
    "Play Monkey Games"
   ],
-  "rank": 16562,
+  "rank": 16566,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 70,
@@ -94493,7 +94493,7 @@
    "Connor Hair",
    "Alex Meader"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 411373,
   "max_players": 4,
@@ -94513,7 +94513,7 @@
   "publishers": [
    "Neuroscape LLC"
   ],
-  "rank": 17790,
+  "rank": 17794,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 41,
@@ -94839,7 +94839,7 @@
   "designers": [
    "Ted Alspach"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 412381,
   "max_players": 6,
@@ -94857,7 +94857,7 @@
    "4GAMES",
    "IFROM Games"
   ],
-  "rank": 11656,
+  "rank": 11660,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 302,
@@ -95282,7 +95282,7 @@
   "designers": [
    "Hartwig Jakubik"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 413397,
   "max_players": 6,
@@ -95299,7 +95299,7 @@
   "publishers": [
    "Nürnberger-Spielkarten-Verlag"
   ],
-  "rank": 19582,
+  "rank": 19586,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 90,
@@ -95596,7 +95596,7 @@
   "designers": [
    "Mike Petchey"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 413838,
   "max_players": 5,
@@ -95612,7 +95612,7 @@
   "publishers": [
    "Huff No More"
   ],
-  "rank": 13355,
+  "rank": 13360,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 118,
@@ -95759,7 +95759,7 @@
   "designers": [
    "Christopher Wray"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 414302,
   "max_players": 5,
@@ -95771,20 +95771,20 @@
   "name": "Xylotar",
   "numcomments": 183,
   "numweights": 18,
-  "owned": 1630,
+  "owned": 1631,
   "playing_time": 30,
   "publishers": [
    "Bézier Games",
    "4GAMES",
    "Mosaico Jogos"
   ],
-  "rank": 4412,
+  "rank": 4411,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 795,
+  "usersrated": 796,
   "wanting": 45,
   "weight": 1.833,
-  "wishing": 236,
+  "wishing": 237,
   "year": 2024
  },
  "414318": {
@@ -96169,7 +96169,7 @@
   "designers": [
    "Dylan Coyle"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 414944,
   "max_players": 4,
@@ -96190,7 +96190,7 @@
   "publishers": [
    "Charming Games Collective"
   ],
-  "rank": 12674,
+  "rank": 12675,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 169,
@@ -96209,7 +96209,7 @@
   "year": 1983
  },
  "415108": {
-  "average": 7.173,
+  "average": 7.175,
   "categories": [
    "Card Game"
   ],
@@ -96217,7 +96217,7 @@
   "designers": [
    "Shreesh Bhat"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 415108,
   "max_players": 2,
@@ -96235,11 +96235,11 @@
    "(Web published)",
    "Little Dog Games"
   ],
-  "rank": 5564,
+  "rank": 5561,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 438,
-  "wanting": 42,
+  "wanting": 41,
   "weight": 1.643,
   "wishing": 221,
   "year": 2025
@@ -96317,7 +96317,7 @@
    "David Harding (II)",
    "Matt Sims"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 415472,
   "max_players": 2,
@@ -96328,20 +96328,20 @@
   "name": "Tango",
   "numcomments": 86,
   "numweights": 6,
-  "owned": 839,
+  "owned": 840,
   "playing_time": 30,
   "publishers": [
    "Grail Games",
    "JELLY JELLY GAMES",
    "Maldito Games"
   ],
-  "rank": 7839,
+  "rank": 7840,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 245,
   "wanting": 18,
   "weight": 1.5,
-  "wishing": 163,
+  "wishing": 162,
   "year": 2024
  },
  "41582": {
@@ -96451,7 +96451,7 @@
   "designers": [
    "Taylor Reiner"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 415981,
   "max_players": 5,
@@ -96462,16 +96462,16 @@
   ],
   "min_players": 2,
   "name": "Seers Catalog",
-  "numcomments": 232,
+  "numcomments": 231,
   "numweights": 19,
-  "owned": 2249,
+  "owned": 2250,
   "playing_time": 45,
   "publishers": [
    "Bézier Games",
    "4GAMES",
    "IFROM Games"
   ],
-  "rank": 4055,
+  "rank": 4058,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 930,
@@ -96824,7 +96824,7 @@
    "Grégory Grard",
    "Mathieu Roussel"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 416851,
   "max_players": 5,
@@ -96837,9 +96837,9 @@
   ],
   "min_players": 2,
   "name": "Castle Combo",
-  "numcomments": 2141,
-  "numweights": 450,
-  "owned": 30133,
+  "numcomments": 2143,
+  "numweights": 451,
+  "owned": 30151,
   "playing_time": 25,
   "publishers": [
    "Catch Up Games",
@@ -96849,10 +96849,10 @@
   "rank": 195,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 17804,
-  "wanting": 424,
+  "usersrated": 17817,
+  "wanting": 425,
   "weight": 1.738,
-  "wishing": 4713,
+  "wishing": 4714,
   "year": 2024
  },
  "416952": {
@@ -96864,7 +96864,7 @@
   "designers": [
    "Arthur Lacerda"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 416952,
   "max_players": 5,
@@ -96882,7 +96882,7 @@
    "Samba Estudios",
    "BoardM Factory"
   ],
-  "rank": 13573,
+  "rank": 13575,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 146,
@@ -96919,7 +96919,7 @@
   "year": 2009
  },
  "417224": {
-  "average": 6.834,
+  "average": 6.831,
   "categories": [
    "Card Game"
   ],
@@ -96927,7 +96927,7 @@
   "designers": [
    "Michael Orion"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 417224,
   "max_players": 5,
@@ -96946,11 +96946,11 @@
    "Rolling Wizards Studio",
    "Arcane Wonders"
   ],
-  "rank": 8828,
+  "rank": 8823,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 273,
-  "wanting": 36,
+  "usersrated": 274,
+  "wanting": 37,
   "weight": 2.0,
   "wishing": 150,
   "year": 2024
@@ -97383,7 +97383,7 @@
   "designers": [
    "Michael Orion"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 418388,
   "max_players": 4,
@@ -97405,7 +97405,7 @@
   "publishers": [
    "Rolling Wizards Studio"
   ],
-  "rank": 14366,
+  "rank": 14368,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 159,
@@ -97483,7 +97483,7 @@
    "Kevin Peláez",
    "Tirso Virgós"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 418556,
   "max_players": 6,
@@ -97496,7 +97496,7 @@
   "name": "Rebel Princess: Deluxe Edition",
   "numcomments": 387,
   "numweights": 33,
-  "owned": 5496,
+  "owned": 5499,
   "playing_time": 45,
   "publishers": [
    "Bézier Games",
@@ -97506,10 +97506,10 @@
   "rank": 0,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 1940,
+  "usersrated": 1941,
   "wanting": 106,
   "weight": 1.818,
-  "wishing": 629,
+  "wishing": 630,
   "year": 2024
  },
  "418731": {
@@ -97791,7 +97791,7 @@
   "designers": [
    "Friedemann Friese"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 419195,
   "max_players": 5,
@@ -97801,20 +97801,20 @@
   ],
   "min_players": 3,
   "name": "Fishing",
-  "numcomments": 690,
+  "numcomments": 691,
   "numweights": 67,
-  "owned": 8113,
+  "owned": 8118,
   "playing_time": 60,
   "publishers": [
    "2F-Spiele",
    "2Tomatoes Games",
    "999 Games"
   ],
-  "rank": 1216,
+  "rank": 1215,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 4021,
-  "wanting": 172,
+  "usersrated": 4024,
+  "wanting": 173,
   "weight": 1.866,
   "wishing": 1188,
   "year": 2024
@@ -97856,7 +97856,7 @@
   "designers": [
    "Geonil"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 419416,
   "max_players": 2,
@@ -97867,20 +97867,20 @@
   "name": "The Phantom of the Opera",
   "numcomments": 59,
   "numweights": 6,
-  "owned": 690,
+  "owned": 693,
   "playing_time": 15,
   "publishers": [
    "Korea Boardgames",
    "Schemers",
    "25th Century Games"
   ],
-  "rank": 10006,
+  "rank": 10010,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 179,
   "wanting": 26,
   "weight": 1.833,
-  "wishing": 195,
+  "wishing": 196,
   "year": 2024
  },
  "419536": {
@@ -97951,7 +97951,7 @@
    "Marvin Hegen",
    "Christian Kudahl"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 419645,
   "max_players": 2,
@@ -97971,13 +97971,13 @@
    "Devir",
    "Game Harbor"
   ],
-  "rank": 4683,
+  "rank": 4685,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 331,
   "wanting": 27,
   "weight": 1.833,
-  "wishing": 142,
+  "wishing": 143,
   "year": 2025
  },
  "419662": {
@@ -98217,7 +98217,7 @@
    "Kevin Peláez",
    "Tirso Virgós"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 420017,
   "max_players": 6,
@@ -98237,7 +98237,7 @@
    "Bohemian Games",
    "Gam'inBIZ"
   ],
-  "rank": 4456,
+  "rank": 4457,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 529,
@@ -98557,7 +98557,7 @@
   "year": 2026
  },
  "420385": {
-  "average": 6.578,
+  "average": 6.577,
   "categories": [
    "Card Game"
   ],
@@ -98565,7 +98565,7 @@
   "designers": [
    "Geonil"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 420385,
   "max_players": 2,
@@ -98578,17 +98578,17 @@
   "name": "The Yellow House",
   "numcomments": 163,
   "numweights": 14,
-  "owned": 1078,
+  "owned": 1080,
   "playing_time": 30,
   "publishers": [
    "Mandoo Games",
    "25th Century Games",
    "Geronimo Games"
   ],
-  "rank": 5953,
+  "rank": 5954,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 671,
+  "usersrated": 672,
   "wanting": 73,
   "weight": 1.571,
   "wishing": 430,
@@ -98915,7 +98915,7 @@
   "year": 2025
  },
  "420766": {
-  "average": 6.638,
+  "average": 6.639,
   "categories": [
    "Card Game"
   ],
@@ -98923,7 +98923,7 @@
   "designers": [
    "宮野 華也 (Kaya Miyano)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 420766,
   "max_players": 5,
@@ -98939,10 +98939,10 @@
   "publishers": [
    "Mob+ (Mob Plus)"
   ],
-  "rank": 9903,
+  "rank": 9902,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 229,
+  "usersrated": 230,
   "wanting": 29,
   "weight": 1.75,
   "wishing": 167,
@@ -99030,7 +99030,7 @@
   "year": 2024
  },
  "420862": {
-  "average": 7.035,
+  "average": 7.033,
   "categories": [
    "Card Game",
    "Deduction"
@@ -99039,7 +99039,7 @@
   "designers": [
    "新澤 大樹 (Taiki Shinzawa)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 420862,
   "max_players": 5,
@@ -99051,20 +99051,20 @@
   "name": "LUZ",
   "numcomments": 193,
   "numweights": 25,
-  "owned": 2057,
+  "owned": 2061,
   "playing_time": 30,
   "publishers": [
    "IELLO",
    "999 Games",
    "GaGa Games"
   ],
-  "rank": 3323,
+  "rank": 3326,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 1127,
+  "usersrated": 1129,
   "wanting": 62,
   "weight": 1.72,
-  "wishing": 425,
+  "wishing": 424,
   "year": 2024
  },
  "420891": {
@@ -99076,7 +99076,7 @@
   "designers": [
    "新澤 大樹 (Taiki Shinzawa)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 420891,
   "max_players": 4,
@@ -99093,7 +99093,7 @@
   "publishers": [
    "倦怠期 (Kentaiki)"
   ],
-  "rank": 10712,
+  "rank": 10715,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 103,
@@ -99219,7 +99219,7 @@
    "Susumu Kawasaki",
    "場咲工(Basaki Takumi)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 420932,
   "max_players": 4,
@@ -99231,13 +99231,13 @@
   "name": "Trick Stakes",
   "numcomments": 50,
   "numweights": 3,
-  "owned": 311,
+  "owned": 312,
   "playing_time": 30,
   "publishers": [
    "Kawasaki Factory",
    "Musoka Studio"
   ],
-  "rank": 12651,
+  "rank": 12654,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 102,
@@ -100097,7 +100097,7 @@
   "designers": [
    "Shay Becca Cooper"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 422055,
   "max_players": 5,
@@ -100365,7 +100365,7 @@
   "year": 0
  },
  "422368": {
-  "average": 6.961,
+  "average": 6.95,
   "categories": [
    "Abstract Strategy",
    "Card Game"
@@ -100375,7 +100375,7 @@
    "David Karesh",
    "Srinivas Vasudevan"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 422368,
   "max_players": 2,
@@ -100393,10 +100393,10 @@
   "publishers": [
    "New Mill Industries"
   ],
-  "rank": 9405,
+  "rank": 9423,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 181,
+  "usersrated": 182,
   "wanting": 22,
   "weight": 1.857,
   "wishing": 122,
@@ -100682,7 +100682,7 @@
   "designers": [
    "John Gordon"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 422685,
   "max_players": 5,
@@ -100702,12 +100702,12 @@
   "name": "Dogs With Jobs",
   "numcomments": 126,
   "numweights": 6,
-  "owned": 738,
+  "owned": 739,
   "playing_time": 30,
   "publishers": [
    "Lab 380"
   ],
-  "rank": 10434,
+  "rank": 10436,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 260,
@@ -100755,7 +100755,7 @@
   "designers": [
    "Scott Courlander"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 422850,
   "max_players": 6,
@@ -100777,7 +100777,7 @@
   "publishers": [
    "Scorelander Games"
   ],
-  "rank": 11901,
+  "rank": 11902,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 82,
@@ -100976,7 +100976,7 @@
   "designers": [
    "Martin Wallace"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 423307,
   "max_players": 5,
@@ -100995,7 +100995,7 @@
   "publishers": [
    "Wallace Designs"
   ],
-  "rank": 9021,
+  "rank": 9023,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 314,
@@ -101133,7 +101133,7 @@
   "year": 2024
  },
  "423432": {
-  "average": 7.271,
+  "average": 7.268,
   "categories": [
    "Card Game",
    "Pirates"
@@ -101142,7 +101142,7 @@
   "designers": [
    "Stefan Dorra"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 423432,
   "max_players": 6,
@@ -101157,24 +101157,24 @@
   "name": "Skull Queen",
   "numcomments": 147,
   "numweights": 16,
-  "owned": 1467,
+  "owned": 1468,
   "playing_time": 30,
   "publishers": [
    "Schmidt Spiele",
    "Playte",
    "Popcorn Games"
   ],
-  "rank": 3900,
+  "rank": 3907,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 708,
+  "usersrated": 709,
   "wanting": 88,
   "weight": 1.688,
   "wishing": 301,
   "year": 2024
  },
  "423517": {
-  "average": 7.008,
+  "average": 7.009,
   "categories": [
    "Card Game",
    "Fantasy"
@@ -101183,7 +101183,7 @@
   "designers": [
    "Joe Hout"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 423517,
   "max_players": 6,
@@ -101194,9 +101194,9 @@
   ],
   "min_players": 2,
   "name": "3 Chapters",
-  "numcomments": 454,
+  "numcomments": 453,
   "numweights": 80,
-  "owned": 5869,
+  "owned": 5870,
   "playing_time": 30,
   "publishers": [
    "AMIGO",
@@ -101206,8 +101206,8 @@
   "rank": 1889,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 2902,
-  "wanting": 84,
+  "usersrated": 2904,
+  "wanting": 83,
   "weight": 1.675,
   "wishing": 822,
   "year": 2024
@@ -101482,7 +101482,7 @@
   "designers": [
    "Rob Newton"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 423816,
   "max_players": 5,
@@ -101499,7 +101499,7 @@
   "publishers": [
    "Coin Flip Games"
   ],
-  "rank": 12199,
+  "rank": 12201,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 109,
@@ -101894,7 +101894,7 @@
   "designers": [
    "Reiner Knizia"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 424515,
   "max_players": 2,
@@ -102894,7 +102894,7 @@
   "year": 2024
  },
  "425560": {
-  "average": 7.32,
+  "average": 7.319,
   "categories": [
    "Card Game",
    "City Building",
@@ -102904,7 +102904,7 @@
   "designers": [
    "Florian Grenier"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 425560,
   "max_players": 4,
@@ -102916,20 +102916,20 @@
   "name": "Strange World Above the Clouds",
   "numcomments": 146,
   "numweights": 27,
-  "owned": 2382,
+  "owned": 2383,
   "playing_time": 20,
   "publishers": [
    "GRRRE Games",
    "Board Game Circus",
    "Gémklub"
   ],
-  "rank": 3375,
+  "rank": 3374,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 913,
+  "usersrated": 914,
   "wanting": 57,
   "weight": 1.926,
-  "wishing": 521,
+  "wishing": 522,
   "year": 2024
  },
  "425593": {
@@ -102994,7 +102994,7 @@
   "designers": [
    "Chris Cieslik"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 425724,
   "max_players": 2,
@@ -103614,7 +103614,7 @@
   "designers": [
    "Jon Barron"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 426603,
   "max_players": 5,
@@ -103626,12 +103626,12 @@
   "name": "Tip of the Diceberg",
   "numcomments": 24,
   "numweights": 2,
-  "owned": 211,
+  "owned": 212,
   "playing_time": 60,
   "publishers": [
    "Baron Jon Games"
   ],
-  "rank": 19989,
+  "rank": 19993,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 56,
@@ -104059,7 +104059,7 @@
   "designers": [
    "Isaac Vega"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 427292,
   "max_players": 4,
@@ -104081,13 +104081,13 @@
    "Rose Gauntlet Entertainment",
    "Dice&Bones"
   ],
-  "rank": 20630,
+  "rank": 20632,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 47,
   "wanting": 11,
   "weight": 1.5,
-  "wishing": 75,
+  "wishing": 74,
   "year": 2026
  },
  "427293": {
@@ -104479,7 +104479,7 @@
   "designers": [
    "David Cheng (II)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 427904,
   "max_players": 4,
@@ -104497,7 +104497,7 @@
    "Taiwan Boardgame Design",
    "Clueless Games"
   ],
-  "rank": 12449,
+  "rank": 12450,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 115,
@@ -105074,7 +105074,7 @@
   "designers": [
    "Taylor Reiner"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 428538,
   "max_players": 6,
@@ -105086,7 +105086,7 @@
   "name": "Zoo and More",
   "numcomments": 36,
   "numweights": 1,
-  "owned": 378,
+  "owned": 379,
   "playing_time": 125,
   "publishers": [
    "Gotcha Gotcha Games"
@@ -105526,7 +105526,7 @@
   "designers": [
    "Bryan Bornmueller"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 429293,
   "max_players": 4,
@@ -105538,9 +105538,9 @@
   ],
   "min_players": 1,
   "name": "The Lord of the Rings: The Fellowship of the Ring – Trick-Taking Game",
-  "numcomments": 1739,
-  "numweights": 243,
-  "owned": 31497,
+  "numcomments": 1741,
+  "numweights": 244,
+  "owned": 31533,
   "playing_time": 20,
   "publishers": [
    "Office Dog",
@@ -105550,10 +105550,10 @@
   "rank": 118,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 12597,
-  "wanting": 401,
+  "usersrated": 12618,
+  "wanting": 402,
   "weight": 1.93,
-  "wishing": 4405,
+  "wishing": 4410,
   "year": 2025
  },
  "429329": {
@@ -105820,7 +105820,7 @@
   "designers": [
    "Aaron Weissblum"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 429491,
   "max_players": 6,
@@ -105853,7 +105853,7 @@
   "year": 2025
  },
  "429508": {
-  "average": 6.602,
+  "average": 6.598,
   "categories": [
    "Card Game"
   ],
@@ -105862,7 +105862,7 @@
    "Jason Hager",
    "Darren Reckner"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 429508,
   "max_players": 4,
@@ -105875,15 +105875,15 @@
   "name": "Fuego",
   "numcomments": 59,
   "numweights": 3,
-  "owned": 789,
+  "owned": 788,
   "playing_time": 30,
   "publishers": [
    "Keymaster Games"
   ],
-  "rank": 9905,
+  "rank": 9904,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 248,
+  "usersrated": 249,
   "wanting": 18,
   "weight": 1.667,
   "wishing": 120,
@@ -105940,7 +105940,7 @@
   "designers": [
    "Jeffrey CCH"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 429580,
   "max_players": 4,
@@ -105961,7 +105961,7 @@
   "publishers": [
    "Ice Makes"
   ],
-  "rank": 16063,
+  "rank": 16069,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 80,
@@ -107010,7 +107010,7 @@
   "designers": [
    "新澤 大樹 (Taiki Shinzawa)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 430921,
   "max_players": 4,
@@ -107032,7 +107032,7 @@
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 159,
-  "wanting": 47,
+  "wanting": 48,
   "weight": 1.5,
   "wishing": 179,
   "year": 2025
@@ -108025,7 +108025,7 @@
    "Robert Melvin",
    "Shawn Stankewich"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 431998,
   "max_players": 5,
@@ -108043,7 +108043,7 @@
   "name": "Point Galaxy",
   "numcomments": 360,
   "numweights": 35,
-  "owned": 4827,
+  "owned": 4829,
   "playing_time": 30,
   "publishers": [
    "Flatout Games",
@@ -108056,7 +108056,7 @@
   "usersrated": 1522,
   "wanting": 69,
   "weight": 1.943,
-  "wishing": 670,
+  "wishing": 671,
   "year": 2025
  },
  "432042": {
@@ -108106,7 +108106,7 @@
   "designers": [
    "Totsuca Chuo"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 432052,
   "max_players": 4,
@@ -108128,7 +108128,7 @@
   "usersrated": 82,
   "wanting": 41,
   "weight": 1.6,
-  "wishing": 145,
+  "wishing": 144,
   "year": 2024
  },
  "432146": {
@@ -109233,7 +109233,7 @@
   "designers": [
    "Daniel Kenel"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 433797,
   "max_players": 5,
@@ -109251,7 +109251,7 @@
   "publishers": [
    "Little Dog Games"
   ],
-  "rank": 12017,
+  "rank": 12020,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 76,
@@ -110001,7 +110001,7 @@
   "designers": [
    "Bruno Cathala"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 434422,
   "max_players": 2,
@@ -110017,14 +110017,14 @@
   "name": "Celestia Duo",
   "numcomments": 36,
   "numweights": 1,
-  "owned": 301,
+  "owned": 302,
   "playing_time": 30,
   "publishers": [
    "BLAM !",
    "Elznir Games",
    "Evrikus"
   ],
-  "rank": 17945,
+  "rank": 17949,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 125,
@@ -110279,7 +110279,7 @@
    "Franco De Joya",
    "Joebyn Sewell"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 434860,
   "max_players": 2,
@@ -110291,13 +110291,13 @@
   "name": "Dionysia",
   "numcomments": 88,
   "numweights": 9,
-  "owned": 1032,
+  "owned": 1033,
   "playing_time": 15,
   "publishers": [
    "Button Shy",
    "Matagot"
   ],
-  "rank": 8306,
+  "rank": 8311,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 227,
@@ -110353,7 +110353,7 @@
   "designers": [
    "Marceline Leiman"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 434868,
   "max_players": 3,
@@ -110374,7 +110374,7 @@
   "publishers": [
    "Button Shy"
   ],
-  "rank": 25119,
+  "rank": 25120,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 30,
@@ -110384,7 +110384,7 @@
   "year": 2025
  },
  "434870": {
-  "average": 6.864,
+  "average": 6.863,
   "categories": [
    "Card Game",
    "Horror",
@@ -110395,7 +110395,7 @@
   "designers": [
    "Judson Cowan"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 434870,
   "max_players": 3,
@@ -110408,19 +110408,19 @@
   ],
   "min_players": 2,
   "name": "Shallow Regrets",
-  "numcomments": 192,
+  "numcomments": 193,
   "numweights": 16,
-  "owned": 2699,
+  "owned": 2702,
   "playing_time": 15,
   "publishers": [
    "Button Shy",
    "Alis Games",
    "TLAMA games"
   ],
-  "rank": 5845,
+  "rank": 5848,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 545,
+  "usersrated": 546,
   "wanting": 39,
   "weight": 1.688,
   "wishing": 320,
@@ -110665,7 +110665,7 @@
   "designers": [
    "Skyler Badalament-Tirrell"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 435796,
   "max_players": 6,
@@ -110682,7 +110682,7 @@
   "name": "Tournament Arc",
   "numcomments": 11,
   "numweights": 1,
-  "owned": 71,
+  "owned": 72,
   "playing_time": 45,
   "publishers": [
    "Little Creature, LLC"
@@ -111012,7 +111012,7 @@
   "designers": [
    "Frederick A. Herschler"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 436,
   "max_players": 6,
@@ -111026,7 +111026,7 @@
   "name": "Canyon",
   "numcomments": 322,
   "numweights": 74,
-  "owned": 1135,
+  "owned": 1136,
   "playing_time": 45,
   "publishers": [
    "ABACUSSPIELE",
@@ -111141,7 +111141,7 @@
   "year": 2026
  },
  "436178": {
-  "average": 7.579,
+  "average": 7.574,
   "categories": [
    "Card Game"
   ],
@@ -111149,7 +111149,7 @@
   "designers": [
    "しぶ (Shibu)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 436178,
   "max_players": 4,
@@ -111166,10 +111166,10 @@
    "Korokorodou",
    "卸売センターサンエイ (Oroshiuri Sentaa San'ei)"
   ],
-  "rank": 5699,
+  "rank": 5700,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 316,
+  "usersrated": 317,
   "wanting": 80,
   "weight": 1.714,
   "wishing": 246,
@@ -112021,7 +112021,7 @@
    "Steve Ellis (II)",
    "Paul Salomon"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 436935,
   "max_players": 7,
@@ -112038,7 +112038,7 @@
   "publishers": [
    "GameHead"
   ],
-  "rank": 23609,
+  "rank": 23613,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 120,
@@ -112192,7 +112192,7 @@
   "designers": [
    "Simon Weinberg"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 437109,
   "max_players": 6,
@@ -112211,13 +112211,13 @@
    "Don't Panic Games",
    "Egmont Polska"
   ],
-  "rank": 21041,
+  "rank": 21047,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 88,
   "wanting": 15,
   "weight": 2.333,
-  "wishing": 125,
+  "wishing": 124,
   "year": 2025
  },
  "437155": {
@@ -113244,7 +113244,7 @@
   "designers": [
    "Simon Weinberg"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 438119,
   "max_players": 5,
@@ -113262,7 +113262,7 @@
   "publishers": [
    "Fireside Games"
   ],
-  "rank": 8096,
+  "rank": 8101,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 445,
@@ -113580,7 +113580,7 @@
   "designers": [
    "Ted Alspach"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 438512,
   "max_players": 5,
@@ -113599,7 +113599,7 @@
   "publishers": [
    "Bézier Games"
   ],
-  "rank": 15415,
+  "rank": 15414,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 105,
@@ -114015,7 +114015,7 @@
   "year": 2006
  },
  "438733": {
-  "average": 7.146,
+  "average": 7.15,
   "categories": [
    "Abstract Strategy",
    "Card Game",
@@ -114026,7 +114026,7 @@
   "designers": [
    "Cole Smith"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 438733,
   "max_players": 5,
@@ -114044,13 +114044,13 @@
   "publishers": [
    "Tangerine Games"
   ],
-  "rank": 8791,
+  "rank": 8751,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 210,
+  "usersrated": 211,
   "wanting": 27,
   "weight": 2.0,
-  "wishing": 136,
+  "wishing": 137,
   "year": 2026
  },
  "438736": {
@@ -114065,7 +114065,7 @@
    "Joel Escalante",
    "Rafael Escalante"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 438736,
   "max_players": 5,
@@ -114076,14 +114076,14 @@
   "name": "Alebrijes",
   "numcomments": 17,
   "numweights": 2,
-  "owned": 161,
+  "owned": 164,
   "playing_time": 25,
   "publishers": [
    "Fractal Juegos",
    "HeidelBÄR Games",
    "Tranjis Games"
   ],
-  "rank": 21742,
+  "rank": 21749,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 74,
@@ -114302,7 +114302,7 @@
   "designers": [
    "Cardner Babakitis"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-17",
   "id": 438840,
   "max_players": 4,
@@ -114315,13 +114315,13 @@
   "name": "Numberwang±",
   "numcomments": 29,
   "numweights": 3,
-  "owned": 187,
+  "owned": 189,
   "playing_time": 60,
   "publishers": [
    "Gotcha Gotcha Games",
    "Odd Candy"
   ],
-  "rank": 14012,
+  "rank": 14016,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 49,
@@ -114485,7 +114485,7 @@
   "designers": [
    "Taylor Reiner"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 438975,
   "max_players": 2,
@@ -114512,7 +114512,7 @@
   "usersrated": 22,
   "wanting": 116,
   "weight": 0.0,
-  "wishing": 1189,
+  "wishing": 1191,
   "year": 2027
  },
  "439013": {
@@ -115802,7 +115802,7 @@
   "year": 2025
  },
  "439803": {
-  "average": 6.973,
+  "average": 6.969,
   "categories": [
    "Card Game"
   ],
@@ -115810,7 +115810,7 @@
   "designers": [
    "Bart de Jong"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 439803,
   "max_players": 6,
@@ -115833,13 +115833,13 @@
    "Wulfhorn Games",
    "Juegorama"
   ],
-  "rank": 5671,
+  "rank": 5677,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 486,
-  "wanting": 72,
+  "usersrated": 487,
+  "wanting": 74,
   "weight": 1.588,
-  "wishing": 377,
+  "wishing": 378,
   "year": 2025
  },
  "439804": {
@@ -116061,7 +116061,7 @@
   "designers": [
    "Reinhard Staupe"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 44,
   "max_players": 6,
@@ -116070,19 +116070,19 @@
   ],
   "min_players": 3,
   "name": "David & Goliath",
-  "numcomments": 715,
+  "numcomments": 714,
   "numweights": 183,
-  "owned": 2096,
+  "owned": 2094,
   "playing_time": 60,
   "publishers": [
    "Berliner Spielkarten",
    "Pegasus Spiele",
    "Playroom Entertainment"
   ],
-  "rank": 3712,
+  "rank": 3711,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 1806,
+  "usersrated": 1805,
   "wanting": 205,
   "weight": 1.623,
   "wishing": 634,
@@ -117297,7 +117297,7 @@
   "designers": [
    "Zach Sullivan"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 440663,
   "max_players": 4,
@@ -117312,18 +117312,18 @@
   "name": "14ers",
   "numcomments": 23,
   "numweights": 1,
-  "owned": 149,
+  "owned": 150,
   "playing_time": 30,
   "publishers": [
    "Grazing Bear Games"
   ],
-  "rank": 17580,
+  "rank": 17583,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 52,
   "wanting": 17,
   "weight": 2.0,
-  "wishing": 73,
+  "wishing": 72,
   "year": 2026
  },
  "440691": {
@@ -118058,7 +118058,7 @@
   "year": 2025
  },
  "441614": {
-  "average": 7.47,
+  "average": 7.462,
   "categories": [
    "Card Game"
   ],
@@ -118067,7 +118067,7 @@
    "Andrew Stiles",
    "Steven Ungaro"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 441614,
   "max_players": 5,
@@ -118079,18 +118079,18 @@
   "name": "3 Tricky Pigs",
   "numcomments": 45,
   "numweights": 5,
-  "owned": 322,
+  "owned": 321,
   "playing_time": 60,
   "publishers": [
    "Baron Jon Games"
   ],
-  "rank": 7932,
+  "rank": 7956,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 187,
   "wanting": 32,
   "weight": 1.8,
-  "wishing": 135,
+  "wishing": 136,
   "year": 2025
  },
  "441616": {
@@ -118975,7 +118975,7 @@
    "Eilif Svensson",
    "Åsmund Svensson"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 442512,
   "max_players": 5,
@@ -119178,7 +119178,7 @@
   "designers": [
    "Gaetano Foschini"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 442639,
   "max_players": 4,
@@ -119443,7 +119443,7 @@
   "designers": [
    "Ted Alspach"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 443074,
   "max_players": 6,
@@ -119457,14 +119457,14 @@
   "name": "Zombie Princess",
   "numcomments": 137,
   "numweights": 9,
-  "owned": 1366,
+  "owned": 1368,
   "playing_time": 60,
   "publishers": [
    "Bézier Games",
    "Wonderbow Games",
    "Zombi Paella"
   ],
-  "rank": 7500,
+  "rank": 7501,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 355,
@@ -119546,7 +119546,7 @@
   "designers": [
    "Jonathan Cox"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 443195,
   "max_players": 5,
@@ -119558,13 +119558,13 @@
   "name": "Haunted Mouse",
   "numcomments": 90,
   "numweights": 7,
-  "owned": 853,
+  "owned": 856,
   "playing_time": 45,
   "publishers": [
    "Bézier Games",
    "CrowD Games"
   ],
-  "rank": 8380,
+  "rank": 8381,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 261,
@@ -121024,7 +121024,7 @@
   "year": 2025
  },
  "444547": {
-  "average": 6.567,
+  "average": 6.568,
   "categories": [
    "Animals",
    "Card Game"
@@ -121033,7 +121033,7 @@
   "designers": [
    "宮野 華也 (Kaya Miyano)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 444547,
   "max_players": 4,
@@ -121051,10 +121051,10 @@
    "Allplay",
    "Ludofun"
   ],
-  "rank": 8772,
+  "rank": 8750,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 307,
+  "usersrated": 308,
   "wanting": 21,
   "weight": 1.556,
   "wishing": 157,
@@ -121531,7 +121531,7 @@
    "Jorge J. Barroso",
    "Jesús Fuentes"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 445039,
   "max_players": 6,
@@ -121550,13 +121550,13 @@
    "Perro Loko Games",
    "CrowD Games"
   ],
-  "rank": 13535,
+  "rank": 13537,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 101,
   "wanting": 5,
   "weight": 1.0,
-  "wishing": 81,
+  "wishing": 80,
   "year": 2025
  },
  "445056": {
@@ -121796,7 +121796,7 @@
   "designers": [
    "Iori Tsukinami (月並いおり)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 445123,
   "max_players": 4,
@@ -121812,7 +121812,7 @@
   "publishers": [
    "SYNKA Games"
   ],
-  "rank": 9516,
+  "rank": 9521,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 159,
@@ -121830,7 +121830,7 @@
   "designers": [
    "沢口游祐 (Yusuke Sawaguchi)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 445142,
   "max_players": 5,
@@ -121847,7 +121847,7 @@
    "Fudacoma Games",
    "Playte"
   ],
-  "rank": 15722,
+  "rank": 15724,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 144,
@@ -122195,7 +122195,7 @@
    "J.B. Howell",
    "Michael Mihealsick"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 445476,
   "max_players": 4,
@@ -122207,19 +122207,19 @@
   "name": "Off With Their Heads!",
   "numcomments": 92,
   "numweights": 2,
-  "owned": 987,
+  "owned": 991,
   "playing_time": 30,
   "publishers": [
    "Druid City Games",
    "Present Is Future Games (PIF GAMES)"
   ],
-  "rank": 5423,
+  "rank": 5419,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 346,
+  "usersrated": 347,
   "wanting": 57,
   "weight": 2.0,
-  "wishing": 415,
+  "wishing": 416,
   "year": 2026
  },
  "445478": {
@@ -122438,7 +122438,7 @@
   "designers": [
    "Geonil"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 445510,
   "max_players": 4,
@@ -122454,7 +122454,7 @@
   "publishers": [
    "Schemers"
   ],
-  "rank": 14380,
+  "rank": 14382,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 76,
@@ -122871,7 +122871,7 @@
   "year": 2025
  },
  "445613": {
-  "average": 7.144,
+  "average": 7.116,
   "categories": [
    "Card Game"
   ],
@@ -122879,7 +122879,7 @@
   "designers": [
    "笠置啓太 (Keita Kasagi)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 445613,
   "max_players": 5,
@@ -122897,11 +122897,11 @@
   "publishers": [
    "Bamboo Games"
   ],
-  "rank": 11867,
+  "rank": 11917,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 108,
-  "wanting": 22,
+  "usersrated": 109,
+  "wanting": 21,
   "weight": 1.8,
   "wishing": 111,
   "year": 2025
@@ -123687,7 +123687,7 @@
   "year": 2025
  },
  "445918": {
-  "average": 6.635,
+  "average": 6.626,
   "categories": [
    "Card Game",
    "Racing"
@@ -123697,7 +123697,7 @@
    "Anuc Kim",
    "Reader on Jupiter"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 445918,
   "max_players": 5,
@@ -123714,13 +123714,13 @@
    "Jupiters Club",
    "Playte"
   ],
-  "rank": 17226,
+  "rank": 17184,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 67,
+  "usersrated": 68,
   "wanting": 4,
   "weight": 1.75,
-  "wishing": 26,
+  "wishing": 27,
   "year": 2025
  },
  "445931": {
@@ -124495,7 +124495,7 @@
   "designers": [
    "Geonil"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 446269,
   "max_players": 2,
@@ -124507,20 +124507,20 @@
   "name": "Faust vs Mephisto",
   "numcomments": 52,
   "numweights": 6,
-  "owned": 419,
+  "owned": 420,
   "playing_time": 25,
   "publishers": [
    "Mandoo Games",
    "25th Century Games",
    "Nice Game Publishing"
   ],
-  "rank": 8796,
+  "rank": 8797,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 158,
   "wanting": 44,
   "weight": 2.0,
-  "wishing": 277,
+  "wishing": 276,
   "year": 2025
  },
  "446286": {
@@ -124702,7 +124702,7 @@
   "designers": [
    "新澤 大樹 (Taiki Shinzawa)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 446442,
   "max_players": 4,
@@ -124713,19 +124713,19 @@
   "name": "Quashars",
   "numcomments": 45,
   "numweights": 2,
-  "owned": 263,
+  "owned": 264,
   "playing_time": 40,
   "publishers": [
    "倦怠期 (Kentaiki)",
    "Korokorodou"
   ],
-  "rank": 10260,
+  "rank": 10261,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 117,
   "wanting": 30,
   "weight": 2.0,
-  "wishing": 81,
+  "wishing": 80,
   "year": 2025
  },
  "446451": {
@@ -124811,7 +124811,7 @@
   "year": 2026
  },
  "446461": {
-  "average": 8.912,
+  "average": 8.861,
   "categories": [
    "Card Game",
    "Fantasy",
@@ -124821,7 +124821,7 @@
   "designers": [
    "Trey Chastain"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 446461,
   "max_players": 4,
@@ -124841,7 +124841,7 @@
   "name": "Riftblade",
   "numcomments": 9,
   "numweights": 2,
-  "owned": 49,
+  "owned": 50,
   "playing_time": 60,
   "publishers": [
    "The Gambit Foundry"
@@ -124849,14 +124849,14 @@
   "rank": 0,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 17,
+  "usersrated": 18,
   "wanting": 5,
   "weight": 2.5,
   "wishing": 46,
   "year": 2026
  },
  "446466": {
-  "average": 7.298,
+  "average": 7.3,
   "categories": [
    "Card Game",
    "Horror"
@@ -124865,7 +124865,7 @@
   "designers": [
    "タカハシ カツナリ (Katsunari Takahashi"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 446466,
   "max_players": 2,
@@ -124878,17 +124878,17 @@
   "name": "The Slasher",
   "numcomments": 41,
   "numweights": 6,
-  "owned": 354,
+  "owned": 356,
   "playing_time": 30,
   "publishers": [
    "JELLY JELLY GAMES",
    "(Self-Published)",
    "Devir"
   ],
-  "rank": 9617,
+  "rank": 9571,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 146,
+  "usersrated": 147,
   "wanting": 35,
   "weight": 1.5,
   "wishing": 207,
@@ -125008,7 +125008,7 @@
   "year": 2025
  },
  "446492": {
-  "average": 6.739,
+  "average": 6.74,
   "categories": [
    "Card Game",
    "Political"
@@ -125018,7 +125018,7 @@
    "Kristian Amundsen Østby",
    "Kjetil Svendsen"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 446492,
   "max_players": 6,
@@ -125031,20 +125031,20 @@
   "name": "Tax the Rich",
   "numcomments": 184,
   "numweights": 23,
-  "owned": 1189,
+  "owned": 1193,
   "playing_time": 30,
   "publishers": [
    "Alion – by Dr Ø",
    "Devir",
    "Ghenos Games"
   ],
-  "rank": 5209,
+  "rank": 5206,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 725,
-  "wanting": 87,
+  "usersrated": 726,
+  "wanting": 88,
   "weight": 1.87,
-  "wishing": 741,
+  "wishing": 742,
   "year": 2025
  },
  "446497": {
@@ -127127,7 +127127,7 @@
    "Danielle Reynolds",
    "Steven Ungaro"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 447378,
   "max_players": 6,
@@ -127143,13 +127143,13 @@
   "publishers": [
    "Pandasaurus Games"
   ],
-  "rank": 12756,
+  "rank": 12758,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 176,
-  "wanting": 25,
+  "wanting": 24,
   "weight": 1.667,
-  "wishing": 121,
+  "wishing": 120,
   "year": 2025
  },
  "447385": {
@@ -127741,7 +127741,7 @@
   "designers": [
    "Masato Uesugi"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 447703,
   "max_players": 4,
@@ -128414,7 +128414,7 @@
   "designers": [
    "Arthur Lacerda"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 448179,
   "max_players": 2,
@@ -128434,7 +128434,7 @@
    "Samba Estudios",
    "Grok Games"
   ],
-  "rank": 8596,
+  "rank": 8597,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 154,
@@ -129100,7 +129100,7 @@
   "year": 2026
  },
  "448428": {
-  "average": 7.007,
+  "average": 7.001,
   "categories": [
    "Animals",
    "Card Game",
@@ -129112,7 +129112,7 @@
    "Alexandre Aguilar",
    "Jules Messaud"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 448428,
   "max_players": 6,
@@ -129127,20 +129127,20 @@
   "name": "Moustache",
   "numcomments": 92,
   "numweights": 16,
-  "owned": 1434,
+  "owned": 1442,
   "playing_time": 20,
   "publishers": [
    "Lumberjacks Studio",
    "999 Games",
    "Broadway Toys LTD"
   ],
-  "rank": 4833,
+  "rank": 4835,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 662,
+  "usersrated": 665,
   "wanting": 38,
   "weight": 1.625,
-  "wishing": 353,
+  "wishing": 354,
   "year": 2025
  },
  "448436": {
@@ -129323,7 +129323,7 @@
   "year": 2025
  },
  "448496": {
-  "average": 6.836,
+  "average": 6.835,
   "categories": [
    "Card Game",
    "Horror",
@@ -129335,7 +129335,7 @@
   "designers": [
    "Friedemann Friese"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 448496,
   "max_players": 5,
@@ -129346,17 +129346,17 @@
   "name": "Fearless",
   "numcomments": 134,
   "numweights": 13,
-  "owned": 1063,
+  "owned": 1064,
   "playing_time": 45,
   "publishers": [
    "2F-Spiele",
    "Ludofun",
    "Rio Grande Games"
   ],
-  "rank": 5549,
+  "rank": 5544,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 571,
+  "usersrated": 572,
   "wanting": 34,
   "weight": 1.769,
   "wishing": 293,
@@ -130345,7 +130345,7 @@
    "Inka Brand",
    "Markus Brand"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 449297,
   "max_players": 6,
@@ -130357,18 +130357,18 @@
   "name": "Ghostbumpers",
   "numcomments": 54,
   "numweights": 5,
-  "owned": 640,
+  "owned": 642,
   "playing_time": 30,
   "publishers": [
    "Deep Print Games",
    "Hobby Japan",
    "Pegasus Spiele"
   ],
-  "rank": 10148,
+  "rank": 10149,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 294,
-  "wanting": 5,
+  "wanting": 4,
   "weight": 1.8,
   "wishing": 88,
   "year": 2025
@@ -130644,7 +130644,7 @@
   "designers": [
    "Dylan Coyle"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 449450,
   "max_players": 6,
@@ -130663,13 +130663,13 @@
   "publishers": [
    "Charming Games Collective"
   ],
-  "rank": 17258,
+  "rank": 17261,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 75,
   "wanting": 14,
   "weight": 1.333,
-  "wishing": 206,
+  "wishing": 205,
   "year": 2026
  },
  "449451": {
@@ -131045,7 +131045,7 @@
    "Lori Carper",
    "Jayden Carper"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 449633,
   "max_players": 3,
@@ -131784,7 +131784,7 @@
   "designers": [
    "Taylor Reiner"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 450053,
   "max_players": 4,
@@ -131798,18 +131798,18 @@
   "name": "Tricky Twist",
   "numcomments": 37,
   "numweights": 2,
-  "owned": 363,
+  "owned": 364,
   "playing_time": 30,
   "publishers": [
    "Gémklub",
    "Gotcha Gotcha Games",
    "Sit Down!"
   ],
-  "rank": 12678,
+  "rank": 12679,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 113,
-  "wanting": 18,
+  "wanting": 19,
   "weight": 1.5,
   "wishing": 106,
   "year": 2025
@@ -132555,7 +132555,7 @@
   "year": 2026
  },
  "450337": {
-  "average": 6.895,
+  "average": 6.892,
   "categories": [
    "American West",
    "Card Game",
@@ -132566,7 +132566,7 @@
    "Jason Hager",
    "Darren Reckner"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 450337,
   "max_players": 4,
@@ -132577,17 +132577,17 @@
   ],
   "min_players": 2,
   "name": "Rowdy Partners",
-  "numcomments": 83,
+  "numcomments": 84,
   "numweights": 4,
-  "owned": 611,
+  "owned": 610,
   "playing_time": 60,
   "publishers": [
    "Capstone Games"
   ],
-  "rank": 7374,
+  "rank": 7373,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 333,
+  "usersrated": 334,
   "wanting": 45,
   "weight": 1.75,
   "wishing": 261,
@@ -134236,7 +134236,7 @@
   "designers": [
    "Daniel Newman"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 451358,
   "max_players": 4,
@@ -134247,12 +134247,12 @@
   "name": "Yonkai no Yokai",
   "numcomments": 34,
   "numweights": 4,
-  "owned": 231,
+  "owned": 230,
   "playing_time": 45,
   "publishers": [
    "New Mill Industries"
   ],
-  "rank": 13662,
+  "rank": 13664,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 78,
@@ -134960,7 +134960,7 @@
   "year": 2025
  },
  "451772": {
-  "average": 7.131,
+  "average": 7.13,
   "categories": [
    "Card Game",
    "Fantasy"
@@ -134969,7 +134969,7 @@
   "designers": [
    "Hayden Dillard"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 451772,
   "max_players": 4,
@@ -134982,19 +134982,19 @@
   "name": "Shards of Creation",
   "numcomments": 54,
   "numweights": 4,
-  "owned": 822,
+  "owned": 823,
   "playing_time": 30,
   "publishers": [
    "Brotherwise Games",
    "Devir"
   ],
-  "rank": 8266,
+  "rank": 8240,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 255,
+  "usersrated": 256,
   "wanting": 28,
   "weight": 1.75,
-  "wishing": 368,
+  "wishing": 369,
   "year": 2026
  },
  "451777": {
@@ -135169,7 +135169,7 @@
    "Christopher Haviland",
    "Robert A. Kamp"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 451923,
   "max_players": 5,
@@ -135186,7 +135186,7 @@
   "publishers": [
    "AMIGO"
   ],
-  "rank": 11098,
+  "rank": 11101,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 134,
@@ -135768,7 +135768,7 @@
   "year": 2025
  },
  "452324": {
-  "average": 7.257,
+  "average": 7.251,
   "categories": [
    "Card Game"
   ],
@@ -135776,7 +135776,7 @@
   "designers": [
    "Geonil"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-17",
   "id": 452324,
   "max_players": 2,
@@ -135787,22 +135787,22 @@
   ],
   "min_players": 2,
   "name": "Orbita",
-  "numcomments": 65,
+  "numcomments": 66,
   "numweights": 8,
-  "owned": 777,
+  "owned": 778,
   "playing_time": 15,
   "publishers": [
    "Korea Boardgames",
    "25th Century Games",
    "Abi Games"
   ],
-  "rank": 7688,
+  "rank": 7677,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 233,
-  "wanting": 57,
+  "usersrated": 235,
+  "wanting": 56,
   "weight": 1.5,
-  "wishing": 349,
+  "wishing": 351,
   "year": 2025
  },
  "452333": {
@@ -136589,7 +136589,7 @@
   "designers": [
    "Wesley Fechter"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 452836,
   "max_players": 5,
@@ -136841,7 +136841,7 @@
   "designers": [
    "David Spalinski"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 453051,
   "max_players": 5,
@@ -136857,7 +136857,7 @@
   "publishers": [
    "(Self-Published)"
   ],
-  "rank": 8579,
+  "rank": 8580,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 157,
@@ -136885,7 +136885,7 @@
   "designers": [
    "Taylor Reiner"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 453093,
   "max_players": 6,
@@ -136902,7 +136902,7 @@
   "publishers": [
    "Gotcha Gotcha Games"
   ],
-  "rank": 9376,
+  "rank": 9377,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 137,
@@ -137431,7 +137431,7 @@
   "designers": [
    "Masato Uesugi"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 453430,
   "max_players": 6,
@@ -137449,7 +137449,7 @@
    "スパイラルゲーム  (Spiral Game)",
    "Spiral Éditions"
   ],
-  "rank": 17648,
+  "rank": 17650,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 79,
@@ -138271,7 +138271,7 @@
   "year": 2026
  },
  "453781": {
-  "average": 6.92,
+  "average": 6.925,
   "categories": [
    "Card Game"
   ],
@@ -138279,7 +138279,7 @@
   "designers": [
    "Frédéric Vuagnat"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 453781,
   "max_players": 5,
@@ -138299,10 +138299,10 @@
    "Rocket Lemon Games",
    "Tesla Games"
   ],
-  "rank": 7512,
+  "rank": 7482,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 317,
+  "usersrated": 319,
   "wanting": 9,
   "weight": 2.0,
   "wishing": 74,
@@ -139096,7 +139096,7 @@
   "designers": [
    "Kalle Malmioja"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 454136,
   "max_players": 5,
@@ -139116,7 +139116,7 @@
   "publishers": [
    "Lautapelit.fi"
   ],
-  "rank": 22357,
+  "rank": 22361,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 34,
@@ -139136,7 +139136,7 @@
   "designers": [
    "Kalle Malmioja"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 454137,
   "max_players": 5,
@@ -139151,7 +139151,7 @@
   "name": "Shikoku",
   "numcomments": 10,
   "numweights": 0,
-  "owned": 66,
+  "owned": 65,
   "playing_time": 30,
   "publishers": [
    "Lautapelit.fi"
@@ -139730,7 +139730,7 @@
    "Koudai Tateno",
    "root (ルート)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 454523,
   "max_players": 4,
@@ -139742,14 +139742,14 @@
   "name": "Peanuts Talent Show!",
   "numcomments": 23,
   "numweights": 3,
-  "owned": 219,
+  "owned": 220,
   "playing_time": 30,
   "publishers": [
    "CMON Global Limited",
    "BoardM Factory",
    "Reflexshop"
   ],
-  "rank": 13489,
+  "rank": 13491,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 102,
@@ -140607,7 +140607,7 @@
   "designers": [
    "John D. Clair"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 454724,
   "max_players": 4,
@@ -142173,7 +142173,7 @@
   "year": 2025
  },
  "455524": {
-  "average": 6.08,
+  "average": 6.079,
   "categories": [
    "Card Game"
   ],
@@ -142181,7 +142181,7 @@
   "designers": [
    "Tara Taehyun Kim"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 455524,
   "max_players": 6,
@@ -142193,15 +142193,15 @@
   "name": "Liar's UNO",
   "numcomments": 27,
   "numweights": 2,
-  "owned": 851,
+  "owned": 855,
   "playing_time": 0,
   "publishers": [
    "Mattel, Inc."
   ],
-  "rank": 20250,
+  "rank": 20186,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 114,
+  "usersrated": 115,
   "wanting": 2,
   "weight": 1.0,
   "wishing": 25,
@@ -142646,7 +142646,7 @@
   ],
   "description": "The Red Dragon Inn is the party after the adventure. You and your adventuring companions have spent all day slogging through the Dungeon, killing monsters and taking their stuff. Now you’re back in town, healed up, cleaned up, and ready to party at the Red Dragon Inn. Drink, gamble, and roughhouse with your friends all while keeping an eye on your Gold. The last conscious adventurer with a Gold still in their pocket wins the game! For the last 18 years, The Red Dragon Inn has entertained and delighted fans of the fantasy genre with it's huge cast of colorful characters and individual game…",
   "designers": [],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 455834,
   "max_players": 6,
@@ -142713,7 +142713,7 @@
   "year": 2026
  },
  "455864": {
-  "average": 7.051,
+  "average": 7.04,
   "categories": [
    "Bluffing",
    "Card Game",
@@ -142725,7 +142725,7 @@
   "designers": [
    "Giorgio Galbusera"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 455864,
   "max_players": 5,
@@ -142745,7 +142745,7 @@
    "CREARDO",
    "Grok Games"
   ],
-  "rank": 17457,
+  "rank": 17524,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 56,
@@ -142811,7 +142811,7 @@
   "year": 2026
  },
  "455906": {
-  "average": 7.783,
+  "average": 7.796,
   "categories": [
    "Animals",
    "Card Game",
@@ -142821,7 +142821,7 @@
   "designers": [
    "Joshua Buergel"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 455906,
   "max_players": 2,
@@ -142842,10 +142842,10 @@
    "Renegade Game Studios",
    "White Goblin Games"
   ],
-  "rank": 8524,
+  "rank": 8531,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 145,
+  "usersrated": 144,
   "wanting": 14,
   "weight": 1.5,
   "wishing": 156,
@@ -144913,7 +144913,7 @@
   "year": 2026
  },
  "456709": {
-  "average": 6.705,
+  "average": 6.679,
   "categories": [
    "Card Game",
    "Economic"
@@ -144922,7 +144922,7 @@
   "designers": [
    "Nutgoo.Lee"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 456709,
   "max_players": 5,
@@ -144939,7 +144939,7 @@
    "(Self-Published)",
    "BoardM Factory"
   ],
-  "rank": 21150,
+  "rank": 21367,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 58,
@@ -145401,7 +145401,7 @@
   "year": 2025
  },
  "456965": {
-  "average": 7.401,
+  "average": 7.402,
   "categories": [
    "Card Game",
    "Science Fiction"
@@ -145410,7 +145410,7 @@
   "designers": [
    "新澤 大樹 (Taiki Shinzawa)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 456965,
   "max_players": 5,
@@ -145422,18 +145422,18 @@
   "name": "Trick to the Future",
   "numcomments": 74,
   "numweights": 4,
-  "owned": 836,
+  "owned": 841,
   "playing_time": 40,
   "publishers": [
    "GameHead"
   ],
-  "rank": 6873,
+  "rank": 6841,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 256,
+  "usersrated": 258,
   "wanting": 104,
   "weight": 1.5,
-  "wishing": 459,
+  "wishing": 458,
   "year": 2026
  },
  "457006": {
@@ -146064,7 +146064,7 @@
   "year": 2025
  },
  "457386": {
-  "average": 7.212,
+  "average": 7.21,
   "categories": [
    "Card Game",
    "Fantasy"
@@ -146075,7 +146075,7 @@
    "Hope S. Hwang",
    "Gary Kim"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-04",
   "id": 457386,
   "max_players": 4,
@@ -146089,20 +146089,20 @@
   "name": "Carnuta",
   "numcomments": 235,
   "numweights": 55,
-  "owned": 2643,
+  "owned": 2644,
   "playing_time": 25,
   "publishers": [
    "Repos Production",
    "Gémklub",
    "Hobby Japan"
   ],
-  "rank": 2384,
+  "rank": 2387,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 1656,
+  "usersrated": 1658,
   "wanting": 62,
   "weight": 1.655,
-  "wishing": 631,
+  "wishing": 629,
   "year": 2026
  },
  "457395": {
@@ -148180,7 +148180,7 @@
   "designers": [
    "Joseph Z. Chen"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 458391,
   "max_players": 6,
@@ -148197,21 +148197,21 @@
   ],
   "min_players": 1,
   "name": "Honeypot",
-  "numcomments": 103,
+  "numcomments": 104,
   "numweights": 9,
-  "owned": 1587,
+  "owned": 1591,
   "playing_time": 30,
   "publishers": [
    "Flatout Games",
    "Alderac Entertainment Group"
   ],
-  "rank": 6848,
+  "rank": 6849,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 360,
   "wanting": 32,
   "weight": 1.556,
-  "wishing": 310,
+  "wishing": 314,
   "year": 2026
  },
  "458392": {
@@ -149024,7 +149024,7 @@
    "Simone Luciani",
    "Matthieu Verdier"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 458770,
   "max_players": 5,
@@ -149033,22 +149033,22 @@
   ],
   "min_players": 2,
   "name": "Minikin City",
-  "numcomments": 126,
+  "numcomments": 128,
   "numweights": 23,
-  "owned": 1477,
+  "owned": 1489,
   "playing_time": 30,
   "publishers": [
    "Cranio Creations",
    "999 Games",
    "asmodee"
   ],
-  "rank": 4230,
+  "rank": 4221,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 682,
+  "usersrated": 685,
   "wanting": 64,
   "weight": 1.783,
-  "wishing": 517,
+  "wishing": 518,
   "year": 2026
  },
  "458795": {
@@ -149477,7 +149477,7 @@
   "designers": [
    "Yoshiteru Shinohara"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 458859,
   "max_players": 5,
@@ -149493,7 +149493,7 @@
   "publishers": [
    "篠原遊戯重工 (Shinohara Yugi Juko)"
   ],
-  "rank": 12245,
+  "rank": 12248,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 86,
@@ -150576,7 +150576,7 @@
   "designers": [
    "Frank Thyben"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 459195,
   "max_players": 4,
@@ -150595,7 +150595,7 @@
   "publishers": [
    "Queen Games"
   ],
-  "rank": 15847,
+  "rank": 15852,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 83,
@@ -151241,7 +151241,7 @@
    "Danny Devine",
    "Paul Kluka"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 459450,
   "max_players": 4,
@@ -153387,7 +153387,7 @@
   "designers": [
    "Yeon-Min Jung"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 460671,
   "max_players": 5,
@@ -153403,7 +153403,7 @@
   "publishers": [
    "Mandoo Games"
   ],
-  "rank": 16026,
+  "rank": 16030,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 56,
@@ -154608,7 +154608,7 @@
   "designers": [
    "Cardner Babakitis"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 461564,
   "max_players": 5,
@@ -154622,12 +154622,12 @@
   "name": "Daytime Minutes",
   "numcomments": 43,
   "numweights": 2,
-  "owned": 263,
+  "owned": 264,
   "playing_time": 45,
   "publishers": [
    "Odd Candy"
   ],
-  "rank": 11630,
+  "rank": 11634,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 104,
@@ -155095,7 +155095,7 @@
   "designers": [
    "Taylor Reiner"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 461768,
   "max_players": 4,
@@ -155112,7 +155112,7 @@
   "publishers": [
    "Travel-Games.co.uk"
   ],
-  "rank": 16623,
+  "rank": 16624,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 30,
@@ -156875,7 +156875,7 @@
   "year": 2026
  },
  "462713": {
-  "average": 7.925,
+  "average": 7.74,
   "categories": [
    "Card Game",
    "Economic",
@@ -156887,7 +156887,7 @@
   "designers": [
    "Robert Laing"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 462713,
   "max_players": 6,
@@ -156912,7 +156912,7 @@
   "rank": 0,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 4,
+  "usersrated": 5,
   "wanting": 1,
   "weight": 0.0,
   "wishing": 20,
@@ -158619,7 +158619,7 @@
   "designers": [
    "Hermes Pique"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 463848,
   "max_players": 4,
@@ -158704,7 +158704,7 @@
    "Jan Cronauer",
    "Marc-Uwe Kling"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 463911,
   "max_players": 6,
@@ -158721,13 +158721,13 @@
   "publishers": [
    "KOSMOS"
   ],
-  "rank": 13385,
+  "rank": 13390,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 100,
   "wanting": 5,
   "weight": 2.0,
-  "wishing": 60,
+  "wishing": 61,
   "year": 2026
  },
  "463915": {
@@ -159219,7 +159219,7 @@
   "designers": [
    "Dan Cassaro"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 464200,
   "max_players": 4,
@@ -159231,12 +159231,12 @@
   "name": "Loners",
   "numcomments": 20,
   "numweights": 2,
-  "owned": 214,
+  "owned": 217,
   "playing_time": 30,
   "publishers": [
    "Weast Coast"
   ],
-  "rank": 12547,
+  "rank": 12548,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 81,
@@ -160981,7 +160981,7 @@
    "Jeff Morrow",
    "Sam Waller"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 46530,
   "max_players": 10,
@@ -161000,7 +161000,7 @@
   "publishers": [
    "SlugFest Games"
   ],
-  "rank": 14497,
+  "rank": 14500,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 286,
@@ -161373,7 +161373,7 @@
   "year": 2026
  },
  "465600": {
-  "average": 7.384,
+  "average": 7.361,
   "categories": [
    "Animals",
    "Card Game",
@@ -161384,7 +161384,7 @@
    "Johan Benvenuto",
    "Gricha German"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 465600,
   "max_players": 4,
@@ -161395,20 +161395,20 @@
   ],
   "min_players": 2,
   "name": "Bear Necessities",
-  "numcomments": 61,
+  "numcomments": 62,
   "numweights": 9,
-  "owned": 251,
+  "owned": 252,
   "playing_time": 45,
   "publishers": [
    "Mojito Studios",
    "DSV Games",
    "Gémklub"
   ],
-  "rank": 7860,
+  "rank": 7855,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 205,
-  "wanting": 35,
+  "usersrated": 208,
+  "wanting": 36,
   "weight": 1.889,
   "wishing": 255,
   "year": 2026
@@ -163848,7 +163848,7 @@
   "designers": [
    "Matthew Zymet"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 466709,
   "max_players": 2,
@@ -165487,7 +165487,7 @@
   "designers": [
    "Maxime Tardif"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 467570,
   "max_players": 8,
@@ -165514,7 +165514,7 @@
    "Ludofun",
    "Yellowstar Games"
   ],
-  "rank": 17026,
+  "rank": 17029,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 44,
@@ -165791,7 +165791,7 @@
   "year": 2026
  },
  "467955": {
-  "average": 7.021,
+  "average": 7.033,
   "categories": [
    "Card Game"
   ],
@@ -165799,7 +165799,7 @@
   "designers": [
    "Arve D. Fühler"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 467955,
   "max_players": 4,
@@ -165811,24 +165811,24 @@
   ],
   "min_players": 3,
   "name": "All Mine!",
-  "numcomments": 22,
+  "numcomments": 23,
   "numweights": 2,
-  "owned": 267,
+  "owned": 269,
   "playing_time": 30,
   "publishers": [
    "Capstone Games"
   ],
-  "rank": 14175,
+  "rank": 14038,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 80,
+  "usersrated": 81,
   "wanting": 23,
   "weight": 2.0,
   "wishing": 108,
   "year": 2026
  },
  "467997": {
-  "average": 7.544,
+  "average": 7.542,
   "categories": [
    "Card Game",
    "Fantasy"
@@ -165837,7 +165837,7 @@
   "designers": [
    "新澤 大樹 (Taiki Shinzawa)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 467997,
   "max_players": 4,
@@ -165849,18 +165849,18 @@
   "name": "Can't Win",
   "numcomments": 68,
   "numweights": 5,
-  "owned": 625,
+  "owned": 624,
   "playing_time": 45,
   "publishers": [
    "Engames"
   ],
-  "rank": 6239,
+  "rank": 6240,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 274,
-  "wanting": 36,
+  "usersrated": 275,
+  "wanting": 37,
   "weight": 2.0,
-  "wishing": 245,
+  "wishing": 251,
   "year": 2026
  },
  "467999": {
@@ -166891,7 +166891,7 @@
    "James A. Wilson",
    "Clarissa A. Wilson"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 468395,
   "max_players": 10,
@@ -166915,7 +166915,7 @@
   "usersrated": 28,
   "wanting": 27,
   "weight": 0.0,
-  "wishing": 348,
+  "wishing": 350,
   "year": 2026
  },
  "468397": {
@@ -167211,7 +167211,7 @@
   "designers": [
    "Ryusei Nakata"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 468586,
   "max_players": 5,
@@ -167229,7 +167229,7 @@
   "publishers": [
    "Batusaki"
   ],
-  "rank": 19350,
+  "rank": 19354,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 53,
@@ -167540,7 +167540,7 @@
   "designers": [
    "Su J. H."
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 468698,
   "max_players": 4,
@@ -167708,7 +167708,7 @@
   "designers": [
    "Geonil"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 468750,
   "max_players": 2,
@@ -167724,13 +167724,13 @@
   "publishers": [
    "Schemers"
   ],
-  "rank": 15295,
+  "rank": 15301,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 45,
   "wanting": 27,
   "weight": 1.5,
-  "wishing": 112,
+  "wishing": 113,
   "year": 2026
  },
  "468768": {
@@ -167767,7 +167767,7 @@
   "year": 2026
  },
  "468799": {
-  "average": 7.318,
+  "average": 7.316,
   "categories": [
    "Animals",
    "Card Game",
@@ -167777,7 +167777,7 @@
   "designers": [
    "Friedemann Friese"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 468799,
   "max_players": 5,
@@ -167789,7 +167789,7 @@
   "name": "Fishing 2",
   "numcomments": 54,
   "numweights": 5,
-  "owned": 696,
+  "owned": 699,
   "playing_time": 60,
   "publishers": [
    "2F-Spiele",
@@ -167799,7 +167799,7 @@
   "rank": 8898,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 166,
+  "usersrated": 167,
   "wanting": 37,
   "weight": 1.8,
   "wishing": 210,
@@ -167834,7 +167834,7 @@
    "Christian Kudahl",
    "Jon Perry"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 468825,
   "max_players": 4,
@@ -167873,7 +167873,7 @@
   "year": 2026
  },
  "468836": {
-  "average": 7.462,
+  "average": 7.48,
   "categories": [
    "Card Game"
   ],
@@ -167881,7 +167881,7 @@
   "designers": [
    "笠置啓太 (Keita Kasagi)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 468836,
   "max_players": 4,
@@ -167892,16 +167892,16 @@
   "name": "Oshaka Trick",
   "numcomments": 59,
   "numweights": 5,
-  "owned": 333,
+  "owned": 334,
   "playing_time": 25,
   "publishers": [
    "Bamboo Games",
    "Explor8"
   ],
-  "rank": 8155,
+  "rank": 8075,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 174,
+  "usersrated": 176,
   "wanting": 61,
   "weight": 1.8,
   "wishing": 230,
@@ -171041,7 +171041,7 @@
    "Marvin Hegen",
    "Christian Kudahl"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 470135,
   "max_players": 2,
@@ -171082,7 +171082,7 @@
    "Marvin Hegen",
    "Christian Kudahl"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 470136,
   "max_players": 2,
@@ -171979,7 +171979,7 @@
   "year": 2026
  },
  "470482": {
-  "average": 7.687,
+  "average": 7.696,
   "categories": [
    "Card Game"
   ],
@@ -171987,7 +171987,7 @@
   "designers": [
    "Yoriyasu Harano"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 470482,
   "max_players": 6,
@@ -171998,19 +171998,19 @@
   "name": "Apocalypse",
   "numcomments": 69,
   "numweights": 6,
-  "owned": 550,
+  "owned": 555,
   "playing_time": 30,
   "publishers": [
    "Grail Games",
    "Locomuse studio"
   ],
-  "rank": 7071,
+  "rank": 7028,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 214,
-  "wanting": 50,
+  "usersrated": 217,
+  "wanting": 51,
   "weight": 1.833,
-  "wishing": 348,
+  "wishing": 364,
   "year": 2026
  },
  "470497": {
@@ -172324,7 +172324,7 @@
   "designers": [
    "Taylor Reiner"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 470760,
   "max_players": 4,
@@ -172670,7 +172670,7 @@
   "designers": [
    "ましかまる (Mashikamaru)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 470815,
   "max_players": 5,
@@ -172686,7 +172686,7 @@
   "publishers": [
    "SUNNY BIRD"
   ],
-  "rank": 9935,
+  "rank": 9936,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 114,
@@ -176884,7 +176884,7 @@
   "year": 2026
  },
  "472329": {
-  "average": 7.094,
+  "average": 7.093,
   "categories": [
    "Ancient",
    "Animals",
@@ -176894,7 +176894,7 @@
   "designers": [
    "Marco Teubner"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 472329,
   "max_players": 6,
@@ -176907,18 +176907,18 @@
   "name": "Last Lemming",
   "numcomments": 22,
   "numweights": 4,
-  "owned": 274,
+  "owned": 276,
   "playing_time": 40,
   "publishers": [
    "Ravensburger AG"
   ],
-  "rank": 11420,
+  "rank": 11309,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 116,
-  "wanting": 11,
+  "usersrated": 118,
+  "wanting": 12,
   "weight": 2.0,
-  "wishing": 79,
+  "wishing": 82,
   "year": 2026
  },
  "472333": {
@@ -181183,7 +181183,7 @@
   "year": 2026
  },
  "474310": {
-  "average": 6.546,
+  "average": 6.542,
   "categories": [
    "Card Game",
    "Party Game"
@@ -181195,7 +181195,7 @@
    "Théo Van Lancker",
    "Martin Salzstein"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 474310,
   "max_players": 8,
@@ -181211,18 +181211,18 @@
   "name": "Pili Pili: Extra spicy",
   "numcomments": 18,
   "numweights": 4,
-  "owned": 326,
+  "owned": 327,
   "playing_time": 35,
   "publishers": [
    "ATM Gaming"
   ],
-  "rank": 12812,
+  "rank": 12796,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 149,
+  "usersrated": 150,
   "wanting": 4,
   "weight": 1.5,
-  "wishing": 39,
+  "wishing": 40,
   "year": 2026
  },
  "474324": {
@@ -181985,7 +181985,7 @@
   "year": 2026
  },
  "474696": {
-  "average": 7.449,
+  "average": 7.486,
   "categories": [
    "Adventure",
    "Animals",
@@ -181996,7 +181996,7 @@
   "designers": [
    "Baudet Sylvain"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 474696,
   "max_players": 4,
@@ -182010,18 +182010,18 @@
   "name": "Matchmakers",
   "numcomments": 47,
   "numweights": 2,
-  "owned": 285,
+  "owned": 286,
   "playing_time": 30,
   "publishers": [
    "AllPines Society"
   ],
-  "rank": 14637,
+  "rank": 14361,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 69,
+  "usersrated": 70,
   "wanting": 26,
   "weight": 2.5,
-  "wishing": 160,
+  "wishing": 161,
   "year": 2026
  },
  "474698": {
@@ -182562,7 +182562,7 @@
   ],
   "description": "You are first-year apprentice witches taking the final exam in Potion Class. Each player brews in their own cauldron, adding ingredients to meet Recipes for points. But potion brewing is risky: push too far and your cauldron will crash. Cast spells to stabilize your brew—or sabotage rivals and make their cauldrons explode. —description from back of box Recipe Matching Strategy: Build your cauldron with potion cards, match recipe tags, manage stability ranges, and score public recipes before the table changes. Clear 2-Action Turns: Draw from the deck, take a market card, add an ingredient, use…",
   "designers": [],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 474925,
   "max_players": 6,
@@ -182960,7 +182960,7 @@
   "year": 2026
  },
  "475188": {
-  "average": 7.612,
+  "average": 7.616,
   "categories": [
    "Card Game",
    "Music"
@@ -182969,7 +182969,7 @@
   "designers": [
    "Thomas Dagenais-Lespérance"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-21",
   "id": 475188,
   "max_players": 5,
@@ -182980,21 +182980,21 @@
   ],
   "min_players": 2,
   "name": "Melodies",
-  "numcomments": 47,
+  "numcomments": 48,
   "numweights": 3,
-  "owned": 485,
+  "owned": 493,
   "playing_time": 30,
   "publishers": [
    "Next Move Games",
    "asmodee"
   ],
-  "rank": 7705,
+  "rank": 7684,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 189,
+  "usersrated": 191,
   "wanting": 38,
   "weight": 2.0,
-  "wishing": 335,
+  "wishing": 336,
   "year": 2026
  },
  "475190": {
@@ -183418,7 +183418,7 @@
   "designers": [
    "Takashi Saito"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 475385,
   "max_players": 6,
@@ -183430,18 +183430,18 @@
   "name": "LOOP",
   "numcomments": 22,
   "numweights": 1,
-  "owned": 110,
+  "owned": 113,
   "playing_time": 30,
   "publishers": [
    "IELLO"
   ],
-  "rank": 15602,
+  "rank": 15607,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 62,
   "wanting": 44,
   "weight": 2.0,
-  "wishing": 256,
+  "wishing": 258,
   "year": 2026
  },
  "475386": {
@@ -185844,7 +185844,7 @@
    "Bert Trobaugh",
    "Dan Vieu"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 476515,
   "max_players": 4,
@@ -185856,12 +185856,12 @@
   "name": "Woo",
   "numcomments": 28,
   "numweights": 1,
-  "owned": 280,
+  "owned": 281,
   "playing_time": 25,
   "publishers": [
    "Allplay"
   ],
-  "rank": 11975,
+  "rank": 11976,
   "status": "unconfirmed",
   "type": "boardgame",
   "usersrated": 81,
@@ -192383,7 +192383,7 @@
   ],
   "description": "Discover a new, exciting dimension of the beloved classic Rummy! Special Rummy combines the nostalgic yet futuristic world of steampunk, blending Victorian elegance with mechanical innovation. Immerse yourself in a world full of stories about inventiveness, social upheaval, and the struggle against established structures. The characters and their backstories make this Rummy game particularly expressive and distinctive. On the cards, a world of merchants and artisans, as well as fighters and rebels, comes to life—a world full of adventure, discovery, magic, and elegance. —description from the…",
   "designers": [],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 479841,
   "max_players": 6,
@@ -192605,7 +192605,7 @@
   "designers": [
    "Luke Tubbs"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 479904,
   "max_players": 12,
@@ -196778,7 +196778,7 @@
   "designers": [
    "Pete Wissinger"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-23",
   "id": 481637,
   "max_players": 4,
@@ -196802,7 +196802,7 @@
   "usersrated": 2,
   "wanting": 24,
   "weight": 0.0,
-  "wishing": 146,
+  "wishing": 148,
   "year": 2027
  },
  "481642": {
@@ -199378,7 +199378,7 @@
   "year": 2026
  },
  "482565": {
-  "average": 7.719,
+  "average": 7.58,
   "categories": [
    "Adventure",
    "Card Game",
@@ -199389,7 +199389,7 @@
   "designers": [
    "Bryan Bornmueller"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 482565,
   "max_players": 4,
@@ -199401,22 +199401,22 @@
   ],
   "min_players": 1,
   "name": "The Lord of the Rings: The Return of the King – Trick-Taking Game",
-  "numcomments": 29,
+  "numcomments": 30,
   "numweights": 3,
-  "owned": 176,
+  "owned": 177,
   "playing_time": 20,
   "publishers": [
    "Office Dog",
    "Geekach LLC",
    "Gémklub"
   ],
-  "rank": 0,
+  "rank": 19254,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 27,
-  "wanting": 82,
+  "usersrated": 30,
+  "wanting": 83,
   "weight": 2.667,
-  "wishing": 923,
+  "wishing": 930,
   "year": 2027
  },
  "482614": {
@@ -199928,7 +199928,7 @@
   ],
   "description": "Arcane powers are unpredictable, and a failed ritual has banished you from the physical plane of existence. Yet you still possess enough magical power to return to the material world—provided you can align the necessary celestial bodies before your opponent does… In V Portals, players use Fate Cards and Rituals to open mystical Portals scattered across the solar system. The first player to open two Portals or align five celestial bodies wins the game. This is a free, print-and-play game inspired by Battle Line (GMT Games). You can download the rules, planet markers, player aid and a full…",
   "designers": [],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 483041,
   "max_players": 2,
@@ -201961,7 +201961,7 @@
   "year": 2026
  },
  "484019": {
-  "average": 7.575,
+  "average": 7.571,
   "categories": [
    "Bluffing",
    "Card Game"
@@ -201970,7 +201970,7 @@
   "designers": [
    "Dominique Ehrhard"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-04",
   "id": 484019,
   "max_players": 6,
@@ -201982,20 +201982,20 @@
   ],
   "min_players": 3,
   "name": "Hilt",
-  "numcomments": 56,
-  "numweights": 3,
-  "owned": 583,
+  "numcomments": 57,
+  "numweights": 4,
+  "owned": 595,
   "playing_time": 30,
   "publishers": [
    "CMYK"
   ],
-  "rank": 8538,
+  "rank": 8480,
   "status": "unconfirmed",
   "type": "boardgame",
-  "usersrated": 166,
-  "wanting": 163,
-  "weight": 2.0,
-  "wishing": 1410,
+  "usersrated": 168,
+  "wanting": 164,
+  "weight": 1.75,
+  "wishing": 1413,
   "year": 2026
  },
  "484024": {
@@ -205783,7 +205783,7 @@
   "designers": [
    "Travis Worthington"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 53168,
   "max_players": 2,
@@ -205796,7 +205796,7 @@
   "name": "Triumvirate",
   "numcomments": 354,
   "numweights": 68,
-  "owned": 1007,
+  "owned": 1006,
   "playing_time": 30,
   "publishers": [
    "Indie Boards & Cards"
@@ -205882,7 +205882,7 @@
   "designers": [
    "Seiji Kanai"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 54307,
   "max_players": 6,
@@ -205896,7 +205896,7 @@
   "name": "Chronicle",
   "numcomments": 559,
   "numweights": 102,
-  "owned": 3394,
+  "owned": 3393,
   "playing_time": 30,
   "publishers": [
    "Kanai Factory",
@@ -205909,7 +205909,7 @@
   "usersrated": 2053,
   "wanting": 57,
   "weight": 1.961,
-  "wishing": 399,
+  "wishing": 400,
   "year": 2009
  },
  "54433": {
@@ -205922,7 +205922,7 @@
   "year": 2009
  },
  "5451": {
-  "average": 6.914,
+  "average": 6.913,
   "categories": [
    "Card Game",
    "Game System",
@@ -205932,7 +205932,7 @@
   "designers": [
    "(Uncredited)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 5451,
   "max_players": 7,
@@ -205952,10 +205952,10 @@
    "(Self-Published)",
    "AST Publishers"
   ],
-  "rank": 3696,
+  "rank": 3697,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 1208,
+  "usersrated": 1209,
   "wanting": 18,
   "weight": 1.708,
   "wishing": 259,
@@ -207629,7 +207629,7 @@
   "year": 2009
  },
  "619": {
-  "average": 6.75,
+  "average": 6.751,
   "categories": [
    "Card Game",
    "Novel-based"
@@ -207638,7 +207638,7 @@
   "designers": [
    "Günter Cornett"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 619,
   "max_players": 4,
@@ -207651,17 +207651,17 @@
   "name": "The Bottle Imp",
   "numcomments": 1399,
   "numweights": 281,
-  "owned": 6385,
+  "owned": 6386,
   "playing_time": 30,
   "publishers": [
    "Bambus Spieleverlag",
    "Lautapelit.fi",
    "Mandoo Games"
   ],
-  "rank": 1934,
+  "rank": 1935,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 4255,
+  "usersrated": 4254,
   "wanting": 143,
   "weight": 1.865,
   "wishing": 651,
@@ -209479,7 +209479,7 @@
    "Geoff Bottone",
    "Jeff Morrow"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 66510,
   "max_players": 4,
@@ -209492,7 +209492,7 @@
   "name": "The Red Dragon Inn 3",
   "numcomments": 356,
   "numweights": 43,
-  "owned": 6318,
+  "owned": 6317,
   "playing_time": 60,
   "publishers": [
    "Arclight Games",
@@ -209871,7 +209871,7 @@
   "designers": [
    "(Uncredited)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 6887,
   "max_players": 7,
@@ -209885,14 +209885,14 @@
   "name": "Hearts",
   "numcomments": 1061,
   "numweights": 328,
-  "owned": 2809,
+  "owned": 2808,
   "playing_time": 30,
   "publishers": [
    "(Public Domain)",
    "(Unknown)",
    "Briarpatch"
   ],
-  "rank": 2278,
+  "rank": 2276,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 5155,
@@ -209910,7 +209910,7 @@
   "designers": [
    "(Uncredited)"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 6901,
   "max_players": 7,
@@ -209922,14 +209922,14 @@
   "name": "Euchre",
   "numcomments": 837,
   "numweights": 180,
-  "owned": 2564,
+  "owned": 2565,
   "playing_time": 45,
   "publishers": [
    "(Public Domain)",
    "(Self-Published)",
    "Barnes & Noble"
   ],
-  "rank": 2157,
+  "rank": 2159,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 3062,
@@ -210481,7 +210481,7 @@
   "designers": [
    "Shadi Torbey"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 71836,
   "max_players": 2,
@@ -210502,7 +210502,7 @@
    "Filosofia Éditions",
    "Hobby Japan"
   ],
-  "rank": 1897,
+  "rank": 1899,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 6809,
@@ -211154,7 +211154,7 @@
   "designers": [
    "Reiner Knizia"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 760,
   "max_players": 2,
@@ -211166,7 +211166,7 @@
   ],
   "min_players": 2,
   "name": "Battle Line",
-  "numcomments": 5172,
+  "numcomments": 5173,
   "numweights": 1258,
   "owned": 22789,
   "playing_time": 30,
@@ -211679,7 +211679,7 @@
   "designers": [
    "Ephraim Hertzano"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 811,
   "max_players": 4,
@@ -211689,9 +211689,9 @@
   ],
   "min_players": 2,
   "name": "Rummikub",
-  "numcomments": 4242,
+  "numcomments": 4243,
   "numweights": 955,
-  "owned": 52274,
+  "owned": 52282,
   "playing_time": 60,
   "publishers": [
    "(Unknown)",
@@ -211701,7 +211701,7 @@
   "rank": 1744,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 22840,
+  "usersrated": 22848,
   "wanting": 38,
   "weight": 1.706,
   "wishing": 737,
@@ -211751,7 +211751,7 @@
   "designers": [
    "Friedemann Friese"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 81250,
   "max_players": 5,
@@ -211787,7 +211787,7 @@
   "designers": [
    "Stefan Dorra"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-10",
   "id": 8129,
   "max_players": 5,
@@ -211801,14 +211801,14 @@
   "name": "Sluff Off!",
   "numcomments": 1033,
   "numweights": 226,
-  "owned": 5371,
+  "owned": 5369,
   "playing_time": 30,
   "publishers": [
    "AMIGO",
    "asmodee",
    "Eagle-Gryphon Games"
   ],
-  "rank": 2065,
+  "rank": 2066,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 2933,
@@ -212161,7 +212161,7 @@
   "year": 2010
  },
  "85005": {
-  "average": 6.778,
+  "average": 6.777,
   "categories": [
    "Card Game",
    "Mafia"
@@ -212170,7 +212170,7 @@
   "designers": [
    "Alain Ollier"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 85005,
   "max_players": 4,
@@ -212191,10 +212191,10 @@
    "ABBA Games",
    "Blue Orange Games"
   ],
-  "rank": 2394,
+  "rank": 2396,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 2811,
+  "usersrated": 2812,
   "wanting": 57,
   "weight": 1.788,
   "wishing": 392,
@@ -213696,7 +213696,7 @@
   "designers": [
    "Shadi Torbey"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-11-26",
   "id": 94389,
   "max_players": 2,
@@ -213711,13 +213711,13 @@
   "name": "Urbion",
   "numcomments": 355,
   "numweights": 65,
-  "owned": 2008,
+  "owned": 2009,
   "playing_time": 15,
   "publishers": [
    "Filosofia Éditions",
    "Z-Man Games"
   ],
-  "rank": 4099,
+  "rank": 4101,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 987,
@@ -213907,7 +213907,7 @@
   "designers": [
    "Chris Bayliss"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 9615,
   "max_players": 6,
@@ -214344,7 +214344,7 @@
   "designers": [
    "Antoine Bauza"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-03",
   "id": 98778,
   "max_players": 5,
@@ -214358,9 +214358,9 @@
   ],
   "min_players": 2,
   "name": "Hanabi",
-  "numcomments": 8796,
+  "numcomments": 8797,
   "numweights": 1836,
-  "owned": 92637,
+  "owned": 92648,
   "playing_time": 25,
   "publishers": [
    "ABACUSSPIELE",
@@ -214370,10 +214370,10 @@
   "rank": 607,
   "status": "confirmed",
   "type": "boardgame",
-  "usersrated": 53581,
+  "usersrated": 53587,
   "wanting": 297,
   "weight": 1.691,
-  "wishing": 4815,
+  "wishing": 4816,
   "year": 2010
  },
  "99097": {
@@ -214386,7 +214386,7 @@
   "designers": [
    "Matt Hyra"
   ],
-  "details_at": "2026-12-21",
+  "details_at": "2026-12-22",
   "first_seen": "2026-12-20",
   "id": 99097,
   "max_players": 6,
@@ -214404,7 +214404,7 @@
   "publishers": [
    "Cryptozoic Entertainment"
   ],
-  "rank": 9629,
+  "rank": 9631,
   "status": "confirmed",
   "type": "boardgame",
   "usersrated": 752,
