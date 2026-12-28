@@ -11,16 +11,15 @@
  "pool_refreshed": "2026-12-24",
  "pools": {
   "Betting and Bluffing": {
-   "next_page": 41,
-   "refreshed": "2026-12-20",
-   "size": 3499
+   "refreshed": "2026-12-28",
+   "size": 3500
   },
   "Closed Drafting": {
    "refreshed": "2026-12-27",
    "size": 842
   },
   "Ladder Climbing": {
-   "refreshed": "2026-12-21",
+   "refreshed": "2026-12-28",
    "size": 487
   },
   "Melding and Splaying": {
@@ -32,9 +31,9 @@
    "size": 6185
   },
   "Set Collection": {
-   "next_page": 121,
+   "next_page": 161,
    "refreshed": "2026-12-18",
-   "size": 19198
+   "size": 19205
   }
  }
 }
