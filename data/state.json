@@ -8,7 +8,7 @@
   "Set Collection": 2004,
   "Trick-taking": 2009
  },
- "pool_refreshed": "2026-12-24",
+ "pool_refreshed": "2026-12-31",
  "pools": {
   "Betting and Bluffing": {
    "refreshed": "2026-12-28",
@@ -31,9 +31,9 @@
    "size": 6185
   },
   "Set Collection": {
-   "next_page": 241,
+   "next_page": 281,
    "refreshed": "2026-12-18",
-   "size": 19211
+   "size": 19215
   }
  }
 }
